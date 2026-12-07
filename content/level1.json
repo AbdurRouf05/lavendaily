@@ -1,0 +1,5343 @@
+{
+  "level": 1,
+  "code": "A1",
+  "title": "Dasar",
+  "subtitle": "Kata & kalimat sehari-hari",
+  "units": [
+    {
+      "id": "l1u01",
+      "title": "Halo & Perkenalan",
+      "titleEn": "Hello & Introductions",
+      "goal": "Bisa menyapa, memperkenalkan diri, dan menyebut asal, umur, serta keadaanmu dengan am, is, dan are.",
+      "vocab": [
+        {
+          "en": "name",
+          "arti": "nama",
+          "ex": "My name is Raka.",
+          "exArti": "Nama saya Raka.",
+          "pos": "n"
+        },
+        {
+          "en": "surname",
+          "arti": "nama keluarga, nama belakang",
+          "ex": "My surname is Pratama.",
+          "exArti": "Nama belakang saya Pratama.",
+          "pos": "n"
+        },
+        {
+          "en": "age",
+          "arti": "umur, usia",
+          "ex": "Please write your name and age here.",
+          "exArti": "Tolong tulis nama dan umurmu di sini.",
+          "pos": "n"
+        },
+        {
+          "en": "country",
+          "arti": "negara",
+          "ex": "Indonesia is a big country.",
+          "exArti": "Indonesia negara yang besar.",
+          "pos": "n"
+        },
+        {
+          "en": "city",
+          "arti": "kota",
+          "ex": "Perth is a beautiful city.",
+          "exArti": "Perth kota yang indah.",
+          "pos": "n"
+        },
+        {
+          "en": "from",
+          "arti": "dari (asal)",
+          "ex": "We're from Bandung.",
+          "exArti": "Kami dari Bandung.",
+          "pos": "prep"
+        },
+        {
+          "en": "Indonesian",
+          "arti": "(orang/bahasa) Indonesia",
+          "ex": "I'm Indonesian.",
+          "exArti": "Saya orang Indonesia.",
+          "pos": "adj"
+        },
+        {
+          "en": "Australian",
+          "arti": "(orang) Australia",
+          "ex": "Our new neighbour is Australian.",
+          "exArti": "Tetangga baru kami orang Australia.",
+          "pos": "adj"
+        },
+        {
+          "en": "student",
+          "arti": "pelajar, mahasiswa",
+          "ex": "Dimas is a student in Melbourne.",
+          "exArti": "Dimas seorang mahasiswa di Melbourne.",
+          "pos": "n"
+        },
+        {
+          "en": "friend",
+          "arti": "teman",
+          "ex": "Sari is my best friend.",
+          "exArti": "Sari sahabat saya.",
+          "pos": "n"
+        },
+        {
+          "en": "neighbour",
+          "arti": "tetangga",
+          "ex": "Are you my new neighbour?",
+          "exArti": "Kamu tetangga baru saya?",
+          "pos": "n"
+        },
+        {
+          "en": "married",
+          "arti": "sudah menikah",
+          "ex": "Budi and Ayu are married.",
+          "exArti": "Budi dan Ayu sudah menikah.",
+          "pos": "adj"
+        },
+        {
+          "en": "single",
+          "arti": "lajang, belum menikah",
+          "ex": "Dimas is still single.",
+          "exArti": "Dimas masih lajang.",
+          "pos": "adj"
+        },
+        {
+          "en": "happy",
+          "arti": "senang, bahagia",
+          "ex": "I'm happy to be here.",
+          "exArti": "Saya senang berada di sini.",
+          "pos": "adj"
+        },
+        {
+          "en": "tired",
+          "arti": "capek, lelah",
+          "ex": "Lila is tired after work.",
+          "exArti": "Lila capek sepulang kerja.",
+          "pos": "adj"
+        },
+        {
+          "en": "busy",
+          "arti": "sibuk",
+          "ex": "Sorry, I'm busy right now.",
+          "exArti": "Maaf, saya sedang sibuk.",
+          "pos": "adj"
+        },
+        {
+          "en": "fine",
+          "arti": "baik-baik saja",
+          "ex": "Don't worry, I'm fine.",
+          "exArti": "Jangan khawatir, saya baik-baik saja.",
+          "pos": "adj"
+        },
+        {
+          "en": "ready",
+          "arti": "siap",
+          "ex": "Are you ready? The taxi is here.",
+          "exArti": "Kamu sudah siap? Taksinya sudah datang.",
+          "pos": "adj"
+        },
+        {
+          "en": "late",
+          "arti": "terlambat",
+          "ex": "The bus is late again.",
+          "exArti": "Busnya terlambat lagi.",
+          "pos": "adj"
+        },
+        {
+          "en": "new",
+          "arti": "baru",
+          "ex": "This is my new phone.",
+          "exArti": "Ini HP baru saya.",
+          "pos": "adj"
+        },
+        {
+          "en": "here",
+          "arti": "di sini",
+          "ex": "Lila isn't here. She's at work.",
+          "exArti": "Lila tidak ada di sini. Dia sedang di tempat kerja.",
+          "pos": "adv"
+        },
+        {
+          "en": "sorry",
+          "arti": "maaf; menyesal",
+          "ex": "I'm sorry, I'm not free today.",
+          "exArti": "Maaf, hari ini saya tidak ada waktu.",
+          "pos": "adj"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Hi, I'm Raka.",
+          "arti": "Hai, saya Raka.",
+          "note": "Cara paling umum dan santai untuk memperkenalkan diri. Ganti dengan namamu sendiri."
+        },
+        {
+          "en": "Nice to meet you.",
+          "arti": "Senang berkenalan denganmu.",
+          "note": "Diucapkan saat pertama kali bertemu seseorang. Jawabannya: Nice to meet you too."
+        },
+        {
+          "en": "Where are you from?",
+          "arti": "Kamu dari mana?",
+          "note": "Menanyakan asal negara atau kota. Jawab dengan I'm from Indonesia atau I'm from Surabaya."
+        },
+        {
+          "en": "How are you?",
+          "arti": "Apa kabar?",
+          "note": "Sapaan umum, cocok untuk situasi formal maupun santai."
+        },
+        {
+          "en": "How are you going?",
+          "arti": "Apa kabar?",
+          "note": "Versi khas Australia dari How are you? Ini bukan pertanyaan tentang perjalanan, jadi cukup jawab Good, thanks."
+        },
+        {
+          "en": "Good, thanks. And you?",
+          "arti": "Baik, terima kasih. Kamu sendiri?",
+          "note": "Jawaban standar untuk How are you? Selalu tanya balik supaya terdengar ramah."
+        },
+        {
+          "en": "What's your name?",
+          "arti": "Siapa namamu?",
+          "note": "Pertanyaan langsung yang wajar saat berkenalan. Dalam situasi formal, kamu bisa bilang Can I have your name, please?"
+        },
+        {
+          "en": "Sorry, what's your name again?",
+          "arti": "Maaf, siapa namamu tadi?",
+          "note": "Sopan dipakai kalau kamu lupa nama orang yang baru saja dikenalkan. Ini sangat wajar di Australia."
+        },
+        {
+          "en": "This is my friend, Dimas.",
+          "arti": "Ini teman saya, Dimas.",
+          "note": "Untuk memperkenalkan orang lain. Pakai This is, bukan He is, saat mengenalkan seseorang."
+        },
+        {
+          "en": "I'm new here.",
+          "arti": "Saya orang baru di sini.",
+          "note": "Berguna di hari pertama kerja, di kelas baru, atau di tempat tinggal baru."
+        },
+        {
+          "en": "See you later.",
+          "arti": "Sampai nanti.",
+          "note": "Ucapan perpisahan santai. Di Australia juga sering terdengar See ya!"
+        }
+      ],
+      "grammar": {
+        "title": "To be: am / is / are",
+        "summary": "Pakai am untuk I, is untuk he/she/it, dan are untuk you/we/they, untuk menyebut nama, asal, umur, pekerjaan, dan keadaan.",
+        "explain": [
+          "Dalam bahasa Indonesia kita bisa bilang 'Saya Raka' atau 'Dia capek' tanpa kata kerja. Dalam bahasa Inggris, kalimat seperti ini **wajib** punya kata kerja, yaitu **to be**: `I am Raka.` `She is tired.` Jadi am/is/are mirip 'adalah', tapi tidak boleh dihilangkan.",
+          "Pilih bentuknya sesuai subjek: **I am**, **he / she / it is**, **you / we / they are**. Satu nama orang atau satu benda sama dengan he/she/it, jadi `Lila is...`, `The bus is...`. Dua orang atau lebih sama dengan they: `Raka and Lila are...`.",
+          "Saat berbicara, to be hampir selalu disingkat: **I'm, you're, he's, she's, it's, we're, they're**. Bentuk singkat ini terdengar jauh lebih natural, jadi biasakan memakainya.",
+          "Negatif: tambahkan **not** setelah to be: `I'm not busy.` `She isn't here.` `They aren't married.` Untuk I, singkatannya selalu `I'm not`.",
+          "Pertanyaan: pindahkan to be ke depan subjek: `Are you ready?` `Is he Australian?` Jawaban singkatnya `Yes, I am.` / `No, I'm not.` Jawaban Yes tidak boleh disingkat: `Yes, I am`, bukan `Yes, I'm`."
+        ],
+        "table": {
+          "head": [
+            "Subjek",
+            "Positif",
+            "Negatif",
+            "Tanya"
+          ],
+          "rows": [
+            [
+              "I",
+              "I'm (I am) tired.",
+              "I'm not tired.",
+              "Am I late?"
+            ],
+            [
+              "he / she / it",
+              "She's (she is) a student.",
+              "She isn't a student.",
+              "Is she a student?"
+            ],
+            [
+              "you / we / they",
+              "They're (they are) from Perth.",
+              "They aren't from Perth.",
+              "Are they from Perth?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I'm Raka, and I'm from Jakarta.",
+            "arti": "Saya Raka, dan saya dari Jakarta."
+          },
+          {
+            "en": "Lila is a nurse in Bandung.",
+            "arti": "Lila seorang perawat di Bandung."
+          },
+          {
+            "en": "My friends are in Sydney now.",
+            "arti": "Teman-teman saya sekarang ada di Sydney."
+          },
+          {
+            "en": "The coffee isn't hot.",
+            "arti": "Kopinya tidak panas."
+          },
+          {
+            "en": "Are you Indonesian? Yes, I am.",
+            "arti": "Kamu orang Indonesia? Iya, betul."
+          },
+          {
+            "en": "Dimas and Sari aren't married.",
+            "arti": "Dimas dan Sari belum menikah."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "I from Indonesia.",
+            "right": "I'm from Indonesia.",
+            "note": "Kalimat bahasa Inggris tidak boleh tanpa kata kerja. Tambahkan am/is/are, walaupun dalam bahasa Indonesia tidak ada kata 'adalah'."
+          },
+          {
+            "wrong": "She are my friend.",
+            "right": "She's my friend.",
+            "note": "He, she, it, dan satu orang memakai is, bukan are."
+          },
+          {
+            "wrong": "I am agree.",
+            "right": "I agree.",
+            "note": "Agree sudah kata kerja, jadi tidak perlu am. To be dipakai dengan kata sifat, kata benda, dan tempat, bukan dengan kata kerja biasa."
+          },
+          {
+            "wrong": "You are from Bali?",
+            "right": "Are you from Bali?",
+            "note": "Dalam bahasa Indonesia cukup menaikkan nada suara. Dalam bahasa Inggris yang benar, to be pindah ke depan subjek."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Raka ___ from Jakarta.",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "answer": 1,
+            "explain": "Raka satu orang laki-laki (he), jadi memakai is."
+          },
+          {
+            "type": "choice",
+            "q": "___ you busy today?",
+            "options": [
+              "Am",
+              "Is",
+              "Are"
+            ],
+            "answer": 2,
+            "explain": "You selalu memakai are. Dalam pertanyaan, are pindah ke depan subjek."
+          },
+          {
+            "type": "choice",
+            "q": "Are you a student? Yes, ___.",
+            "options": [
+              "I am",
+              "I'm",
+              "I'm not"
+            ],
+            "answer": 0,
+            "explain": "Jawaban singkat dengan Yes tidak disingkat. Bilang Yes, I am."
+          },
+          {
+            "type": "fill",
+            "q": "Lila and I ___ from Bandung. (be)",
+            "answer": [
+              "are"
+            ],
+            "explain": "Lila and I sama dengan we, jadi memakai are."
+          },
+          {
+            "type": "fill",
+            "q": "Budi ___ at work today. He's at home. (be, negatif)",
+            "answer": [
+              "isn't",
+              "is not"
+            ],
+            "explain": "Budi sama dengan he, jadi negatifnya isn't (is not)."
+          },
+          {
+            "type": "fill",
+            "q": "I ___ tired. I'm fine! (be, negatif)",
+            "answer": [
+              "am not"
+            ],
+            "explain": "Negatif untuk I adalah am not, disingkat I'm not."
+          },
+          {
+            "type": "order",
+            "words": [
+              "you",
+              "from?",
+              "are",
+              "Where"
+            ],
+            "answer": "Where are you from?",
+            "explain": "Kata tanya (Where) + are + subjek (you) + from."
+          },
+          {
+            "type": "order",
+            "words": [
+              "is",
+              "My",
+              "Australian.",
+              "neighbour",
+              "new"
+            ],
+            "answer": "My new neighbour is Australian.",
+            "explain": "Subjek (My new neighbour) + is + kata sifat (Australian)."
+          },
+          {
+            "type": "fix",
+            "q": "She are a student in Perth.",
+            "answer": [
+              "She is a student in Perth.",
+              "She's a student in Perth."
+            ],
+            "explain": "She memakai is, bukan are."
+          },
+          {
+            "type": "fix",
+            "q": "I 25 years old.",
+            "answer": [
+              "I'm 25 years old.",
+              "I am 25 years old.",
+              "I'm 25.",
+              "I am 25."
+            ],
+            "explain": "Untuk menyebut umur, bahasa Inggris memakai to be: I'm 25 years old."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya Raka. Saya dari Indonesia.",
+            "en": "I'm Raka. I'm from Indonesia."
+          },
+          {
+            "arti": "Sari seorang mahasiswa di Melbourne.",
+            "en": "Sari is a student in Melbourne."
+          },
+          {
+            "arti": "Kamu sibuk hari ini?",
+            "en": "Are you busy today?"
+          },
+          {
+            "arti": "Kami tidak capek.",
+            "en": "We aren't tired."
+          },
+          {
+            "arti": "Dimas belum menikah. Dia masih lajang.",
+            "en": "Dimas isn't married. He's single."
+          },
+          {
+            "arti": "Tetangga baru saya orang Australia.",
+            "en": "My new neighbour is Australian."
+          },
+          {
+            "arti": "Maaf, saya terlambat.",
+            "en": "Sorry, I'm late."
+          },
+          {
+            "arti": "Umur saya 27 tahun.",
+            "en": "I'm 27 years old."
+          }
+        ]
+      },
+      "tip": "Latih bentuk singkat I'm, she's, dan they're sampai terasa otomatis. Penutur asli hampir tidak pernah bilang I am Raka dengan lengkap saat mengobrol santai, jadi bentuk singkat membuat bahasa Inggrismu terdengar jauh lebih natural."
+    },
+    {
+      "id": "l1u02",
+      "title": "Keluarga & Orang Terdekat",
+      "titleEn": "Family & Close People",
+      "goal": "Bisa memperkenalkan anggota keluarga dan orang terdekat dengan he/she, my/your/his/her/our/their, dan 's.",
+      "vocab": [
+        {
+          "en": "family",
+          "arti": "keluarga",
+          "ex": "My family is in Surabaya.",
+          "exArti": "Keluarga saya ada di Surabaya.",
+          "pos": "n"
+        },
+        {
+          "en": "mum",
+          "arti": "ibu, mama",
+          "ex": "My mum is a great cook.",
+          "exArti": "Ibu saya jago masak.",
+          "pos": "n"
+        },
+        {
+          "en": "dad",
+          "arti": "ayah, bapak",
+          "ex": "Lila's dad is a teacher.",
+          "exArti": "Ayah Lila seorang guru.",
+          "pos": "n"
+        },
+        {
+          "en": "parents",
+          "arti": "orang tua",
+          "ex": "My parents are in Malang.",
+          "exArti": "Orang tua saya ada di Malang.",
+          "pos": "n"
+        },
+        {
+          "en": "brother",
+          "arti": "saudara laki-laki (kakak atau adik)",
+          "ex": "Dimas is my brother.",
+          "exArti": "Dimas saudara laki-laki saya.",
+          "pos": "n"
+        },
+        {
+          "en": "sister",
+          "arti": "saudara perempuan (kakak atau adik)",
+          "ex": "I have one sister.",
+          "exArti": "Saya punya satu saudara perempuan.",
+          "pos": "n"
+        },
+        {
+          "en": "older",
+          "arti": "lebih tua (older brother = kakak laki-laki)",
+          "ex": "My older brother is 30.",
+          "exArti": "Kakak laki-laki saya berumur 30 tahun.",
+          "pos": "adj"
+        },
+        {
+          "en": "younger",
+          "arti": "lebih muda (younger sister = adik perempuan)",
+          "ex": "Her younger sister is still at school.",
+          "exArti": "Adik perempuannya masih sekolah.",
+          "pos": "adj"
+        },
+        {
+          "en": "husband",
+          "arti": "suami",
+          "ex": "Ayu's husband is from Perth.",
+          "exArti": "Suami Ayu berasal dari Perth.",
+          "pos": "n"
+        },
+        {
+          "en": "wife",
+          "arti": "istri",
+          "ex": "Budi and his wife are both teachers.",
+          "exArti": "Budi dan istrinya sama-sama guru.",
+          "pos": "n"
+        },
+        {
+          "en": "son",
+          "arti": "anak laki-laki",
+          "ex": "Their son is five years old.",
+          "exArti": "Anak laki-laki mereka berumur lima tahun.",
+          "pos": "n"
+        },
+        {
+          "en": "daughter",
+          "arti": "anak perempuan",
+          "ex": "Sari is their only daughter.",
+          "exArti": "Sari satu-satunya anak perempuan mereka.",
+          "pos": "n"
+        },
+        {
+          "en": "grandparents",
+          "arti": "kakek dan nenek",
+          "ex": "My grandparents are 80 years old.",
+          "exArti": "Kakek dan nenek saya berumur 80 tahun.",
+          "pos": "n"
+        },
+        {
+          "en": "uncle",
+          "arti": "paman, om",
+          "ex": "My uncle's house is near the beach.",
+          "exArti": "Rumah om saya dekat pantai.",
+          "pos": "n"
+        },
+        {
+          "en": "aunt",
+          "arti": "bibi, tante",
+          "ex": "Our aunt is a chef in Melbourne.",
+          "exArti": "Tante kami seorang koki di Melbourne.",
+          "pos": "n"
+        },
+        {
+          "en": "cousin",
+          "arti": "sepupu",
+          "ex": "My cousins are all in Bali.",
+          "exArti": "Semua sepupu saya ada di Bali.",
+          "pos": "n"
+        },
+        {
+          "en": "girlfriend",
+          "arti": "pacar (perempuan)",
+          "ex": "Lila is my girlfriend.",
+          "exArti": "Lila pacar saya.",
+          "pos": "n"
+        },
+        {
+          "en": "partner",
+          "arti": "pasangan (pacar, suami, atau istri)",
+          "ex": "Is your partner Australian?",
+          "exArti": "Apakah pasanganmu orang Australia?",
+          "pos": "n"
+        },
+        {
+          "en": "child",
+          "arti": "anak (jamak: children)",
+          "ex": "Their children are very polite.",
+          "exArti": "Anak-anak mereka sangat sopan.",
+          "pos": "n"
+        },
+        {
+          "en": "baby",
+          "arti": "bayi",
+          "ex": "Ayu's baby is so cute.",
+          "exArti": "Bayinya Ayu lucu sekali.",
+          "pos": "n"
+        },
+        {
+          "en": "kind",
+          "arti": "baik hati",
+          "ex": "Your mum is so kind.",
+          "exArti": "Ibumu baik sekali.",
+          "pos": "adj"
+        },
+        {
+          "en": "funny",
+          "arti": "lucu, kocak",
+          "ex": "My dad is really funny.",
+          "exArti": "Ayah saya kocak sekali.",
+          "pos": "adj"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "This is my girlfriend, Lila.",
+          "arti": "Ini pacar saya, Lila.",
+          "note": "Untuk memperkenalkan pasangan kepada teman atau rekan kerja."
+        },
+        {
+          "en": "Do you have any brothers or sisters?",
+          "arti": "Kamu punya saudara kandung?",
+          "note": "Pertanyaan umum saat berkenalan, juga sering muncul di IELTS Speaking Part 1."
+        },
+        {
+          "en": "I'm an only child.",
+          "arti": "Saya anak tunggal.",
+          "note": "Jawaban kalau kamu tidak punya saudara kandung."
+        },
+        {
+          "en": "How old are your kids?",
+          "arti": "Berapa umur anak-anakmu?",
+          "note": "Kids adalah kata santai untuk children, sangat umum di Australia."
+        },
+        {
+          "en": "Who's this in the photo?",
+          "arti": "Ini siapa di foto?",
+          "note": "Dipakai saat seseorang menunjukkan foto keluarga atau teman."
+        },
+        {
+          "en": "She's my best friend.",
+          "arti": "Dia sahabat saya.",
+          "note": "Best friend adalah teman paling dekat. Ganti She dengan He kalau laki-laki."
+        },
+        {
+          "en": "We're like family.",
+          "arti": "Kami sudah seperti keluarga.",
+          "note": "Untuk teman yang sangat dekat, misalnya teman serumah atau rekan kerja lama."
+        },
+        {
+          "en": "Say hi to your mum for me.",
+          "arti": "Titip salam buat ibumu, ya.",
+          "note": "Ungkapan santai dan hangat. Ganti mum dengan orang lain sesuai situasi."
+        },
+        {
+          "en": "I miss my family.",
+          "arti": "Saya kangen keluarga saya.",
+          "note": "Ungkapan yang sering kamu butuhkan saat tinggal jauh dari rumah."
+        },
+        {
+          "en": "We're engaged.",
+          "arti": "Kami sudah bertunangan.",
+          "note": "Engaged artinya sudah bertunangan. Orang biasanya menjawab Congratulations!"
+        },
+        {
+          "en": "What's his name?",
+          "arti": "Siapa namanya?",
+          "note": "Untuk laki-laki pakai his, untuk perempuan pakai her: What's her name?"
+        }
+      ],
+      "grammar": {
+        "title": "He/she, my/your/his/her & 's",
+        "summary": "Pakai I/he/she/they sebagai pelaku, my/his/her/their di depan benda milik, dan 's untuk 'milik seseorang'.",
+        "explain": [
+          "Bahasa Indonesia punya satu kata 'dia' untuk laki-laki dan perempuan. Bahasa Inggris membedakannya: **he** untuk laki-laki, **she** untuk perempuan, dan **it** untuk benda atau hewan. Ini salah satu kesalahan paling sering orang Indonesia, jadi biasakan berpikir 'laki-laki atau perempuan?' sebelum bicara.",
+          "**Subject pronoun** (I, you, he, she, it, we, they) adalah pelaku dan berada di depan kata kerja: `She is my sister.` **Possessive adjective** (my, your, his, her, its, our, their) menunjukkan pemilik dan selalu berada di depan kata benda: `her phone`, `our house`.",
+          "Perhatikan urutannya. Bahasa Indonesia bilang 'rumah saya', bahasa Inggris bilang **my house**: pemiliknya selalu di depan. Bentuknya tidak berubah walaupun bendanya jamak: `my brothers`, `their children`.",
+          "Untuk nama orang atau kata benda, pakai **'s**: `Lila's mum` (ibunya Lila), `my brother's car` (mobil saudara saya). Kalau kata bendanya jamak dan sudah berakhiran -s, cukup tambahkan apostrof: `my parents' house` (rumah orang tua saya).",
+          "Jangan tertukar dengan kata yang bunyinya mirip: **his** (miliknya) vs **he's** (he is), **its** (miliknya, untuk benda) vs **it's** (it is), **their** (milik mereka) vs **they're** (they are)."
+        ],
+        "table": {
+          "head": [
+            "Subjek",
+            "Pemilik",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "I",
+              "my",
+              "My name is Raka."
+            ],
+            [
+              "you",
+              "your",
+              "Your mum is kind."
+            ],
+            [
+              "he",
+              "his",
+              "His wife is a nurse."
+            ],
+            [
+              "she",
+              "her",
+              "Her brother is in Perth."
+            ],
+            [
+              "it",
+              "its",
+              "The cat is in its bed."
+            ],
+            [
+              "we",
+              "our",
+              "Our house is small."
+            ],
+            [
+              "they",
+              "their",
+              "Their kids are funny."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "This is Lila. She's my girlfriend.",
+            "arti": "Ini Lila. Dia pacar saya."
+          },
+          {
+            "en": "Dimas is my cousin. His mum is my aunt.",
+            "arti": "Dimas sepupu saya. Ibunya tante saya."
+          },
+          {
+            "en": "Budi's wife is from Brisbane.",
+            "arti": "Istri Budi berasal dari Brisbane."
+          },
+          {
+            "en": "Our parents are in Surabaya.",
+            "arti": "Orang tua kami ada di Surabaya."
+          },
+          {
+            "en": "My grandparents' house is very old.",
+            "arti": "Rumah kakek dan nenek saya sudah sangat tua."
+          },
+          {
+            "en": "Is this your sister's baby?",
+            "arti": "Apakah ini bayi saudara perempuanmu?"
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Lila is my girlfriend. He is a nurse.",
+            "right": "Lila is my girlfriend. She is a nurse.",
+            "note": "Lila perempuan, jadi she. Karena 'dia' bisa untuk siapa saja, orang Indonesia sering tertukar he dan she."
+          },
+          {
+            "wrong": "Budi and her wife are teachers.",
+            "right": "Budi and his wife are teachers.",
+            "note": "His atau her mengikuti pemiliknya (Budi, laki-laki), bukan bendanya (wife)."
+          },
+          {
+            "wrong": "The house my parents is big.",
+            "right": "My parents' house is big.",
+            "note": "Pemilik ditulis di depan dengan 's, atau cukup ' untuk kata jamak yang berakhiran -s. Jangan ikuti urutan 'rumah orang tua saya'."
+          },
+          {
+            "wrong": "They're house is near the beach.",
+            "right": "Their house is near the beach.",
+            "note": "Their berarti milik mereka. They're adalah singkatan dari they are."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Raka is Lila's boyfriend. ___ is from Jakarta.",
+            "options": [
+              "He",
+              "She",
+              "His"
+            ],
+            "answer": 0,
+            "explain": "Raka laki-laki dan di sini menjadi pelaku (subjek), jadi He."
+          },
+          {
+            "type": "choice",
+            "q": "Sari and ___ husband are in Sydney.",
+            "options": [
+              "his",
+              "her",
+              "their"
+            ],
+            "answer": 1,
+            "explain": "Pemiliknya Sari (perempuan), jadi her husband."
+          },
+          {
+            "type": "choice",
+            "q": "This is ___ car. (mobil ayah saya)",
+            "options": [
+              "my dad's",
+              "my dad",
+              "dad's my"
+            ],
+            "answer": 0,
+            "explain": "Pemilik + 's + benda: my dad's car."
+          },
+          {
+            "type": "fill",
+            "q": "___ new flat is small but nice. (milik kami)",
+            "answer": [
+              "Our"
+            ],
+            "explain": "Milik kami = our."
+          },
+          {
+            "type": "fill",
+            "q": "Dimas and Ayu are married. ___ son is three years old. (milik mereka)",
+            "answer": [
+              "Their"
+            ],
+            "explain": "Milik mereka = their."
+          },
+          {
+            "type": "fill",
+            "q": "Lila is my girlfriend. ___ mum is a teacher. (milik Lila)",
+            "answer": [
+              "Her",
+              "Lila's"
+            ],
+            "explain": "Lila perempuan, jadi her mum. Lila's mum juga benar."
+          },
+          {
+            "type": "order",
+            "words": [
+              "brother's",
+              "wife",
+              "is",
+              "My",
+              "Australian."
+            ],
+            "answer": "My brother's wife is Australian.",
+            "explain": "Pemilik + 's (My brother's) + benda (wife) + is + kata sifat."
+          },
+          {
+            "type": "order",
+            "words": [
+              "very",
+              "are",
+              "kind.",
+              "Their",
+              "children"
+            ],
+            "answer": "Their children are very kind.",
+            "explain": "Their di depan kata benda, lalu are karena children jamak."
+          },
+          {
+            "type": "fix",
+            "q": "My sister is a chef. He is in Melbourne.",
+            "answer": [
+              "My sister is a chef. She is in Melbourne.",
+              "My sister is a chef. She's in Melbourne."
+            ],
+            "explain": "My sister perempuan, jadi she, bukan he."
+          },
+          {
+            "type": "fix",
+            "q": "This is the house my parents.",
+            "answer": [
+              "This is my parents' house."
+            ],
+            "explain": "Pemilik di depan: my parents' house. Parents sudah berakhiran -s, jadi cukup tambah apostrof."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Lila pacar saya. Dia seorang perawat.",
+            "en": "Lila is my girlfriend. She's a nurse."
+          },
+          {
+            "arti": "Ayah Raka seorang guru.",
+            "en": "Raka's dad is a teacher."
+          },
+          {
+            "arti": "Kakak laki-laki saya ada di Perth.",
+            "en": "My older brother is in Perth."
+          },
+          {
+            "arti": "Rumah orang tua kami di Malang.",
+            "en": "Our parents' house is in Malang."
+          },
+          {
+            "arti": "Dimas sepupu saya, bukan saudara kandung saya.",
+            "en": "Dimas is my cousin, not my brother."
+          },
+          {
+            "arti": "Istrinya orang Australia.",
+            "en": "His wife is Australian."
+          },
+          {
+            "arti": "Siapa nama ibumu?",
+            "en": "What's your mum's name?"
+          },
+          {
+            "arti": "Pasangan Ayu orang Australia.",
+            "en": "Ayu's partner is Australian."
+          }
+        ]
+      },
+      "tip": "Di Australia, kata partner sangat umum untuk pacar, suami, atau istri, bahkan di formulir resmi. Jadi kalau ada yang bertanya tentang your partner, maksudnya pasanganmu, bukan rekan bisnis."
+    },
+    {
+      "id": "l1u03",
+      "title": "Angka, Jam & Tanggal",
+      "titleEn": "Numbers, Time & Dates",
+      "goal": "Bisa menyebut jam, hari, dan tanggal, serta memakai in, on, dan at dengan benar.",
+      "vocab": [
+        {
+          "en": "time",
+          "arti": "waktu; jam",
+          "ex": "Is it time for lunch?",
+          "exArti": "Sudah waktunya makan siang?",
+          "pos": "n"
+        },
+        {
+          "en": "hour",
+          "arti": "jam (lamanya waktu)",
+          "ex": "The IELTS test is almost three hours long.",
+          "exArti": "Tes IELTS lamanya hampir tiga jam.",
+          "pos": "n"
+        },
+        {
+          "en": "minute",
+          "arti": "menit",
+          "ex": "The bus is ten minutes late.",
+          "exArti": "Busnya telat sepuluh menit.",
+          "pos": "n"
+        },
+        {
+          "en": "o'clock",
+          "arti": "jam (untuk jam bulat, misalnya jam 9.00)",
+          "ex": "The meeting is at nine o'clock.",
+          "exArti": "Rapatnya jam sembilan.",
+          "pos": "adv"
+        },
+        {
+          "en": "half past",
+          "arti": "lewat setengah jam (half past seven = jam setengah delapan)",
+          "ex": "It's half past seven.",
+          "exArti": "Sekarang jam setengah delapan.",
+          "pos": "phr"
+        },
+        {
+          "en": "quarter",
+          "arti": "seperempat (15 menit)",
+          "ex": "It's quarter to nine.",
+          "exArti": "Sekarang jam sembilan kurang seperempat.",
+          "pos": "n"
+        },
+        {
+          "en": "morning",
+          "arti": "pagi",
+          "ex": "The roads are busy in the morning.",
+          "exArti": "Jalanan ramai di pagi hari.",
+          "pos": "n"
+        },
+        {
+          "en": "afternoon",
+          "arti": "siang, sore (sekitar jam 12 sampai 5)",
+          "ex": "The museum is quiet in the afternoon.",
+          "exArti": "Museumnya sepi di siang hari.",
+          "pos": "n"
+        },
+        {
+          "en": "evening",
+          "arti": "petang, sore menjelang malam",
+          "ex": "The beach is beautiful in the evening.",
+          "exArti": "Pantainya indah saat petang.",
+          "pos": "n"
+        },
+        {
+          "en": "night",
+          "arti": "malam",
+          "ex": "The city is beautiful at night.",
+          "exArti": "Kotanya indah di malam hari.",
+          "pos": "n"
+        },
+        {
+          "en": "midday",
+          "arti": "tengah hari, jam 12 siang",
+          "ex": "Lunch is at midday.",
+          "exArti": "Makan siangnya jam 12 siang.",
+          "pos": "n"
+        },
+        {
+          "en": "week",
+          "arti": "minggu (tujuh hari)",
+          "ex": "The course is six weeks long.",
+          "exArti": "Kursusnya enam minggu.",
+          "pos": "n"
+        },
+        {
+          "en": "month",
+          "arti": "bulan",
+          "ex": "My birthday is next month.",
+          "exArti": "Ulang tahun saya bulan depan.",
+          "pos": "n"
+        },
+        {
+          "en": "year",
+          "arti": "tahun",
+          "ex": "This is my first year in Australia.",
+          "exArti": "Ini tahun pertama saya di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "date",
+          "arti": "tanggal",
+          "ex": "Please write the date at the top.",
+          "exArti": "Tolong tulis tanggalnya di bagian atas.",
+          "pos": "n"
+        },
+        {
+          "en": "birthday",
+          "arti": "ulang tahun",
+          "ex": "Lila's birthday is on the 14th of May.",
+          "exArti": "Ulang tahun Lila tanggal 14 Mei.",
+          "pos": "n"
+        },
+        {
+          "en": "today",
+          "arti": "hari ini",
+          "ex": "Today is Monday.",
+          "exArti": "Hari ini hari Senin.",
+          "pos": "adv"
+        },
+        {
+          "en": "tomorrow",
+          "arti": "besok",
+          "ex": "The interview is tomorrow at ten.",
+          "exArti": "Wawancaranya besok jam sepuluh.",
+          "pos": "adv"
+        },
+        {
+          "en": "early",
+          "arti": "pagi-pagi; lebih awal",
+          "ex": "The first train is very early.",
+          "exArti": "Kereta pertama berangkat pagi sekali.",
+          "pos": "adj"
+        },
+        {
+          "en": "thirty",
+          "arti": "tiga puluh (beda dengan thirteen = tiga belas)",
+          "ex": "The ticket is thirty dollars, not thirteen.",
+          "exArti": "Tiketnya tiga puluh dolar, bukan tiga belas.",
+          "pos": "num"
+        },
+        {
+          "en": "first",
+          "arti": "pertama; tanggal 1",
+          "ex": "My visa starts on the first of July.",
+          "exArti": "Visa saya mulai berlaku tanggal 1 Juli.",
+          "pos": "num"
+        },
+        {
+          "en": "calendar",
+          "arti": "kalender",
+          "ex": "My calendar is full this week.",
+          "exArti": "Kalender saya penuh minggu ini.",
+          "pos": "n"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "What time is it?",
+          "arti": "Jam berapa sekarang?",
+          "note": "Cara paling umum menanyakan jam. Jawab dengan It's ..."
+        },
+        {
+          "en": "What's the time?",
+          "arti": "Jam berapa?",
+          "note": "Versi lain yang sangat umum di Australia dan Inggris."
+        },
+        {
+          "en": "It's nearly five.",
+          "arti": "Sudah hampir jam lima.",
+          "note": "Nearly artinya hampir. Berguna kalau kamu tidak perlu menyebut menit secara tepat."
+        },
+        {
+          "en": "What's the date today?",
+          "arti": "Hari ini tanggal berapa?",
+          "note": "Jawab dengan It's the ... of ..., misalnya It's the third of June."
+        },
+        {
+          "en": "What day is it today?",
+          "arti": "Hari ini hari apa?",
+          "note": "Menanyakan nama hari, bukan tanggal. Jawab: It's Tuesday."
+        },
+        {
+          "en": "When's your birthday?",
+          "arti": "Kapan ulang tahunmu?",
+          "note": "Jawab dengan It's on the ... of ... atau cukup sebut bulannya: It's in May."
+        },
+        {
+          "en": "See you on Monday.",
+          "arti": "Sampai ketemu hari Senin.",
+          "note": "Ucapan perpisahan di akhir minggu kerja. Ganti harinya sesuai situasi."
+        },
+        {
+          "en": "Is ten o'clock OK for you?",
+          "arti": "Jam sepuluh oke untukmu?",
+          "note": "Untuk mengusulkan waktu bertemu dengan sopan dan santai."
+        },
+        {
+          "en": "I'm free on Friday afternoon.",
+          "arti": "Saya luang hari Jumat siang.",
+          "note": "Free di sini artinya punya waktu luang, bukan gratis."
+        },
+        {
+          "en": "Sorry, is that thirteen or thirty?",
+          "arti": "Maaf, itu tiga belas atau tiga puluh?",
+          "note": "Kedua angka ini bunyinya mirip. Bertanya ulang itu wajar, apalagi soal harga atau jam."
+        },
+        {
+          "en": "Just a minute.",
+          "arti": "Sebentar, ya.",
+          "note": "Minta orang menunggu sebentar. Bisa juga Just a sec (lebih santai)."
+        },
+        {
+          "en": "Happy birthday!",
+          "arti": "Selamat ulang tahun!",
+          "note": "Ucapan standar. Di kantor Australia, rekan kerja sering membawa kue untuk yang berulang tahun."
+        }
+      ],
+      "grammar": {
+        "title": "Jam & preposisi waktu: in / on / at",
+        "summary": "Pakai at untuk jam, on untuk hari dan tanggal, dan in untuk bulan, tahun, serta bagian hari.",
+        "explain": [
+          "Untuk bertanya jam, bilang `What time is it?` dan jawab dengan **It's** + jam: `It's seven o'clock.` Cara paling mudah adalah menyebut angkanya saja: `It's seven fifteen` (7.15), `It's seven forty` (7.40).",
+          "Cara kedua memakai **past** (lewat) dan **to** (kurang): `quarter past seven` = 7.15, `twenty to eight` = 7.40. Hati-hati: **half past seven** artinya 7.30, yaitu 'setengah delapan' dalam bahasa Indonesia, bukan 'setengah tujuh'.",
+          "Preposisi waktu punya pola yang jelas. **at** untuk waktu yang tepat: `at 7 o'clock`, `at midday`, `at night`. **on** untuk hari dan tanggal: `on Monday`, `on the 5th of May`, `on my birthday`. **in** untuk waktu yang lebih panjang: `in May`, `in 2027`, `in the morning`.",
+          "Ingat pengecualiannya: `in the morning`, `in the afternoon`, `in the evening`, tetapi `at night`. Kalau ada nama hari, pakai on: `on Monday morning`. Di Australia orang bilang **on the weekend** (di Inggris: at the weekend).",
+          "Jangan pakai in/on/at sebelum **today, tomorrow, this, next, every**: `See you tomorrow.` `The test is next Friday`, bukan `on next Friday`.",
+          "Tanggal ditulis hari dulu lalu bulan, sama seperti di Indonesia: 14/5 atau 14 May. Tapi saat diucapkan, pakai angka urutan: `the fourteenth of May`."
+        ],
+        "table": {
+          "head": [
+            "Preposisi",
+            "Dipakai untuk",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "at",
+              "jam, waktu tepat, night",
+              "at 8.30, at midday, at night"
+            ],
+            [
+              "on",
+              "hari, tanggal, hari khusus",
+              "on Monday, on 1 July, on my birthday"
+            ],
+            [
+              "in",
+              "bulan, tahun, musim, bagian hari",
+              "in June, in 2027, in the morning"
+            ],
+            [
+              "(tanpa preposisi)",
+              "today, tomorrow, this, next, every",
+              "next week, every day"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "It's quarter past nine.",
+            "arti": "Sekarang jam sembilan lewat seperempat."
+          },
+          {
+            "en": "My English class is at seven in the evening.",
+            "arti": "Kelas bahasa Inggris saya jam tujuh malam."
+          },
+          {
+            "en": "The IELTS test is on Saturday.",
+            "arti": "Tes IELTS-nya hari Sabtu."
+          },
+          {
+            "en": "Raka's birthday is in June.",
+            "arti": "Ulang tahun Raka bulan Juni."
+          },
+          {
+            "en": "The shop is closed at night.",
+            "arti": "Tokonya tutup di malam hari."
+          },
+          {
+            "en": "My visa interview is next Tuesday.",
+            "arti": "Wawancara visa saya hari Selasa depan."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "I'm free in Monday.",
+            "right": "I'm free on Monday.",
+            "note": "Nama hari selalu memakai on."
+          },
+          {
+            "wrong": "The class is at the morning.",
+            "right": "The class is in the morning.",
+            "note": "Bagian hari memakai in: in the morning, in the afternoon, in the evening. Hanya night yang memakai at."
+          },
+          {
+            "wrong": "See you on next week.",
+            "right": "See you next week.",
+            "note": "Sebelum next, this, every, today, dan tomorrow tidak perlu preposisi."
+          },
+          {
+            "wrong": "Jam setengah tujuh = half past seven",
+            "right": "Jam setengah tujuh = half past six (6.30)",
+            "note": "Half past six artinya enam lewat setengah jam, yaitu 6.30. Jadi 'setengah tujuh' dalam bahasa Inggris adalah half past six."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "My birthday is ___ the 3rd of August.",
+            "options": [
+              "in",
+              "on",
+              "at"
+            ],
+            "answer": 1,
+            "explain": "Tanggal memakai on."
+          },
+          {
+            "type": "choice",
+            "q": "The cafe is busy ___ the afternoon.",
+            "options": [
+              "in",
+              "on",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "Bagian hari memakai in: in the afternoon."
+          },
+          {
+            "type": "choice",
+            "q": "Jam setengah delapan (7.30) dalam bahasa Inggris adalah ___.",
+            "options": [
+              "half past seven",
+              "half past eight",
+              "half seven past"
+            ],
+            "answer": 0,
+            "explain": "7.30 = tujuh lewat setengah jam = half past seven."
+          },
+          {
+            "type": "fill",
+            "q": "The supermarket is closed ___ Christmas Day. (preposisi)",
+            "answer": [
+              "on"
+            ],
+            "explain": "Hari khusus seperti Christmas Day memakai on."
+          },
+          {
+            "type": "fill",
+            "q": "Is the park safe ___ night? (preposisi)",
+            "answer": [
+              "at"
+            ],
+            "explain": "Night adalah pengecualian: at night."
+          },
+          {
+            "type": "fill",
+            "q": "It's ___ past nine. (9.15)",
+            "answer": [
+              "quarter",
+              "a quarter"
+            ],
+            "explain": "15 menit = quarter. 9.15 = quarter past nine."
+          },
+          {
+            "type": "order",
+            "words": [
+              "at",
+              "is",
+              "meeting",
+              "o'clock.",
+              "ten",
+              "The"
+            ],
+            "answer": "The meeting is at ten o'clock.",
+            "explain": "Jam yang tepat memakai at."
+          },
+          {
+            "type": "order",
+            "words": [
+              "is",
+              "My",
+              "in",
+              "birthday",
+              "December."
+            ],
+            "answer": "My birthday is in December.",
+            "explain": "Bulan memakai in."
+          },
+          {
+            "type": "fix",
+            "q": "See you on next Monday.",
+            "answer": [
+              "See you next Monday."
+            ],
+            "explain": "Sebelum next tidak perlu preposisi."
+          },
+          {
+            "type": "fix",
+            "q": "The test is in Saturday morning.",
+            "answer": [
+              "The test is on Saturday morning."
+            ],
+            "explain": "Ada nama hari (Saturday), jadi pakai on, walaupun ada kata morning."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Sekarang jam delapan lewat seperempat.",
+            "en": "It's quarter past eight."
+          },
+          {
+            "arti": "Sekarang jam setengah tujuh.",
+            "en": "It's half past six."
+          },
+          {
+            "arti": "Ulang tahun saya tanggal 2 Mei.",
+            "en": "My birthday is on the second of May."
+          },
+          {
+            "arti": "Kelas saya jam sepuluh hari Senin.",
+            "en": "My class is at ten on Monday."
+          },
+          {
+            "arti": "Kami di Melbourne bulan Juli.",
+            "en": "We're in Melbourne in July."
+          },
+          {
+            "arti": "Tokonya tutup setiap hari Minggu.",
+            "en": "The shop is closed on Sundays."
+          },
+          {
+            "arti": "Sampai ketemu minggu depan.",
+            "en": "See you next week."
+          },
+          {
+            "arti": "Lila sibuk saat akhir pekan.",
+            "en": "Lila is busy on the weekend."
+          }
+        ]
+      },
+      "tip": "Di IELTS Listening, angka dan tanggal sering keluar. Latih telingamu membedakan thirteen (tekanan di belakang: thir-TEEN) dan thirty (tekanan di depan: THIR-ty). Pola yang sama berlaku untuk fourteen/forty, fifteen/fifty, dan seterusnya."
+    },
+    {
+      "id": "l1u04",
+      "title": "Rutinitas Harian",
+      "titleEn": "Daily Routine",
+      "goal": "Bisa menceritakan kegiatan sehari-hari dengan present simple, termasuk akhiran -s/-es untuk he, she, dan it.",
+      "vocab": [
+        {
+          "en": "wake up",
+          "arti": "bangun (dari tidur)",
+          "ex": "I wake up at 5.30 every day.",
+          "exArti": "Saya bangun jam 5.30 setiap hari.",
+          "pos": "v"
+        },
+        {
+          "en": "get up",
+          "arti": "bangun dari tempat tidur, beranjak dari kasur",
+          "ex": "Lila gets up at six.",
+          "exArti": "Lila beranjak dari kasur jam enam.",
+          "pos": "v"
+        },
+        {
+          "en": "have a shower",
+          "arti": "mandi (pakai shower)",
+          "ex": "Raka has a shower after his workout.",
+          "exArti": "Raka mandi setelah olahraga.",
+          "pos": "phr"
+        },
+        {
+          "en": "brush your teeth",
+          "arti": "menggosok gigi",
+          "ex": "Dimas brushes his teeth after breakfast.",
+          "exArti": "Dimas menggosok gigi setelah sarapan.",
+          "pos": "phr"
+        },
+        {
+          "en": "get dressed",
+          "arti": "berpakaian, ganti baju",
+          "ex": "I get dressed in five minutes.",
+          "exArti": "Saya ganti baju dalam lima menit.",
+          "pos": "v"
+        },
+        {
+          "en": "have breakfast",
+          "arti": "sarapan",
+          "ex": "We have breakfast at seven.",
+          "exArti": "Kami sarapan jam tujuh.",
+          "pos": "phr"
+        },
+        {
+          "en": "go to work",
+          "arti": "berangkat kerja",
+          "ex": "Budi goes to work by motorbike.",
+          "exArti": "Budi berangkat kerja naik motor.",
+          "pos": "phr"
+        },
+        {
+          "en": "start",
+          "arti": "mulai",
+          "ex": "Work starts at eight.",
+          "exArti": "Kerjanya mulai jam delapan.",
+          "pos": "v"
+        },
+        {
+          "en": "finish",
+          "arti": "selesai; menyelesaikan",
+          "ex": "Lila finishes work at five.",
+          "exArti": "Lila selesai kerja jam lima.",
+          "pos": "v"
+        },
+        {
+          "en": "have lunch",
+          "arti": "makan siang",
+          "ex": "They have lunch at midday.",
+          "exArti": "Mereka makan siang jam 12 siang.",
+          "pos": "phr"
+        },
+        {
+          "en": "work",
+          "arti": "bekerja",
+          "ex": "Sari works in a hospital.",
+          "exArti": "Sari bekerja di rumah sakit.",
+          "pos": "v"
+        },
+        {
+          "en": "study",
+          "arti": "belajar",
+          "ex": "Raka studies English every evening.",
+          "exArti": "Raka belajar bahasa Inggris setiap malam.",
+          "pos": "v"
+        },
+        {
+          "en": "come home",
+          "arti": "pulang (ke rumah)",
+          "ex": "The kids come home from school at two.",
+          "exArti": "Anak-anak pulang sekolah jam dua.",
+          "pos": "phr"
+        },
+        {
+          "en": "cook",
+          "arti": "memasak",
+          "ex": "Ayu cooks dinner for her family.",
+          "exArti": "Ayu memasak makan malam untuk keluarganya.",
+          "pos": "v"
+        },
+        {
+          "en": "have dinner",
+          "arti": "makan malam",
+          "ex": "We have dinner together at seven.",
+          "exArti": "Kami makan malam bersama jam tujuh.",
+          "pos": "phr"
+        },
+        {
+          "en": "do the dishes",
+          "arti": "mencuci piring",
+          "ex": "Raka does the dishes after dinner.",
+          "exArti": "Raka mencuci piring setelah makan malam.",
+          "pos": "phr"
+        },
+        {
+          "en": "make the bed",
+          "arti": "merapikan tempat tidur",
+          "ex": "I make the bed every morning.",
+          "exArti": "Saya merapikan tempat tidur setiap pagi.",
+          "pos": "phr"
+        },
+        {
+          "en": "check",
+          "arti": "memeriksa, mengecek",
+          "ex": "Lila checks her emails every morning.",
+          "exArti": "Lila mengecek email setiap pagi.",
+          "pos": "v"
+        },
+        {
+          "en": "relax",
+          "arti": "bersantai",
+          "ex": "Dad relaxes after dinner.",
+          "exArti": "Ayah bersantai setelah makan malam.",
+          "pos": "v"
+        },
+        {
+          "en": "go to bed",
+          "arti": "pergi tidur",
+          "ex": "We go to bed at ten.",
+          "exArti": "Kami tidur jam sepuluh.",
+          "pos": "phr"
+        },
+        {
+          "en": "sleep",
+          "arti": "tidur",
+          "ex": "Babies sleep a lot.",
+          "exArti": "Bayi banyak tidur.",
+          "pos": "v"
+        },
+        {
+          "en": "every day",
+          "arti": "setiap hari",
+          "ex": "I practise English every day.",
+          "exArti": "Saya berlatih bahasa Inggris setiap hari.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "I'm not a morning person.",
+          "arti": "Saya bukan tipe orang pagi.",
+          "note": "Cara santai untuk bilang kamu susah bangun pagi. Lawannya: I'm a morning person."
+        },
+        {
+          "en": "What time do you get up?",
+          "arti": "Kamu bangun jam berapa?",
+          "note": "Pertanyaan umum tentang rutinitas. Jawab: I get up at six."
+        },
+        {
+          "en": "I start work at nine.",
+          "arti": "Saya mulai kerja jam sembilan.",
+          "note": "Pola berguna untuk menjelaskan jadwal kerja. Ganti jamnya sesuai jadwalmu."
+        },
+        {
+          "en": "I'm off to work.",
+          "arti": "Saya berangkat kerja dulu, ya.",
+          "note": "Diucapkan saat pamit berangkat kerja. Santai dan sangat umum."
+        },
+        {
+          "en": "I'm home!",
+          "arti": "Aku pulang!",
+          "note": "Diucapkan saat masuk rumah, seperti 'aku pulang' kepada orang di rumah."
+        },
+        {
+          "en": "On weekdays, I get up early.",
+          "arti": "Pada hari kerja, saya bangun pagi.",
+          "note": "Weekdays adalah Senin sampai Jumat. Pola ini bagus untuk menjawab pertanyaan tentang rutinitas di IELTS."
+        },
+        {
+          "en": "It's my day off.",
+          "arti": "Hari ini saya libur.",
+          "note": "Day off adalah hari libur dari kerja, bukan hari libur nasional."
+        },
+        {
+          "en": "I'm running late.",
+          "arti": "Saya agak terlambat.",
+          "note": "Kirim pesan ini kalau kamu akan telat datang. Sopan dan sangat umum di tempat kerja."
+        },
+        {
+          "en": "Time for bed.",
+          "arti": "Waktunya tidur.",
+          "note": "Ungkapan santai di rumah, misalnya kepada pasangan atau anak."
+        },
+        {
+          "en": "Have a good day at work.",
+          "arti": "Semoga lancar kerjanya hari ini.",
+          "note": "Ucapan hangat saat pasangan atau teman serumah berangkat kerja."
+        },
+        {
+          "en": "I need a coffee first.",
+          "arti": "Saya butuh kopi dulu.",
+          "note": "Ungkapan santai di pagi hari. Orang Australia sangat suka kopi."
+        }
+      ],
+      "grammar": {
+        "title": "Present simple: kalimat positif",
+        "summary": "Pakai present simple untuk kebiasaan dan rutinitas. Untuk he/she/it, kata kerjanya diberi -s atau -es.",
+        "explain": [
+          "Present simple dipakai untuk hal yang terjadi rutin atau selalu benar: kebiasaan, jadwal, dan fakta. `I wake up at six.` `Lila works in a hospital.` Kata seperti every day, on Mondays, dan in the morning sering muncul bersama tense ini.",
+          "Untuk I, you, we, dan they, pakai bentuk dasar kata kerja: `I work`, `they study`. Untuk **he, she, it** (termasuk satu nama orang atau satu benda), kata kerjanya **wajib** diberi akhiran **-s**: `he works`, `Raka studies`, `the bus stops`. Bahasa Indonesia tidak punya aturan ini, jadi -s ini paling sering terlupa.",
+          "Aturan ejaan: kebanyakan cukup tambah **-s** (works, starts). Kata kerja berakhiran **-sh, -ch, -ss, -x, -o** ditambah **-es**: `finishes`, `watches`, `goes`, `does`. Konsonan + **y** menjadi **-ies**: `study` jadi `studies`. Tapi vokal + y cukup -s: `play` jadi `plays`.",
+          "Ada satu yang tidak beraturan: **have** menjadi **has** untuk he/she/it: `She has breakfast at seven.` Ingat juga, am/is/are tidak dipakai bersama kata kerja biasa: `I work`, bukan `I am work`."
+        ],
+        "table": {
+          "head": [
+            "Subjek / kata kerja",
+            "Aturan",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "bentuk dasar",
+              "I start work at eight."
+            ],
+            [
+              "he / she / it",
+              "+ -s",
+              "She starts work at eight."
+            ],
+            [
+              "akhiran -sh, -ch, -ss, -x, -o",
+              "+ -es",
+              "He finishes / goes / watches."
+            ],
+            [
+              "konsonan + y",
+              "y jadi -ies",
+              "She studies every night."
+            ],
+            [
+              "have",
+              "has",
+              "He has a shower at six."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I get up at 5.30 on weekdays.",
+            "arti": "Saya bangun jam 5.30 pada hari kerja."
+          },
+          {
+            "en": "Lila goes to work by bus.",
+            "arti": "Lila berangkat kerja naik bus."
+          },
+          {
+            "en": "Raka studies English for an hour every evening.",
+            "arti": "Raka belajar bahasa Inggris satu jam setiap malam."
+          },
+          {
+            "en": "My mum cooks nasi goreng for breakfast.",
+            "arti": "Ibu saya memasak nasi goreng untuk sarapan."
+          },
+          {
+            "en": "We have dinner together on Fridays.",
+            "arti": "Kami makan malam bersama setiap hari Jumat."
+          },
+          {
+            "en": "The shop opens at nine and closes at five.",
+            "arti": "Tokonya buka jam sembilan dan tutup jam lima."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "She work in a hospital.",
+            "right": "She works in a hospital.",
+            "note": "He, she, it, dan satu orang wajib memakai kata kerja + -s."
+          },
+          {
+            "wrong": "I am work in Jakarta.",
+            "right": "I work in Jakarta.",
+            "note": "Jangan gabungkan am/is/are dengan kata kerja biasa dalam present simple."
+          },
+          {
+            "wrong": "He haves breakfast at seven.",
+            "right": "He has breakfast at seven.",
+            "note": "Have tidak beraturan. Untuk he/she/it, bentuknya has."
+          },
+          {
+            "wrong": "My parents lives in Malang.",
+            "right": "My parents live in Malang.",
+            "note": "My parents jamak (they), jadi tanpa -s. Akhiran -s hanya untuk he, she, it."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Lila ___ to work at eight.",
+            "options": [
+              "go",
+              "goes",
+              "gos"
+            ],
+            "answer": 1,
+            "explain": "Lila = she, jadi + -es: goes."
+          },
+          {
+            "type": "choice",
+            "q": "My grandparents ___ in a small village.",
+            "options": [
+              "live",
+              "lives",
+              "living"
+            ],
+            "answer": 0,
+            "explain": "My grandparents jamak (they), jadi bentuk dasar: live."
+          },
+          {
+            "type": "choice",
+            "q": "Dimas ___ the dishes after dinner.",
+            "options": [
+              "do",
+              "does",
+              "dos"
+            ],
+            "answer": 1,
+            "explain": "Dimas = he. Do berakhiran -o, jadi does."
+          },
+          {
+            "type": "fill",
+            "q": "Raka ___ English every day. (study)",
+            "answer": [
+              "studies"
+            ],
+            "explain": "Konsonan + y menjadi -ies: studies."
+          },
+          {
+            "type": "fill",
+            "q": "Sari ___ a shower in the morning. (have)",
+            "answer": [
+              "has"
+            ],
+            "explain": "Have menjadi has untuk she."
+          },
+          {
+            "type": "fill",
+            "q": "My shift ___ at six. (finish)",
+            "answer": [
+              "finishes"
+            ],
+            "explain": "My shift = it. Finish berakhiran -sh, jadi finishes."
+          },
+          {
+            "type": "order",
+            "words": [
+              "at",
+              "wakes",
+              "every",
+              "up",
+              "five",
+              "Budi",
+              "day."
+            ],
+            "answer": "Budi wakes up at five every day.",
+            "explain": "Subjek + kata kerja (+ -s) + jam + every day."
+          },
+          {
+            "type": "order",
+            "words": [
+              "watches",
+              "after",
+              "TV",
+              "dinner.",
+              "She"
+            ],
+            "answer": "She watches TV after dinner.",
+            "explain": "She + watches (watch berakhiran -ch, jadi + -es)."
+          },
+          {
+            "type": "fix",
+            "q": "He work in a cafe in Perth.",
+            "answer": [
+              "He works in a cafe in Perth."
+            ],
+            "explain": "He wajib memakai kata kerja + -s: works."
+          },
+          {
+            "type": "fix",
+            "q": "My sister go to bed at ten.",
+            "answer": [
+              "My sister goes to bed at ten."
+            ],
+            "explain": "My sister = she, jadi goes."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya bangun jam lima setiap hari.",
+            "en": "I wake up at five every day."
+          },
+          {
+            "arti": "Lila mulai kerja jam delapan.",
+            "en": "Lila starts work at eight."
+          },
+          {
+            "arti": "Raka mandi di pagi hari.",
+            "en": "Raka has a shower in the morning."
+          },
+          {
+            "arti": "Ayah saya pulang jam enam.",
+            "en": "My dad comes home at six."
+          },
+          {
+            "arti": "Dia (perempuan) belajar bahasa Inggris setiap malam.",
+            "en": "She studies English every night."
+          },
+          {
+            "arti": "Dimas merapikan tempat tidur setiap pagi.",
+            "en": "Dimas makes the bed every morning."
+          },
+          {
+            "arti": "Tokonya buka jam sembilan pagi.",
+            "en": "The shop opens at nine in the morning."
+          },
+          {
+            "arti": "Kakak perempuan saya bekerja di sebuah kafe di Perth.",
+            "en": "My older sister works in a cafe in Perth."
+          }
+        ]
+      },
+      "tip": "Saat berbicara cepat, bunyi -s di akhir kata kerja sering hilang. Ucapkan dengan sengaja dan jelas: works, goes, watches. Penguji IELTS memperhatikan kesalahan kecil yang terus berulang seperti ini."
+    },
+    {
+      "id": "l1u05",
+      "title": "Hobi & Akhir Pekan",
+      "titleEn": "Hobbies & Weekends",
+      "goal": "Bisa bertanya dan menjawab tentang hobi dan akhir pekan dengan do/does, don't/doesn't, dan like + -ing.",
+      "vocab": [
+        {
+          "en": "hobby",
+          "arti": "hobi",
+          "ex": "Drawing is my favourite hobby.",
+          "exArti": "Menggambar hobi kesukaan saya.",
+          "pos": "n"
+        },
+        {
+          "en": "free time",
+          "arti": "waktu luang",
+          "ex": "I don't have much free time.",
+          "exArti": "Saya tidak punya banyak waktu luang.",
+          "pos": "n"
+        },
+        {
+          "en": "weekend",
+          "arti": "akhir pekan",
+          "ex": "Lila visits her parents on the weekend.",
+          "exArti": "Lila mengunjungi orang tuanya saat akhir pekan.",
+          "pos": "n"
+        },
+        {
+          "en": "draw",
+          "arti": "menggambar",
+          "ex": "Do you draw people or places?",
+          "exArti": "Kamu menggambar orang atau tempat?",
+          "pos": "v"
+        },
+        {
+          "en": "sketchbook",
+          "arti": "buku sketsa",
+          "ex": "My sketchbook is always in my bag.",
+          "exArti": "Buku sketsa saya selalu ada di tas.",
+          "pos": "n"
+        },
+        {
+          "en": "pencil",
+          "arti": "pensil",
+          "ex": "I only draw with a pencil.",
+          "exArti": "Saya hanya menggambar pakai pensil.",
+          "pos": "n"
+        },
+        {
+          "en": "paint",
+          "arti": "melukis; mengecat",
+          "ex": "Sari paints with watercolours.",
+          "exArti": "Sari melukis dengan cat air.",
+          "pos": "v"
+        },
+        {
+          "en": "work out",
+          "arti": "berolahraga, latihan fisik",
+          "ex": "Raka works out in the park three times a week.",
+          "exArti": "Raka berolahraga di taman tiga kali seminggu.",
+          "pos": "v"
+        },
+        {
+          "en": "push-up",
+          "arti": "push-up",
+          "ex": "Raka does 50 push-ups every morning.",
+          "exArti": "Raka melakukan 50 push-up setiap pagi.",
+          "pos": "n"
+        },
+        {
+          "en": "pull-up",
+          "arti": "pull-up",
+          "ex": "Pull-ups are hard for me.",
+          "exArti": "Pull-up itu berat buat saya.",
+          "pos": "n"
+        },
+        {
+          "en": "park",
+          "arti": "taman",
+          "ex": "The park near my house is quiet in the morning.",
+          "exArti": "Taman dekat rumah saya sepi di pagi hari.",
+          "pos": "n"
+        },
+        {
+          "en": "run",
+          "arti": "berlari",
+          "ex": "Dimas runs five kilometres on Sundays.",
+          "exArti": "Dimas lari lima kilometer setiap hari Minggu.",
+          "pos": "v"
+        },
+        {
+          "en": "swim",
+          "arti": "berenang",
+          "ex": "Ayu swims at the beach in summer.",
+          "exArti": "Ayu berenang di pantai saat musim panas.",
+          "pos": "v"
+        },
+        {
+          "en": "read",
+          "arti": "membaca",
+          "ex": "I read before bed.",
+          "exArti": "Saya membaca sebelum tidur.",
+          "pos": "v"
+        },
+        {
+          "en": "watch",
+          "arti": "menonton",
+          "ex": "We watch a movie every Friday night.",
+          "exArti": "Kami menonton film setiap Jumat malam.",
+          "pos": "v"
+        },
+        {
+          "en": "movie",
+          "arti": "film",
+          "ex": "This movie is really good.",
+          "exArti": "Film ini bagus banget.",
+          "pos": "n"
+        },
+        {
+          "en": "listen to",
+          "arti": "mendengarkan",
+          "ex": "I listen to podcasts on the train.",
+          "exArti": "Saya mendengarkan podcast di kereta.",
+          "pos": "v"
+        },
+        {
+          "en": "music",
+          "arti": "musik",
+          "ex": "Lila doesn't like loud music.",
+          "exArti": "Lila tidak suka musik yang keras.",
+          "pos": "n"
+        },
+        {
+          "en": "play",
+          "arti": "bermain, main",
+          "ex": "My brother plays video games all day.",
+          "exArti": "Adik saya main video game seharian.",
+          "pos": "v"
+        },
+        {
+          "en": "badminton",
+          "arti": "bulu tangkis",
+          "ex": "Badminton is very popular in Indonesia.",
+          "exArti": "Bulu tangkis sangat populer di Indonesia.",
+          "pos": "n"
+        },
+        {
+          "en": "love",
+          "arti": "sangat suka; cinta",
+          "ex": "I love Australian coffee.",
+          "exArti": "Saya suka sekali kopi Australia.",
+          "pos": "v"
+        },
+        {
+          "en": "hate",
+          "arti": "benci, sangat tidak suka",
+          "ex": "I hate cold weather.",
+          "exArti": "Saya benci cuaca dingin.",
+          "pos": "v"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "What do you do in your free time?",
+          "arti": "Apa yang kamu lakukan di waktu luang?",
+          "note": "Pertanyaan klasik di IELTS Speaking Part 1 dan saat berkenalan. Siapkan jawaban dua kalimat."
+        },
+        {
+          "en": "What are you up to this weekend?",
+          "arti": "Akhir pekan ini kamu ada acara apa?",
+          "note": "Pertanyaan santai yang sangat umum di kantor Australia, biasanya hari Jumat."
+        },
+        {
+          "en": "Have a good weekend!",
+          "arti": "Selamat berakhir pekan!",
+          "note": "Ucapan perpisahan standar di hari Jumat. Jawab: You too!"
+        },
+        {
+          "en": "I'm into drawing.",
+          "arti": "Saya lagi suka menggambar.",
+          "note": "Be into something artinya sedang tertarik atau hobi. Santai dan natural."
+        },
+        {
+          "en": "I'm not really into sport.",
+          "arti": "Saya kurang suka olahraga.",
+          "note": "Cara halus untuk bilang tidak suka. Di Australia dan Inggris, orang biasanya bilang sport (tanpa -s) untuk olahraga secara umum."
+        },
+        {
+          "en": "Me too.",
+          "arti": "Saya juga.",
+          "note": "Untuk setuju dengan kalimat positif, misalnya I love movies. Me too."
+        },
+        {
+          "en": "Me neither.",
+          "arti": "Saya juga tidak.",
+          "note": "Untuk setuju dengan kalimat negatif, misalnya I don't like horror movies. Me neither."
+        },
+        {
+          "en": "That sounds fun!",
+          "arti": "Kedengarannya seru!",
+          "note": "Tanggapan ramah saat seseorang menceritakan rencana atau hobinya."
+        },
+        {
+          "en": "Do you want to come?",
+          "arti": "Kamu mau ikut?",
+          "note": "Untuk mengajak seseorang ikut kegiatanmu. Santai dan sopan."
+        },
+        {
+          "en": "Nothing much.",
+          "arti": "Tidak ada yang spesial.",
+          "note": "Jawaban santai untuk What are you up to? kalau kamu tidak punya rencana."
+        },
+        {
+          "en": "What kind of music do you like?",
+          "arti": "Kamu suka musik jenis apa?",
+          "note": "Pertanyaan ringan untuk membuka obrolan. Ganti music dengan movies atau books."
+        }
+      ],
+      "grammar": {
+        "title": "Present simple: negatif & tanya (do/does), like + -ing",
+        "summary": "Pakai don't/doesn't untuk kalimat negatif dan Do/Does di awal untuk bertanya. Setelah like, love, dan hate, pakai kata kerja + -ing.",
+        "explain": [
+          "Untuk kalimat negatif present simple, tambahkan **don't** (do not) atau **doesn't** (does not) sebelum kata kerja: `I don't draw people.` `Raka doesn't play football.` Pakai doesn't untuk he, she, dan it.",
+          "Untuk pertanyaan, taruh **Do** atau **Does** di depan subjek: `Do you swim?` `Does Lila like movies?` Jawaban singkatnya: `Yes, I do.` / `No, she doesn't.` Dengan kata tanya, polanya: `What do you do on the weekend?`",
+          "Aturan penting: kalau sudah ada **does** atau **doesn't**, -s pindah ke does, sehingga kata kerjanya kembali ke **bentuk dasar**. `She doesn't like`, bukan `She doesn't likes`. `Does he play?`, bukan `Does he plays?`",
+          "Jangan pakai to be untuk kalimat dengan kata kerja biasa: `I don't like`, bukan `I'm not like`. Am/is/are hanya dipakai dengan kata sifat, kata benda, atau tempat.",
+          "Untuk membicarakan kegiatan yang kamu suka atau tidak suka, pakai **like / love / hate + kata kerja -ing**: `I like drawing.` `Lila hates running.` Kalau yang disukai berupa benda, langsung sebut bendanya: `I like music.`"
+        ],
+        "table": {
+          "head": [
+            "Subjek",
+            "Negatif",
+            "Tanya",
+            "Jawaban singkat"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "I don't swim.",
+              "Do you swim?",
+              "Yes, I do. / No, I don't."
+            ],
+            [
+              "he / she / it",
+              "She doesn't swim.",
+              "Does she swim?",
+              "Yes, she does. / No, she doesn't."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I don't watch TV on weekdays.",
+            "arti": "Saya tidak menonton TV pada hari kerja."
+          },
+          {
+            "en": "Lila doesn't like horror movies.",
+            "arti": "Lila tidak suka film horor."
+          },
+          {
+            "en": "Do you play badminton? Yes, I do.",
+            "arti": "Kamu main bulu tangkis? Iya."
+          },
+          {
+            "en": "Does Raka work out on Sundays?",
+            "arti": "Apakah Raka berolahraga setiap hari Minggu?"
+          },
+          {
+            "en": "What do you do on the weekend?",
+            "arti": "Apa yang kamu lakukan saat akhir pekan?"
+          },
+          {
+            "en": "I love drawing, but I hate painting.",
+            "arti": "Saya suka sekali menggambar, tapi saya benci melukis."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "She doesn't likes coffee.",
+            "right": "She doesn't like coffee.",
+            "note": "Setelah doesn't, kata kerja kembali ke bentuk dasar. Akhiran -s sudah ada di does."
+          },
+          {
+            "wrong": "I'm not like sport.",
+            "right": "I don't like sport.",
+            "note": "Like adalah kata kerja biasa, jadi negatifnya memakai don't, bukan am not."
+          },
+          {
+            "wrong": "What you do on the weekend?",
+            "right": "What do you do on the weekend?",
+            "note": "Pertanyaan dengan kata kerja biasa butuh do/does setelah kata tanya."
+          },
+          {
+            "wrong": "I like listen music.",
+            "right": "I like listening to music.",
+            "note": "Setelah like, pakai kata kerja -ing. Dan listen selalu diikuti to: listen to music."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "___ Lila like spicy food?",
+            "options": [
+              "Do",
+              "Does",
+              "Is"
+            ],
+            "answer": 1,
+            "explain": "Lila = she, jadi pertanyaannya memakai Does."
+          },
+          {
+            "type": "choice",
+            "q": "Raka ___ play video games.",
+            "options": [
+              "don't",
+              "doesn't",
+              "isn't"
+            ],
+            "answer": 1,
+            "explain": "Raka = he, jadi doesn't. Play kata kerja biasa, jadi bukan isn't."
+          },
+          {
+            "type": "choice",
+            "q": "I love ___ in my sketchbook.",
+            "options": [
+              "draw",
+              "drawing",
+              "draws"
+            ],
+            "answer": 1,
+            "explain": "Setelah love, pakai kata kerja -ing: drawing."
+          },
+          {
+            "type": "fill",
+            "q": "___ you work out in the morning? (do/does)",
+            "answer": [
+              "Do"
+            ],
+            "explain": "You memakai Do."
+          },
+          {
+            "type": "fill",
+            "q": "My parents ___ like loud music. (negatif)",
+            "answer": [
+              "don't",
+              "do not"
+            ],
+            "explain": "My parents = they, jadi don't."
+          },
+          {
+            "type": "fill",
+            "q": "Does Sari swim? No, she ___.",
+            "answer": [
+              "doesn't",
+              "does not"
+            ],
+            "explain": "Jawaban singkat mengikuti kata bantunya: No, she doesn't."
+          },
+          {
+            "type": "order",
+            "words": [
+              "you",
+              "like",
+              "watching",
+              "movies?",
+              "Do"
+            ],
+            "answer": "Do you like watching movies?",
+            "explain": "Do + subjek + like + kata kerja -ing."
+          },
+          {
+            "type": "order",
+            "words": [
+              "badminton.",
+              "Dimas",
+              "play",
+              "doesn't"
+            ],
+            "answer": "Dimas doesn't play badminton.",
+            "explain": "Subjek + doesn't + kata kerja bentuk dasar."
+          },
+          {
+            "type": "fix",
+            "q": "He don't watch TV.",
+            "answer": [
+              "He doesn't watch TV.",
+              "He does not watch TV."
+            ],
+            "explain": "He memakai doesn't, bukan don't."
+          },
+          {
+            "type": "fix",
+            "q": "Does Lila likes music?",
+            "answer": [
+              "Does Lila like music?"
+            ],
+            "explain": "Setelah does, kata kerja kembali ke bentuk dasar: like."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya suka menggambar di malam hari.",
+            "en": "I like drawing at night."
+          },
+          {
+            "arti": "Lila tidak suka bangun pagi.",
+            "en": "Lila doesn't like getting up early."
+          },
+          {
+            "arti": "Kamu main bulu tangkis?",
+            "en": "Do you play badminton?"
+          },
+          {
+            "arti": "Apakah Raka olahraga di taman?",
+            "en": "Does Raka work out in the park?"
+          },
+          {
+            "arti": "Ayah saya tidak suka film horor.",
+            "en": "My dad doesn't like horror movies."
+          },
+          {
+            "arti": "Apa yang Dimas lakukan saat akhir pekan?",
+            "en": "What does Dimas do on the weekend?"
+          },
+          {
+            "arti": "Saya suka mendengarkan musik di kereta.",
+            "en": "I like listening to music on the train."
+          },
+          {
+            "arti": "Sari tidak suka lari, tapi dia suka sekali berenang.",
+            "en": "Sari doesn't like running, but she loves swimming."
+          }
+        ]
+      },
+      "tip": "Saat ditanya tentang hobi di IELTS Speaking Part 1, jangan cuma menjawab Yes atau No. Tambahkan satu detail atau alasan, misalnya: I love drawing because it helps me relax."
+    },
+    {
+      "id": "l1u06",
+      "title": "Makanan & Minuman",
+      "titleEn": "Food & Drink",
+      "goal": "Bisa membicarakan dan memesan makanan serta minuman dengan a/an, bentuk jamak, dan some/any.",
+      "vocab": [
+        {
+          "en": "rice",
+          "arti": "nasi; beras",
+          "ex": "We eat rice every day.",
+          "exArti": "Kami makan nasi setiap hari.",
+          "pos": "n"
+        },
+        {
+          "en": "bread",
+          "arti": "roti",
+          "ex": "I have bread and eggs for breakfast.",
+          "exArti": "Saya sarapan roti dan telur.",
+          "pos": "n"
+        },
+        {
+          "en": "egg",
+          "arti": "telur",
+          "ex": "I need two eggs for this cake.",
+          "exArti": "Saya butuh dua butir telur untuk kue ini.",
+          "pos": "n"
+        },
+        {
+          "en": "chicken",
+          "arti": "ayam (daging ayam)",
+          "ex": "Do you want some chicken?",
+          "exArti": "Kamu mau ayam?",
+          "pos": "n"
+        },
+        {
+          "en": "meat",
+          "arti": "daging",
+          "ex": "Ayu doesn't eat meat.",
+          "exArti": "Ayu tidak makan daging.",
+          "pos": "n"
+        },
+        {
+          "en": "fish",
+          "arti": "ikan",
+          "ex": "Fish is cheap at the market.",
+          "exArti": "Ikan murah di pasar.",
+          "pos": "n"
+        },
+        {
+          "en": "vegetable",
+          "arti": "sayur",
+          "ex": "Eat your vegetables!",
+          "exArti": "Habiskan sayurmu!",
+          "pos": "n"
+        },
+        {
+          "en": "fruit",
+          "arti": "buah",
+          "ex": "I eat some fruit after lunch.",
+          "exArti": "Saya makan buah setelah makan siang.",
+          "pos": "n"
+        },
+        {
+          "en": "apple",
+          "arti": "apel",
+          "ex": "I have an apple in my bag.",
+          "exArti": "Saya punya sebuah apel di tas.",
+          "pos": "n"
+        },
+        {
+          "en": "banana",
+          "arti": "pisang",
+          "ex": "Bananas are cheap in Indonesia.",
+          "exArti": "Pisang murah di Indonesia.",
+          "pos": "n"
+        },
+        {
+          "en": "potato",
+          "arti": "kentang (jamak: potatoes)",
+          "ex": "We need three potatoes.",
+          "exArti": "Kita butuh tiga buah kentang.",
+          "pos": "n"
+        },
+        {
+          "en": "tomato",
+          "arti": "tomat (jamak: tomatoes)",
+          "ex": "Put some tomatoes in the salad.",
+          "exArti": "Masukkan beberapa tomat ke salad.",
+          "pos": "n"
+        },
+        {
+          "en": "noodles",
+          "arti": "mi",
+          "ex": "Instant noodles are my favourite late-night snack.",
+          "exArti": "Mi instan camilan malam kesukaan saya.",
+          "pos": "n"
+        },
+        {
+          "en": "cheese",
+          "arti": "keju",
+          "ex": "Do you want cheese on your sandwich?",
+          "exArti": "Kamu mau keju di sandwich-mu?",
+          "pos": "n"
+        },
+        {
+          "en": "milk",
+          "arti": "susu",
+          "ex": "I don't drink milk.",
+          "exArti": "Saya tidak minum susu.",
+          "pos": "n"
+        },
+        {
+          "en": "juice",
+          "arti": "jus",
+          "ex": "Orange juice is my favourite drink.",
+          "exArti": "Jus jeruk minuman kesukaan saya.",
+          "pos": "n"
+        },
+        {
+          "en": "coffee",
+          "arti": "kopi",
+          "ex": "I have a coffee every morning.",
+          "exArti": "Saya minum secangkir kopi setiap pagi.",
+          "pos": "n"
+        },
+        {
+          "en": "tea",
+          "arti": "teh",
+          "ex": "My grandma drinks sweet tea.",
+          "exArti": "Nenek saya minum teh manis.",
+          "pos": "n"
+        },
+        {
+          "en": "sugar",
+          "arti": "gula",
+          "ex": "No sugar for me, thanks.",
+          "exArti": "Tanpa gula untuk saya, terima kasih.",
+          "pos": "n"
+        },
+        {
+          "en": "hungry",
+          "arti": "lapar",
+          "ex": "I'm always hungry after training.",
+          "exArti": "Saya selalu lapar setelah latihan.",
+          "pos": "adj"
+        },
+        {
+          "en": "thirsty",
+          "arti": "haus",
+          "ex": "Are you thirsty? There's water in the fridge.",
+          "exArti": "Kamu haus? Ada air di kulkas.",
+          "pos": "adj"
+        },
+        {
+          "en": "spicy",
+          "arti": "pedas",
+          "ex": "This sambal is very spicy.",
+          "exArti": "Sambal ini pedas sekali.",
+          "pos": "adj"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Can I have a flat white, please?",
+          "arti": "Saya pesan satu flat white, ya.",
+          "note": "Cara sopan memesan di kafe. Flat white adalah kopi susu khas Australia."
+        },
+        {
+          "en": "I'd like the chicken, please.",
+          "arti": "Saya mau yang ayam.",
+          "note": "I'd like terdengar lebih sopan daripada I want saat memesan makanan."
+        },
+        {
+          "en": "Is it spicy?",
+          "arti": "Apakah ini pedas?",
+          "note": "Berguna di restoran Asia di Australia. Pedas versi Australia biasanya lebih ringan daripada di Indonesia."
+        },
+        {
+          "en": "Not too spicy, please.",
+          "arti": "Jangan terlalu pedas, ya.",
+          "note": "Permintaan sopan saat memesan."
+        },
+        {
+          "en": "For here or takeaway?",
+          "arti": "Makan di sini atau dibawa pulang?",
+          "note": "Pertanyaan kasir di Australia. Orang Australia bilang takeaway, bukan to go."
+        },
+        {
+          "en": "Takeaway, please.",
+          "arti": "Dibawa pulang, ya.",
+          "note": "Jawaban singkat. Kalau mau makan di tempat: For here, please."
+        },
+        {
+          "en": "I'm starving!",
+          "arti": "Lapar banget!",
+          "note": "Cara santai dan berlebihan untuk bilang sangat lapar. Jangan dipakai dalam situasi formal."
+        },
+        {
+          "en": "It's delicious.",
+          "arti": "Enak sekali.",
+          "note": "Pujian untuk makanan. Versi santai: It's really good."
+        },
+        {
+          "en": "Do you have any vegetarian options?",
+          "arti": "Ada pilihan menu vegetarian?",
+          "note": "Pertanyaan sopan kalau kamu tidak makan daging."
+        },
+        {
+          "en": "Can we get the bill, please?",
+          "arti": "Minta bonnya, ya.",
+          "note": "Diucapkan di restoran saat mau membayar. Di banyak kafe Australia, kamu langsung bayar di kasir."
+        },
+        {
+          "en": "Help yourself.",
+          "arti": "Silakan ambil sendiri.",
+          "note": "Diucapkan tuan rumah saat mempersilakan tamu mengambil makanan atau minuman."
+        }
+      ],
+      "grammar": {
+        "title": "a/an, jamak, countable & uncountable, some/any",
+        "summary": "Pakai a/an untuk satu benda yang bisa dihitung, -s untuk jamak, dan some/any untuk jumlah yang tidak disebutkan.",
+        "explain": [
+          "Dalam bahasa Inggris, satu benda yang bisa dihitung (**countable**) tidak boleh berdiri sendiri. Harus ada **a/an** (atau my, the, dan sejenisnya): `I have an apple`, bukan `I have apple`. Pakai **an** sebelum bunyi vokal (`an egg`, `an hour`) dan **a** sebelum bunyi konsonan (`a banana`, `a university`).",
+          "Kalau jumlahnya lebih dari satu, kata bendanya wajib diberi **-s**: `two eggs`, `three bananas`. Bahasa Indonesia tidak selalu menandai jamak, jadi -s ini sering terlupa. Kata berakhiran -o, -sh, -ch biasanya ditambah **-es**: `potatoes`, `tomatoes`, `sandwiches`.",
+          "Beberapa kata benda tidak bisa dihitung (**uncountable**), misalnya **rice, water, milk, bread, sugar, meat, cheese**. Kata ini tidak memakai a/an dan tidak diberi -s: `some rice`, bukan `a rice` atau `rices`. Untuk menghitungnya, pakai wadah atau satuan: `a cup of tea`, `a bottle of water`, `a slice of bread`.",
+          "**some** dipakai di kalimat positif dan saat menawarkan atau meminta: `I need some eggs.` `Do you want some tea?` **any** dipakai di kalimat negatif dan pertanyaan biasa: `We don't have any milk.` `Is there any bread?` Keduanya dipakai dengan kata benda jamak dan uncountable.",
+          "Di kafe, minuman sering dihitung sebagai satu porsi: `a coffee`, `two teas`, artinya 'secangkir kopi' dan 'dua cangkir teh'."
+        ],
+        "table": {
+          "head": [
+            "Jenis",
+            "Contoh",
+            "some / any"
+          ],
+          "rows": [
+            [
+              "countable, satu",
+              "an egg, a banana",
+              "(pakai a/an)"
+            ],
+            [
+              "countable, jamak",
+              "eggs, bananas",
+              "some eggs / any eggs"
+            ],
+            [
+              "uncountable",
+              "rice, milk, water",
+              "some milk / any milk"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I have an egg and some toast for breakfast.",
+            "arti": "Saya sarapan sebutir telur dan roti panggang."
+          },
+          {
+            "en": "We need some potatoes and tomatoes.",
+            "arti": "Kita butuh kentang dan tomat."
+          },
+          {
+            "en": "We don't have any milk.",
+            "arti": "Kita tidak punya susu sama sekali."
+          },
+          {
+            "en": "Do you want some rice?",
+            "arti": "Kamu mau nasi?"
+          },
+          {
+            "en": "Can I have a glass of water, please?",
+            "arti": "Boleh minta segelas air?"
+          },
+          {
+            "en": "Raka eats three eggs after training.",
+            "arti": "Raka makan tiga butir telur setelah latihan."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "I want to eat apple.",
+            "right": "I want to eat an apple.",
+            "note": "Satu benda countable butuh a/an. Apple diawali bunyi vokal, jadi an."
+          },
+          {
+            "wrong": "I have three banana.",
+            "right": "I have three bananas.",
+            "note": "Lebih dari satu berarti jamak, jadi wajib + -s."
+          },
+          {
+            "wrong": "Can I have a rice?",
+            "right": "Can I have some rice?",
+            "note": "Rice uncountable, jadi tidak memakai a. Pakai some, atau a bowl of rice."
+          },
+          {
+            "wrong": "We don't have some milk.",
+            "right": "We don't have any milk.",
+            "note": "Kalimat negatif memakai any, bukan some."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "I eat ___ egg every morning.",
+            "options": [
+              "a",
+              "an",
+              "some"
+            ],
+            "answer": 1,
+            "explain": "Egg diawali bunyi vokal dan tunggal, jadi an."
+          },
+          {
+            "type": "choice",
+            "q": "Is there ___ sugar in this tea?",
+            "options": [
+              "a",
+              "any",
+              "an"
+            ],
+            "answer": 1,
+            "explain": "Sugar uncountable, dan dalam pertanyaan biasa kita pakai any."
+          },
+          {
+            "type": "choice",
+            "q": "We need three ___.",
+            "options": [
+              "tomato",
+              "tomatos",
+              "tomatoes"
+            ],
+            "answer": 2,
+            "explain": "Tomato berakhiran -o, jadi jamaknya tomatoes."
+          },
+          {
+            "type": "fill",
+            "q": "Can I have ___ water, please? (some/any)",
+            "answer": [
+              "some"
+            ],
+            "explain": "Untuk meminta sesuatu, pakai some."
+          },
+          {
+            "type": "fill",
+            "q": "Sorry, we don't have ___ bread today. (some/any)",
+            "answer": [
+              "any"
+            ],
+            "explain": "Kalimat negatif memakai any."
+          },
+          {
+            "type": "fill",
+            "q": "Lila has ___ orange in her bag. (a/an)",
+            "answer": [
+              "an"
+            ],
+            "explain": "Orange diawali bunyi vokal, jadi an."
+          },
+          {
+            "type": "order",
+            "words": [
+              "potatoes",
+              "for",
+              "dinner.",
+              "need",
+              "some",
+              "We"
+            ],
+            "answer": "We need some potatoes for dinner.",
+            "explain": "Kalimat positif dengan jamak memakai some."
+          },
+          {
+            "type": "order",
+            "words": [
+              "have",
+              "any",
+              "you",
+              "Do",
+              "vegetables?"
+            ],
+            "answer": "Do you have any vegetables?",
+            "explain": "Pertanyaan biasa memakai any. Vegetables jamak."
+          },
+          {
+            "type": "fix",
+            "q": "My mum buys five potato.",
+            "answer": [
+              "My mum buys five potatoes."
+            ],
+            "explain": "Lebih dari satu kentang, jadi jamak: potatoes."
+          },
+          {
+            "type": "fix",
+            "q": "Can I have a rice, please?",
+            "answer": [
+              "Can I have some rice, please?",
+              "Can I have rice, please?",
+              "Can I have a bowl of rice, please?"
+            ],
+            "explain": "Rice uncountable, jadi tidak memakai a. Pakai some atau a bowl of."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Boleh minta dua kopi?",
+            "en": "Can I have two coffees, please?"
+          },
+          {
+            "arti": "Saya lapar. Ada roti?",
+            "en": "I'm hungry. Is there any bread?"
+          },
+          {
+            "arti": "Kami tidak punya telur sama sekali.",
+            "en": "We don't have any eggs."
+          },
+          {
+            "arti": "Ayu tidak makan daging atau ikan.",
+            "en": "Ayu doesn't eat meat or fish."
+          },
+          {
+            "arti": "Saya butuh tiga butir telur dan sedikit gula.",
+            "en": "I need three eggs and some sugar."
+          },
+          {
+            "arti": "Kami makan nasi dan sayur setiap hari.",
+            "en": "We eat rice and vegetables every day."
+          },
+          {
+            "arti": "Kamu mau teh?",
+            "en": "Do you want some tea?"
+          },
+          {
+            "arti": "Raka makan sebutir apel setelah latihan.",
+            "en": "Raka eats an apple after training."
+          }
+        ]
+      },
+      "tip": "Kopi di Australia punya nama khusus: flat white (kopi susu lembut), long black (kopi hitam), dan latte. Kalau mau dibawa pulang, bilang takeaway, bukan to go."
+    },
+    {
+      "id": "l1u07",
+      "title": "Rumah & Kamar",
+      "titleEn": "Home & Rooms",
+      "goal": "Bisa menggambarkan rumah atau kamar dengan there is / there are dan menyebut letak benda dengan preposisi tempat.",
+      "vocab": [
+        {
+          "en": "house",
+          "arti": "rumah",
+          "ex": "Our house in Bandung is small but nice.",
+          "exArti": "Rumah kami di Bandung kecil tapi nyaman.",
+          "pos": "n"
+        },
+        {
+          "en": "flat",
+          "arti": "apartemen, unit",
+          "ex": "The flat is close to the train station.",
+          "exArti": "Apartemennya dekat stasiun kereta.",
+          "pos": "n"
+        },
+        {
+          "en": "bedroom",
+          "arti": "kamar tidur",
+          "ex": "There are two bedrooms in the flat.",
+          "exArti": "Ada dua kamar tidur di apartemen itu.",
+          "pos": "n"
+        },
+        {
+          "en": "bathroom",
+          "arti": "kamar mandi",
+          "ex": "The bathroom is small but clean.",
+          "exArti": "Kamar mandinya kecil tapi bersih.",
+          "pos": "n"
+        },
+        {
+          "en": "kitchen",
+          "arti": "dapur",
+          "ex": "Lila is in the kitchen.",
+          "exArti": "Lila ada di dapur.",
+          "pos": "n"
+        },
+        {
+          "en": "living room",
+          "arti": "ruang keluarga, ruang tamu",
+          "ex": "There's a big TV in the living room.",
+          "exArti": "Ada TV besar di ruang keluarga.",
+          "pos": "n"
+        },
+        {
+          "en": "balcony",
+          "arti": "balkon",
+          "ex": "There are some plants on the balcony.",
+          "exArti": "Ada beberapa tanaman di balkon.",
+          "pos": "n"
+        },
+        {
+          "en": "window",
+          "arti": "jendela",
+          "ex": "The window in my room is very big.",
+          "exArti": "Jendela di kamar saya besar sekali.",
+          "pos": "n"
+        },
+        {
+          "en": "door",
+          "arti": "pintu",
+          "ex": "Please close the door.",
+          "exArti": "Tolong tutup pintunya.",
+          "pos": "n"
+        },
+        {
+          "en": "desk",
+          "arti": "meja kerja, meja belajar",
+          "ex": "There's a lamp on my desk.",
+          "exArti": "Ada lampu di meja saya.",
+          "pos": "n"
+        },
+        {
+          "en": "chair",
+          "arti": "kursi",
+          "ex": "There are four chairs in the kitchen.",
+          "exArti": "Ada empat kursi di dapur.",
+          "pos": "n"
+        },
+        {
+          "en": "bed",
+          "arti": "tempat tidur, kasur",
+          "ex": "The cat is under the bed.",
+          "exArti": "Kucingnya ada di bawah tempat tidur.",
+          "pos": "n"
+        },
+        {
+          "en": "couch",
+          "arti": "sofa",
+          "ex": "Raka is asleep on the couch.",
+          "exArti": "Raka tertidur di sofa.",
+          "pos": "n"
+        },
+        {
+          "en": "wardrobe",
+          "arti": "lemari pakaian",
+          "ex": "Is there a wardrobe in the bedroom?",
+          "exArti": "Apakah ada lemari pakaian di kamar tidur?",
+          "pos": "n"
+        },
+        {
+          "en": "fridge",
+          "arti": "kulkas",
+          "ex": "Our fridge is almost empty.",
+          "exArti": "Kulkas kami hampir kosong.",
+          "pos": "n"
+        },
+        {
+          "en": "shelf",
+          "arti": "rak (jamak: shelves)",
+          "ex": "My sketchbooks are on the shelf.",
+          "exArti": "Buku-buku sketsa saya ada di rak.",
+          "pos": "n"
+        },
+        {
+          "en": "lamp",
+          "arti": "lampu (meja atau lampu berdiri)",
+          "ex": "Turn on the lamp, please.",
+          "exArti": "Tolong nyalakan lampunya.",
+          "pos": "n"
+        },
+        {
+          "en": "under",
+          "arti": "di bawah",
+          "ex": "Your bag is under the table.",
+          "exArti": "Tasmu ada di bawah meja.",
+          "pos": "prep"
+        },
+        {
+          "en": "next to",
+          "arti": "di sebelah",
+          "ex": "The bathroom is next to the bedroom.",
+          "exArti": "Kamar mandinya di sebelah kamar tidur.",
+          "pos": "prep"
+        },
+        {
+          "en": "behind",
+          "arti": "di belakang",
+          "ex": "There's a small garden behind the house.",
+          "exArti": "Ada kebun kecil di belakang rumah.",
+          "pos": "prep"
+        },
+        {
+          "en": "in front of",
+          "arti": "di depan",
+          "ex": "There's a bus stop in front of our flat.",
+          "exArti": "Ada halte bus di depan apartemen kami.",
+          "pos": "prep"
+        },
+        {
+          "en": "between",
+          "arti": "di antara (dua benda)",
+          "ex": "The bathroom is between the two bedrooms.",
+          "exArti": "Kamar mandinya ada di antara dua kamar tidur.",
+          "pos": "prep"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Come in!",
+          "arti": "Masuk!",
+          "note": "Mempersilakan tamu masuk. Ramah dan santai."
+        },
+        {
+          "en": "Make yourself at home.",
+          "arti": "Anggap saja rumah sendiri.",
+          "note": "Diucapkan tuan rumah supaya tamu merasa nyaman."
+        },
+        {
+          "en": "Excuse me, where's the toilet?",
+          "arti": "Permisi, toiletnya di mana?",
+          "note": "Di Australia, kata toilet sudah sopan dan langsung dipahami. Bathroom juga boleh."
+        },
+        {
+          "en": "Is the room still available?",
+          "arti": "Kamarnya masih tersedia?",
+          "note": "Pertanyaan pertama saat menghubungi pemilik iklan kamar sewaan."
+        },
+        {
+          "en": "How many bedrooms are there?",
+          "arti": "Ada berapa kamar tidur?",
+          "note": "Pertanyaan umum saat mencari rumah atau apartemen sewaan."
+        },
+        {
+          "en": "Is there parking?",
+          "arti": "Ada tempat parkir?",
+          "note": "Penting ditanyakan kalau kamu punya mobil atau motor."
+        },
+        {
+          "en": "It's fully furnished.",
+          "arti": "Sudah lengkap dengan perabot.",
+          "note": "Sering muncul di iklan sewa. Lawannya unfurnished (tanpa perabot)."
+        },
+        {
+          "en": "Is it close to the station?",
+          "arti": "Apakah dekat dengan stasiun?",
+          "note": "Close to artinya dekat dengan. Berguna saat memilih tempat tinggal."
+        },
+        {
+          "en": "My room is a bit messy.",
+          "arti": "Kamar saya agak berantakan.",
+          "note": "Ungkapan santai, misalnya sebelum teman masuk kamarmu."
+        },
+        {
+          "en": "Where do you want this?",
+          "arti": "Ini mau ditaruh di mana?",
+          "note": "Berguna saat membantu orang pindahan atau menata barang."
+        },
+        {
+          "en": "Home sweet home.",
+          "arti": "Akhirnya sampai di rumah tercinta.",
+          "note": "Diucapkan dengan lega saat pulang ke rumah setelah lama pergi."
+        }
+      ],
+      "grammar": {
+        "title": "There is / there are & preposisi tempat",
+        "summary": "Pakai there is untuk satu benda dan there are untuk banyak benda, lalu tunjukkan letaknya dengan in, on, under, next to, dan lainnya.",
+        "explain": [
+          "Untuk mengatakan 'ada' sesuatu di suatu tempat, bahasa Inggris memakai **there is** dan **there are**: `There is a desk in my room.` = Ada meja di kamar saya. Jangan terjemahkan 'ada' menjadi have: `In my room have a desk` salah. Kalau mau memakai have, subjeknya harus pemilik: `My room has a desk.`",
+          "Pakai **there is** (disingkat **there's**) untuk satu benda dan untuk benda uncountable: `There's a lamp.` `There's some milk.` Pakai **there are** untuk benda jamak: `There are two chairs.`",
+          "Negatif: `There isn't a TV.` `There aren't any chairs.` Pertanyaan: `Is there a fridge?` `Are there any shelves?` Jawaban singkat: `Yes, there is.` / `No, there aren't.`",
+          "Preposisi tempat menunjukkan letak: **in** (di dalam), **on** (di atas, menempel di permukaan), **under** (di bawah), **next to** (di sebelah), **behind** (di belakang), **in front of** (di depan), **between** (di antara dua benda).",
+          "Bahasa Indonesia sering cukup memakai 'di' untuk semuanya. Dalam bahasa Inggris kamu harus memilih: buku **on** the table (di atas meja), susu **in** the fridge (di dalam kulkas). Untuk ruangan dan kota, pakai in: `in the kitchen`, `in Sydney`."
+        ],
+        "table": {
+          "head": [
+            "Bentuk",
+            "Positif",
+            "Negatif",
+            "Tanya"
+          ],
+          "rows": [
+            [
+              "Tunggal / uncountable",
+              "There's a desk.",
+              "There isn't a desk.",
+              "Is there a desk?"
+            ],
+            [
+              "Jamak",
+              "There are two beds.",
+              "There aren't any beds.",
+              "Are there any beds?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "There's a small desk next to my bed.",
+            "arti": "Ada meja kecil di sebelah tempat tidur saya."
+          },
+          {
+            "en": "There are two bedrooms and one bathroom.",
+            "arti": "Ada dua kamar tidur dan satu kamar mandi."
+          },
+          {
+            "en": "There isn't a washing machine in the flat.",
+            "arti": "Tidak ada mesin cuci di apartemen itu."
+          },
+          {
+            "en": "Are there any shops near here?",
+            "arti": "Apakah ada toko di dekat sini?"
+          },
+          {
+            "en": "Your keys are on the table.",
+            "arti": "Kuncimu ada di atas meja."
+          },
+          {
+            "en": "The cat is behind the couch.",
+            "arti": "Kucingnya ada di belakang sofa."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "In my room have a big window.",
+            "right": "There's a big window in my room.",
+            "note": "Untuk arti 'ada', pakai there is/there are, bukan have. Bisa juga: My room has a big window."
+          },
+          {
+            "wrong": "There is two chairs.",
+            "right": "There are two chairs.",
+            "note": "Benda jamak memakai there are."
+          },
+          {
+            "wrong": "The milk is on the fridge.",
+            "right": "The milk is in the fridge.",
+            "note": "Susunya di dalam kulkas, jadi in. On berarti di atas kulkas."
+          },
+          {
+            "wrong": "The bathroom is next the kitchen.",
+            "right": "The bathroom is next to the kitchen.",
+            "note": "Next to selalu memakai to. Begitu juga in front of selalu memakai of."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "There ___ three chairs in the kitchen.",
+            "options": [
+              "is",
+              "are",
+              "have"
+            ],
+            "answer": 1,
+            "explain": "Three chairs jamak, jadi there are."
+          },
+          {
+            "type": "choice",
+            "q": "___ there a fridge in your room?",
+            "options": [
+              "Is",
+              "Are",
+              "Have"
+            ],
+            "answer": 0,
+            "explain": "A fridge tunggal, jadi pertanyaannya Is there."
+          },
+          {
+            "type": "choice",
+            "q": "The milk is ___ the fridge.",
+            "options": [
+              "in",
+              "on",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "Susunya di dalam kulkas, jadi in."
+          },
+          {
+            "type": "fill",
+            "q": "There ___ a lamp on my desk. (be)",
+            "answer": [
+              "is"
+            ],
+            "explain": "A lamp tunggal, jadi there is."
+          },
+          {
+            "type": "fill",
+            "q": "There ___ any shelves in the bedroom. (be, negatif)",
+            "answer": [
+              "aren't",
+              "are not"
+            ],
+            "explain": "Shelves jamak, jadi negatifnya there aren't."
+          },
+          {
+            "type": "fill",
+            "q": "The bathroom is between the kitchen ___ the bedroom.",
+            "answer": [
+              "and"
+            ],
+            "explain": "Polanya selalu between A and B."
+          },
+          {
+            "type": "order",
+            "words": [
+              "bikes",
+              "the",
+              "are",
+              "behind",
+              "two",
+              "house.",
+              "There"
+            ],
+            "answer": "There are two bikes behind the house.",
+            "explain": "There are + benda jamak + preposisi tempat."
+          },
+          {
+            "type": "order",
+            "words": [
+              "in",
+              "window.",
+              "is",
+              "My",
+              "desk",
+              "the",
+              "of",
+              "front"
+            ],
+            "answer": "My desk is in front of the window.",
+            "explain": "Benda + is + in front of + tempat."
+          },
+          {
+            "type": "fix",
+            "q": "There is three bedrooms in the house.",
+            "answer": [
+              "There are three bedrooms in the house."
+            ],
+            "explain": "Three bedrooms jamak, jadi there are."
+          },
+          {
+            "type": "fix",
+            "q": "In my flat have a small kitchen.",
+            "answer": [
+              "There's a small kitchen in my flat.",
+              "There is a small kitchen in my flat.",
+              "My flat has a small kitchen."
+            ],
+            "explain": "Untuk arti 'ada', pakai there is. Bisa juga memakai has dengan pemilik sebagai subjek."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Ada dua kamar tidur di apartemen kami.",
+            "en": "There are two bedrooms in our flat."
+          },
+          {
+            "arti": "Ada kulkas di dapur?",
+            "en": "Is there a fridge in the kitchen?"
+          },
+          {
+            "arti": "Tidak ada lemari pakaian di kamar saya.",
+            "en": "There isn't a wardrobe in my room."
+          },
+          {
+            "arti": "Tasmu ada di bawah kursi.",
+            "en": "Your bag is under the chair."
+          },
+          {
+            "arti": "Lampunya di sebelah sofa.",
+            "en": "The lamp is next to the couch."
+          },
+          {
+            "arti": "Ada taman di belakang rumah kami.",
+            "en": "There's a park behind our house."
+          },
+          {
+            "arti": "Susunya ada di dalam kulkas.",
+            "en": "The milk is in the fridge."
+          },
+          {
+            "arti": "Buku sketsa saya ada di atas meja.",
+            "en": "My sketchbook is on the desk."
+          }
+        ]
+      },
+      "tip": "Saat mencari kamar atau rumah sewa di Australia, iklan sering menulis 2BR (dua kamar tidur), furnished (sudah ada perabot), dan bills included (tagihan sudah termasuk). Selalu tanyakan Are bills included? sebelum setuju."
+    },
+    {
+      "id": "l1u08",
+      "title": "Belanja & Harga",
+      "titleEn": "Shopping & Prices",
+      "goal": "Bisa berbelanja, menanyakan harga, dan menunjuk barang dengan this/that/these/those serta how much/how many.",
+      "vocab": [
+        {
+          "en": "shop",
+          "arti": "toko",
+          "ex": "The shop is open until nine.",
+          "exArti": "Tokonya buka sampai jam sembilan.",
+          "pos": "n"
+        },
+        {
+          "en": "supermarket",
+          "arti": "supermarket",
+          "ex": "Coles and Woolworths are big supermarkets in Australia.",
+          "exArti": "Coles dan Woolworths adalah supermarket besar di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "market",
+          "arti": "pasar",
+          "ex": "We buy fresh fish at the market.",
+          "exArti": "Kami membeli ikan segar di pasar.",
+          "pos": "n"
+        },
+        {
+          "en": "price",
+          "arti": "harga",
+          "ex": "The price is on the label.",
+          "exArti": "Harganya ada di label.",
+          "pos": "n"
+        },
+        {
+          "en": "cheap",
+          "arti": "murah",
+          "ex": "Noodles are cheap and easy.",
+          "exArti": "Mi itu murah dan praktis.",
+          "pos": "adj"
+        },
+        {
+          "en": "expensive",
+          "arti": "mahal",
+          "ex": "Rent in Sydney is very expensive.",
+          "exArti": "Biaya sewa di Sydney sangat mahal.",
+          "pos": "adj"
+        },
+        {
+          "en": "dollar",
+          "arti": "dolar",
+          "ex": "It's five dollars.",
+          "exArti": "Harganya lima dolar.",
+          "pos": "n"
+        },
+        {
+          "en": "cent",
+          "arti": "sen",
+          "ex": "It's two dollars and fifty cents.",
+          "exArti": "Harganya dua dolar lima puluh sen.",
+          "pos": "n"
+        },
+        {
+          "en": "cash",
+          "arti": "uang tunai",
+          "ex": "Do you have any cash?",
+          "exArti": "Kamu punya uang tunai?",
+          "pos": "n"
+        },
+        {
+          "en": "card",
+          "arti": "kartu",
+          "ex": "Most shops in Australia take cards.",
+          "exArti": "Kebanyakan toko di Australia menerima kartu.",
+          "pos": "n"
+        },
+        {
+          "en": "pay",
+          "arti": "membayar",
+          "ex": "Who pays for dinner tonight?",
+          "exArti": "Siapa yang bayar makan malam nanti?",
+          "pos": "v"
+        },
+        {
+          "en": "buy",
+          "arti": "membeli",
+          "ex": "I want to buy a new sketchbook.",
+          "exArti": "Saya mau membeli buku sketsa baru.",
+          "pos": "v"
+        },
+        {
+          "en": "bag",
+          "arti": "tas; kantong belanja",
+          "ex": "Bring your own bag to the supermarket.",
+          "exArti": "Bawa tas sendiri ke supermarket.",
+          "pos": "n"
+        },
+        {
+          "en": "receipt",
+          "arti": "struk, nota (huruf p tidak dibaca)",
+          "ex": "Keep the receipt.",
+          "exArti": "Simpan struknya.",
+          "pos": "n"
+        },
+        {
+          "en": "change",
+          "arti": "uang kembalian",
+          "ex": "Here's your change.",
+          "exArti": "Ini kembaliannya.",
+          "pos": "n"
+        },
+        {
+          "en": "on sale",
+          "arti": "sedang diskon",
+          "ex": "Everything in this shop is on sale today.",
+          "exArti": "Semua barang di toko ini sedang diskon hari ini.",
+          "pos": "phr"
+        },
+        {
+          "en": "checkout",
+          "arti": "kasir (tempat membayar)",
+          "ex": "There's a long queue at the checkout.",
+          "exArti": "Antrean di kasir panjang.",
+          "pos": "n"
+        },
+        {
+          "en": "bottle",
+          "arti": "botol",
+          "ex": "How much is a bottle of water?",
+          "exArti": "Berapa harga sebotol air?",
+          "pos": "n"
+        },
+        {
+          "en": "packet",
+          "arti": "bungkus",
+          "ex": "I need a packet of noodles.",
+          "exArti": "Saya butuh sebungkus mi.",
+          "pos": "n"
+        },
+        {
+          "en": "kilo",
+          "arti": "kilo",
+          "ex": "Bananas are three dollars a kilo.",
+          "exArti": "Pisang harganya tiga dolar sekilo.",
+          "pos": "n"
+        },
+        {
+          "en": "size",
+          "arti": "ukuran",
+          "ex": "What size is this jacket?",
+          "exArti": "Jaket ini ukuran berapa?",
+          "pos": "n"
+        },
+        {
+          "en": "customer",
+          "arti": "pelanggan",
+          "ex": "The shop is full of customers.",
+          "exArti": "Tokonya penuh pelanggan.",
+          "pos": "n"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "How much is this?",
+          "arti": "Ini berapa harganya?",
+          "note": "Untuk menanyakan harga satu barang."
+        },
+        {
+          "en": "How much are these?",
+          "arti": "Yang ini berapa harganya?",
+          "note": "Untuk menanyakan harga beberapa barang sekaligus, atau barang yang selalu jamak seperti jeans."
+        },
+        {
+          "en": "I'm just looking, thanks.",
+          "arti": "Saya cuma lihat-lihat, terima kasih.",
+          "note": "Jawaban sopan saat pegawai toko bertanya Can I help you?"
+        },
+        {
+          "en": "Can I pay by card?",
+          "arti": "Bisa bayar pakai kartu?",
+          "note": "Pakai by card, bukan with card. Hampir semua toko di Australia menerima kartu."
+        },
+        {
+          "en": "Do you need a bag?",
+          "arti": "Perlu kantong?",
+          "note": "Kasir sering menanyakan ini. Di Australia, kantong belanja biasanya harus dibeli."
+        },
+        {
+          "en": "Would you like your receipt?",
+          "arti": "Mau struknya?",
+          "note": "Pertanyaan kasir. Jawab Yes, please atau No, thanks."
+        },
+        {
+          "en": "That's a good price.",
+          "arti": "Harganya bagus.",
+          "note": "Untuk bilang harganya murah atau pantas."
+        },
+        {
+          "en": "That's too expensive for me.",
+          "arti": "Itu terlalu mahal untuk saya.",
+          "note": "Cara sopan untuk menolak membeli karena harga."
+        },
+        {
+          "en": "Just tap your card here.",
+          "arti": "Tempelkan saja kartumu di sini.",
+          "note": "Instruksi kasir untuk pembayaran tanpa sentuh (contactless). Sangat umum di Australia."
+        },
+        {
+          "en": "Do you have this in a different size?",
+          "arti": "Ada yang ukuran lain?",
+          "note": "Untuk menanyakan ukuran lain saat membeli baju atau sepatu."
+        },
+        {
+          "en": "I'll take it.",
+          "arti": "Saya ambil yang ini.",
+          "note": "Diucapkan saat kamu memutuskan untuk membeli barang itu."
+        }
+      ],
+      "grammar": {
+        "title": "this / that / these / those & how much / how many",
+        "summary": "Pakai this/these untuk benda dekat dan that/those untuk benda jauh. Pakai how much untuk harga dan benda uncountable, how many untuk jumlah benda yang bisa dihitung.",
+        "explain": [
+          "**this** (ini) dan **that** (itu) dipakai untuk satu benda. **these** (ini, jamak) dan **those** (itu, jamak) dipakai untuk lebih dari satu benda. Pilih this/these kalau bendanya dekat atau sedang kamu pegang, dan that/those kalau bendanya agak jauh.",
+          "Karena bahasa Indonesia hanya punya 'ini' dan 'itu', orang Indonesia sering lupa membedakan tunggal dan jamak. Ingat pasangannya: `this bag is`, `these bags are`, `that shirt is`, `those shirts are`. Kata bendanya dan to be-nya ikut berubah.",
+          "**How much** dipakai untuk menanyakan harga: `How much is this?` (satu barang) dan `How much are these?` (beberapa barang). How much juga dipakai untuk benda uncountable: `How much milk do we need?`",
+          "**How many** dipakai untuk benda yang bisa dihitung, dan kata bendanya harus jamak: `How many apples do you want?`, bukan `How many apple`.",
+          "Untuk menyebut harga, bilang `It's ten dollars` atau `They're three dollars fifty`. Harga $3.50 biasanya diucapkan `three fifty` atau `three dollars fifty`."
+        ],
+        "table": {
+          "head": [
+            "",
+            "Dekat",
+            "Jauh"
+          ],
+          "rows": [
+            [
+              "Tunggal",
+              "this bag (tas ini)",
+              "that bag (tas itu)"
+            ],
+            [
+              "Jamak",
+              "these bags (tas-tas ini)",
+              "those bags (tas-tas itu)"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "How much is this sketchbook?",
+            "arti": "Buku sketsa ini berapa harganya?"
+          },
+          {
+            "en": "These apples are three dollars a kilo.",
+            "arti": "Apel ini harganya tiga dolar sekilo."
+          },
+          {
+            "en": "Is that your bag?",
+            "arti": "Itu tasmu?"
+          },
+          {
+            "en": "Those shoes are on sale.",
+            "arti": "Sepatu yang itu sedang diskon."
+          },
+          {
+            "en": "How many eggs do we need?",
+            "arti": "Kita butuh berapa butir telur?"
+          },
+          {
+            "en": "How much cash do you have?",
+            "arti": "Kamu punya uang tunai berapa?"
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "This shoes are cheap.",
+            "right": "These shoes are cheap.",
+            "note": "Shoes jamak, jadi these, bukan this."
+          },
+          {
+            "wrong": "How much apples do you want?",
+            "right": "How many apples do you want?",
+            "note": "Apples bisa dihitung, jadi how many."
+          },
+          {
+            "wrong": "How many is this?",
+            "right": "How much is this?",
+            "note": "Untuk menanyakan harga, selalu pakai how much."
+          },
+          {
+            "wrong": "How many egg do we need?",
+            "right": "How many eggs do we need?",
+            "note": "Setelah how many, kata bendanya wajib jamak."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "___ bananas are very cheap. (pisang-pisang yang sedang saya pegang)",
+            "options": [
+              "This",
+              "These",
+              "That"
+            ],
+            "answer": 1,
+            "explain": "Bananas jamak dan dekat, jadi these."
+          },
+          {
+            "type": "choice",
+            "q": "How ___ is this bottle of water?",
+            "options": [
+              "much",
+              "many",
+              "price"
+            ],
+            "answer": 0,
+            "explain": "Untuk harga, selalu how much."
+          },
+          {
+            "type": "choice",
+            "q": "How ___ bags do you need?",
+            "options": [
+              "much",
+              "many",
+              "price"
+            ],
+            "answer": 1,
+            "explain": "Bags bisa dihitung dan jamak, jadi how many."
+          },
+          {
+            "type": "fill",
+            "q": "Is ___ your phone over there? (itu, tunggal)",
+            "answer": [
+              "that"
+            ],
+            "explain": "Satu benda yang jauh (over there) memakai that."
+          },
+          {
+            "type": "fill",
+            "q": "How much ___ these pencils? (be)",
+            "answer": [
+              "are"
+            ],
+            "explain": "These pencils jamak, jadi are."
+          },
+          {
+            "type": "fill",
+            "q": "___ shoes over there are on sale. (itu, jamak)",
+            "answer": [
+              "Those"
+            ],
+            "explain": "Jamak dan jauh, jadi those."
+          },
+          {
+            "type": "order",
+            "words": [
+              "much",
+              "are",
+              "apples?",
+              "How",
+              "these"
+            ],
+            "answer": "How much are these apples?",
+            "explain": "How much + are + these + benda jamak."
+          },
+          {
+            "type": "order",
+            "words": [
+              "bag",
+              "too",
+              "is",
+              "expensive.",
+              "That"
+            ],
+            "answer": "That bag is too expensive.",
+            "explain": "That + benda tunggal + is + kata sifat."
+          },
+          {
+            "type": "fix",
+            "q": "This pencils are on sale.",
+            "answer": [
+              "These pencils are on sale."
+            ],
+            "explain": "Pencils jamak, jadi these."
+          },
+          {
+            "type": "fix",
+            "q": "How much eggs do you want?",
+            "answer": [
+              "How many eggs do you want?"
+            ],
+            "explain": "Eggs bisa dihitung, jadi how many."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Tas ini berapa harganya?",
+            "en": "How much is this bag?"
+          },
+          {
+            "arti": "Apel-apel ini lima dolar sekilo.",
+            "en": "These apples are five dollars a kilo."
+          },
+          {
+            "arti": "Sepatu yang itu terlalu mahal.",
+            "en": "Those shoes are too expensive."
+          },
+          {
+            "arti": "Kamu butuh berapa kantong?",
+            "en": "How many bags do you need?"
+          },
+          {
+            "arti": "Kamu mau berapa apel?",
+            "en": "How many apples do you want?"
+          },
+          {
+            "arti": "Apakah itu HP-mu?",
+            "en": "Is that your phone?"
+          },
+          {
+            "arti": "Pensil-pensil ini sedang diskon.",
+            "en": "These pencils are on sale."
+          },
+          {
+            "arti": "Berapa harga sebungkus mi?",
+            "en": "How much is a packet of noodles?"
+          }
+        ]
+      },
+      "tip": "Di Australia, hampir semua toko menerima pembayaran tap dengan kartu atau HP. Harga yang tertulis di rak sudah termasuk pajak (GST), jadi yang kamu bayar di kasir sama dengan harga di label."
+    },
+    {
+      "id": "l1u09",
+      "title": "Kemampuan & Minta Tolong",
+      "titleEn": "Abilities & Requests",
+      "goal": "Bisa menyebut apa yang bisa dan tidak bisa kamu lakukan, meminta izin, dan meminta tolong dengan can dan can't.",
+      "vocab": [
+        {
+          "en": "speak",
+          "arti": "berbicara (bahasa)",
+          "ex": "Can you speak Javanese?",
+          "exArti": "Kamu bisa bahasa Jawa?",
+          "pos": "v"
+        },
+        {
+          "en": "understand",
+          "arti": "mengerti, paham",
+          "ex": "Lila can understand a little English.",
+          "exArti": "Lila bisa mengerti sedikit bahasa Inggris.",
+          "pos": "v"
+        },
+        {
+          "en": "repeat",
+          "arti": "mengulang",
+          "ex": "The teacher repeats the new words three times.",
+          "exArti": "Gurunya mengulang kata-kata baru tiga kali.",
+          "pos": "v"
+        },
+        {
+          "en": "spell",
+          "arti": "mengeja",
+          "ex": "Many people can't spell my name.",
+          "exArti": "Banyak orang tidak bisa mengeja nama saya.",
+          "pos": "v"
+        },
+        {
+          "en": "help",
+          "arti": "membantu, menolong",
+          "ex": "My neighbour helps me with my English.",
+          "exArti": "Tetangga saya membantu saya belajar bahasa Inggris.",
+          "pos": "v"
+        },
+        {
+          "en": "hear",
+          "arti": "mendengar",
+          "ex": "Sorry, I can't hear you.",
+          "exArti": "Maaf, saya tidak bisa mendengarmu.",
+          "pos": "v"
+        },
+        {
+          "en": "remember",
+          "arti": "ingat",
+          "ex": "I can't remember his name.",
+          "exArti": "Saya tidak ingat namanya.",
+          "pos": "v"
+        },
+        {
+          "en": "use",
+          "arti": "memakai, menggunakan",
+          "ex": "You can use my laptop tonight.",
+          "exArti": "Kamu boleh pakai laptop saya malam ini.",
+          "pos": "v"
+        },
+        {
+          "en": "open",
+          "arti": "membuka",
+          "ex": "Can you open this jar for me?",
+          "exArti": "Bisa tolong bukakan toples ini?",
+          "pos": "v"
+        },
+        {
+          "en": "close",
+          "arti": "menutup; tutup",
+          "ex": "The library closes at eight.",
+          "exArti": "Perpustakaannya tutup jam delapan.",
+          "pos": "v"
+        },
+        {
+          "en": "drive",
+          "arti": "menyetir, mengemudi",
+          "ex": "Can you drive a manual car?",
+          "exArti": "Kamu bisa menyetir mobil manual?",
+          "pos": "v"
+        },
+        {
+          "en": "ride",
+          "arti": "mengendarai, naik (motor, sepeda)",
+          "ex": "Everyone in my family can ride a motorbike.",
+          "exArti": "Semua orang di keluarga saya bisa naik motor.",
+          "pos": "v"
+        },
+        {
+          "en": "sing",
+          "arti": "bernyanyi",
+          "ex": "Dimas can sing really well.",
+          "exArti": "Dimas pintar sekali bernyanyi.",
+          "pos": "v"
+        },
+        {
+          "en": "dance",
+          "arti": "menari, berdansa",
+          "ex": "I can't dance at all.",
+          "exArti": "Saya sama sekali tidak bisa menari.",
+          "pos": "v"
+        },
+        {
+          "en": "carry",
+          "arti": "membawa (sambil diangkat)",
+          "ex": "Can you carry this bag for me?",
+          "exArti": "Bisa tolong bawakan tas ini?",
+          "pos": "v"
+        },
+        {
+          "en": "lift",
+          "arti": "mengangkat",
+          "ex": "Raka can lift 80 kilos.",
+          "exArti": "Raka bisa mengangkat 80 kilo.",
+          "pos": "v"
+        },
+        {
+          "en": "language",
+          "arti": "bahasa",
+          "ex": "How many languages can you speak?",
+          "exArti": "Kamu bisa berapa bahasa?",
+          "pos": "n"
+        },
+        {
+          "en": "English",
+          "arti": "bahasa Inggris",
+          "ex": "Lila wants to learn English too.",
+          "exArti": "Lila juga ingin belajar bahasa Inggris.",
+          "pos": "n"
+        },
+        {
+          "en": "slowly",
+          "arti": "pelan-pelan",
+          "ex": "Please drive slowly near the school.",
+          "exArti": "Tolong menyetir pelan-pelan di dekat sekolah.",
+          "pos": "adv"
+        },
+        {
+          "en": "well",
+          "arti": "dengan baik",
+          "ex": "Ayu speaks English very well.",
+          "exArti": "Bahasa Inggris Ayu sangat bagus.",
+          "pos": "adv"
+        },
+        {
+          "en": "a bit",
+          "arti": "sedikit",
+          "ex": "I can speak a bit of Japanese.",
+          "exArti": "Saya bisa sedikit bahasa Jepang.",
+          "pos": "phr"
+        },
+        {
+          "en": "password",
+          "arti": "kata sandi",
+          "ex": "What's the Wi-Fi password?",
+          "exArti": "Apa kata sandi Wi-Fi-nya?",
+          "pos": "n"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Can you say that again, please?",
+          "arti": "Bisa diulangi lagi?",
+          "note": "Cara sopan dan natural kalau kamu tidak menangkap ucapan seseorang. Jangan takut memakainya."
+        },
+        {
+          "en": "Can you speak more slowly, please?",
+          "arti": "Bisa bicara lebih pelan?",
+          "note": "Sangat berguna di minggu-minggu pertama di Australia, saat aksen lokal masih terasa cepat."
+        },
+        {
+          "en": "How do you spell that?",
+          "arti": "Bagaimana mengejanya?",
+          "note": "Untuk nama, alamat, atau email. Orang Australia sering menanyakan ini saat menulis namamu."
+        },
+        {
+          "en": "Can I help you?",
+          "arti": "Ada yang bisa saya bantu?",
+          "note": "Ucapan pegawai toko atau kantor. Kamu juga bisa memakainya untuk menawarkan bantuan."
+        },
+        {
+          "en": "Can you give me a hand?",
+          "arti": "Bisa bantu saya sebentar?",
+          "note": "Cara santai minta tolong, biasanya untuk mengangkat atau memindahkan barang."
+        },
+        {
+          "en": "Sure, no worries.",
+          "arti": "Tentu, tidak masalah.",
+          "note": "Jawaban khas Australia saat dimintai tolong atau saat orang berterima kasih."
+        },
+        {
+          "en": "Sorry, I can't.",
+          "arti": "Maaf, saya tidak bisa.",
+          "note": "Penolakan singkat dan sopan. Tambahkan alasan kalau perlu."
+        },
+        {
+          "en": "Can I sit here?",
+          "arti": "Boleh saya duduk di sini?",
+          "note": "Minta izin duduk di kursi kosong, misalnya di kafe atau kereta."
+        },
+        {
+          "en": "What does this word mean?",
+          "arti": "Kata ini artinya apa?",
+          "note": "Pertanyaan penting saat belajar atau membaca dokumen di tempat kerja."
+        },
+        {
+          "en": "Sorry, I don't understand.",
+          "arti": "Maaf, saya tidak mengerti.",
+          "note": "Lebih baik jujur daripada mengangguk tapi salah paham, apalagi di tempat kerja."
+        },
+        {
+          "en": "Can I ask you something?",
+          "arti": "Boleh saya tanya sesuatu?",
+          "note": "Pembuka sopan sebelum mengajukan pertanyaan kepada rekan kerja atau orang asing."
+        }
+      ],
+      "grammar": {
+        "title": "Can / can't: kemampuan, izin, dan permintaan",
+        "summary": "Pakai can + kata kerja bentuk dasar untuk bilang bisa, minta izin, atau minta tolong. Negatifnya can't.",
+        "explain": [
+          "**can** punya tiga fungsi utama: kemampuan (`I can swim.` = Saya bisa berenang), izin (`Can I sit here?` = Boleh saya duduk di sini?), dan permintaan (`Can you help me?` = Bisa tolong bantu saya?).",
+          "Polanya sederhana: **can + kata kerja bentuk dasar**. Bentuk can sama untuk semua subjek, jadi tidak ada -s: `She can drive`, bukan `She cans drive` atau `She can drives`. Jangan pakai to setelah can: `I can speak`, bukan `I can to speak`.",
+          "Negatif: **can't** (cannot): `I can't dance.` Pertanyaan: pindahkan can ke depan subjek: `Can you ride a motorbike?` Jawaban singkat: `Yes, I can.` / `No, I can't.`",
+          "Perhatikan pengucapannya. Dalam kalimat positif, can diucapkan pendek dan lemah, hampir seperti 'kn': `I kn swim`. Can't diucapkan jelas dan panjang. Dalam aksen Australia dan Inggris, can't terdengar seperti 'kahnt'.",
+          "Untuk minta izin atau minta tolong, **Can I...?** dan **Can you...?** sudah sopan untuk situasi sehari-hari. Tambahkan **please** supaya lebih halus: `Can you open the door, please?`"
+        ],
+        "table": {
+          "head": [
+            "Fungsi",
+            "Contoh",
+            "Arti"
+          ],
+          "rows": [
+            [
+              "Kemampuan",
+              "I can drive. / I can't swim.",
+              "Saya bisa menyetir. / Saya tidak bisa berenang."
+            ],
+            [
+              "Izin",
+              "Can I use your phone?",
+              "Boleh saya pakai HP-mu?"
+            ],
+            [
+              "Permintaan",
+              "Can you help me, please?",
+              "Bisa tolong bantu saya?"
+            ],
+            [
+              "Tanya & jawab",
+              "Can she cook? Yes, she can.",
+              "Dia bisa masak? Ya, bisa."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Raka can do twenty pull-ups.",
+            "arti": "Raka bisa melakukan dua puluh pull-up."
+          },
+          {
+            "en": "My mum can't ride a bike.",
+            "arti": "Ibu saya tidak bisa naik sepeda."
+          },
+          {
+            "en": "Can you speak Indonesian? Yes, I can.",
+            "arti": "Kamu bisa bahasa Indonesia? Ya, bisa."
+          },
+          {
+            "en": "Can I borrow your pencil?",
+            "arti": "Boleh saya pinjam pensilmu?"
+          },
+          {
+            "en": "Can you close the door, please?",
+            "arti": "Bisa tolong tutup pintunya?"
+          },
+          {
+            "en": "Sari can draw really well.",
+            "arti": "Sari pintar sekali menggambar."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "She can speaks English.",
+            "right": "She can speak English.",
+            "note": "Setelah can, kata kerja selalu bentuk dasar, walaupun subjeknya she."
+          },
+          {
+            "wrong": "I can to drive.",
+            "right": "I can drive.",
+            "note": "Tidak ada to setelah can."
+          },
+          {
+            "wrong": "You can help me?",
+            "right": "Can you help me?",
+            "note": "Dalam pertanyaan, can pindah ke depan subjek."
+          },
+          {
+            "wrong": "I no can swim.",
+            "right": "I can't swim.",
+            "note": "'Tidak bisa' jangan diterjemahkan jadi no can atau not can. Pakai can't."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Dimas ___ play the guitar.",
+            "options": [
+              "can",
+              "cans",
+              "can to"
+            ],
+            "answer": 0,
+            "explain": "Can tidak pernah berubah dan tidak diikuti to."
+          },
+          {
+            "type": "choice",
+            "q": "Can you swim? No, I ___.",
+            "options": [
+              "can't",
+              "don't can",
+              "not can"
+            ],
+            "answer": 0,
+            "explain": "Jawaban singkat negatif: No, I can't."
+          },
+          {
+            "type": "choice",
+            "q": "Can Lila ___ a car?",
+            "options": [
+              "drive",
+              "drives",
+              "driving"
+            ],
+            "answer": 0,
+            "explain": "Setelah can, pakai kata kerja bentuk dasar."
+          },
+          {
+            "type": "fill",
+            "q": "My grandma ___ use a smartphone. (can, negatif)",
+            "answer": [
+              "can't",
+              "cannot"
+            ],
+            "explain": "Negatif dari can adalah can't (cannot)."
+          },
+          {
+            "type": "fill",
+            "q": "___ you help me with my bag, please? (can)",
+            "answer": [
+              "Can"
+            ],
+            "explain": "Permintaan tolong: Can you...?"
+          },
+          {
+            "type": "fill",
+            "q": "Raka can ___ twenty push-ups. (do)",
+            "answer": [
+              "do"
+            ],
+            "explain": "Setelah can, kata kerja tetap bentuk dasar, tanpa -s."
+          },
+          {
+            "type": "order",
+            "words": [
+              "I",
+              "pen,",
+              "Can",
+              "please?",
+              "use",
+              "your"
+            ],
+            "answer": "Can I use your pen, please?",
+            "explain": "Minta izin: Can + I + kata kerja + benda + please."
+          },
+          {
+            "type": "order",
+            "words": [
+              "a",
+              "drive",
+              "car.",
+              "can't",
+              "My",
+              "sister"
+            ],
+            "answer": "My sister can't drive a car.",
+            "explain": "Subjek + can't + kata kerja bentuk dasar."
+          },
+          {
+            "type": "fix",
+            "q": "He can drives a car.",
+            "answer": [
+              "He can drive a car."
+            ],
+            "explain": "Setelah can, kata kerja tanpa -s."
+          },
+          {
+            "type": "fix",
+            "q": "I can to speak English.",
+            "answer": [
+              "I can speak English."
+            ],
+            "explain": "Tidak ada to setelah can."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya bisa sedikit bahasa Inggris.",
+            "en": "I can speak a bit of English."
+          },
+          {
+            "arti": "Lila tidak bisa menyetir mobil.",
+            "en": "Lila can't drive a car."
+          },
+          {
+            "arti": "Boleh saya pakai kamar mandinya?",
+            "en": "Can I use the bathroom?"
+          },
+          {
+            "arti": "Bisa tolong buka jendelanya?",
+            "en": "Can you open the window, please?"
+          },
+          {
+            "arti": "Kamu bisa naik motor?",
+            "en": "Can you ride a motorbike?"
+          },
+          {
+            "arti": "Dimas pintar sekali memasak.",
+            "en": "Dimas can cook really well."
+          },
+          {
+            "arti": "Maaf, saya tidak bisa datang hari Sabtu.",
+            "en": "Sorry, I can't come on Saturday."
+          },
+          {
+            "arti": "Saya tidak ingat kata sandinya.",
+            "en": "I can't remember the password."
+          }
+        ]
+      },
+      "tip": "Di Australia, No worries adalah jawaban yang sangat umum, baik untuk Thank you maupun Can you help me? Artinya kira-kira 'tidak masalah' atau 'santai saja', dan cocok dipakai di tempat kerja maupun dengan teman."
+    },
+    {
+      "id": "l1u10",
+      "title": "Arah & Transportasi",
+      "titleEn": "Directions & Transport",
+      "goal": "Bisa menanyakan dan memberi petunjuk jalan, serta memakai transportasi umum dengan kalimat imperative.",
+      "vocab": [
+        {
+          "en": "left",
+          "arti": "kiri",
+          "ex": "Turn left at the corner.",
+          "exArti": "Belok kiri di tikungan.",
+          "pos": "adv"
+        },
+        {
+          "en": "right",
+          "arti": "kanan",
+          "ex": "Turn right at the second street.",
+          "exArti": "Belok kanan di jalan kedua.",
+          "pos": "adv"
+        },
+        {
+          "en": "straight ahead",
+          "arti": "lurus terus",
+          "ex": "Go straight ahead for 200 metres.",
+          "exArti": "Jalan lurus terus sejauh 200 meter.",
+          "pos": "adv"
+        },
+        {
+          "en": "turn",
+          "arti": "belok",
+          "ex": "Turn right after the bank.",
+          "exArti": "Belok kanan setelah bank.",
+          "pos": "v"
+        },
+        {
+          "en": "cross",
+          "arti": "menyeberang",
+          "ex": "Cross the road at the lights.",
+          "exArti": "Menyeberanglah di lampu penyeberangan.",
+          "pos": "v"
+        },
+        {
+          "en": "corner",
+          "arti": "sudut jalan, pojok",
+          "ex": "The cafe is on the corner.",
+          "exArti": "Kafenya ada di pojok jalan.",
+          "pos": "n"
+        },
+        {
+          "en": "street",
+          "arti": "jalan",
+          "ex": "My office is on George Street.",
+          "exArti": "Kantor saya di George Street.",
+          "pos": "n"
+        },
+        {
+          "en": "traffic lights",
+          "arti": "lampu lalu lintas, lampu merah",
+          "ex": "The traffic lights here are very slow.",
+          "exArti": "Lampu merah di sini lama sekali.",
+          "pos": "n"
+        },
+        {
+          "en": "station",
+          "arti": "stasiun",
+          "ex": "Is the station far from here?",
+          "exArti": "Apakah stasiunnya jauh dari sini?",
+          "pos": "n"
+        },
+        {
+          "en": "bus stop",
+          "arti": "halte bus",
+          "ex": "Wait at the bus stop.",
+          "exArti": "Tunggu di halte bus.",
+          "pos": "n"
+        },
+        {
+          "en": "platform",
+          "arti": "peron",
+          "ex": "The train to Parramatta leaves from platform 2.",
+          "exArti": "Kereta ke Parramatta berangkat dari peron 2.",
+          "pos": "n"
+        },
+        {
+          "en": "train",
+          "arti": "kereta",
+          "ex": "The train to the airport is fast.",
+          "exArti": "Kereta ke bandara cepat.",
+          "pos": "n"
+        },
+        {
+          "en": "bus",
+          "arti": "bus",
+          "ex": "Take the 380 bus to Bondi Beach.",
+          "exArti": "Naik bus 380 ke Pantai Bondi.",
+          "pos": "n"
+        },
+        {
+          "en": "tram",
+          "arti": "trem",
+          "ex": "Melbourne has a lot of trams.",
+          "exArti": "Melbourne punya banyak trem.",
+          "pos": "n"
+        },
+        {
+          "en": "ticket",
+          "arti": "tiket",
+          "ex": "Buy a ticket from the machine.",
+          "exArti": "Beli tiket dari mesin.",
+          "pos": "n"
+        },
+        {
+          "en": "map",
+          "arti": "peta",
+          "ex": "Check the map on your phone.",
+          "exArti": "Cek peta di HP-mu.",
+          "pos": "n"
+        },
+        {
+          "en": "get on",
+          "arti": "naik (bus, kereta, trem)",
+          "ex": "Get on the bus at the front door.",
+          "exArti": "Naik bus lewat pintu depan.",
+          "pos": "v"
+        },
+        {
+          "en": "get off",
+          "arti": "turun (dari bus, kereta, trem)",
+          "ex": "Get off at Central Station.",
+          "exArti": "Turun di Stasiun Central.",
+          "pos": "v"
+        },
+        {
+          "en": "walk",
+          "arti": "berjalan kaki",
+          "ex": "We walk to the station every morning.",
+          "exArti": "Kami jalan kaki ke stasiun setiap pagi.",
+          "pos": "v"
+        },
+        {
+          "en": "far",
+          "arti": "jauh",
+          "ex": "The beach isn't far from here.",
+          "exArti": "Pantainya tidak jauh dari sini.",
+          "pos": "adj"
+        },
+        {
+          "en": "near",
+          "arti": "dekat",
+          "ex": "My flat is near the beach.",
+          "exArti": "Apartemen saya dekat pantai.",
+          "pos": "prep"
+        },
+        {
+          "en": "past",
+          "arti": "melewati",
+          "ex": "Go past the post office.",
+          "exArti": "Jalan terus melewati kantor pos.",
+          "pos": "prep"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Excuse me, how do I get to the station?",
+          "arti": "Permisi, bagaimana cara ke stasiun?",
+          "note": "Pola paling berguna untuk bertanya arah. Ganti the station dengan tempat tujuanmu."
+        },
+        {
+          "en": "Is it far from here?",
+          "arti": "Apakah jauh dari sini?",
+          "note": "Pertanyaan lanjutan setelah bertanya arah."
+        },
+        {
+          "en": "It's about a five-minute walk.",
+          "arti": "Sekitar lima menit jalan kaki.",
+          "note": "Cara umum menyebut jarak dengan waktu tempuh. Perhatikan: five-minute tanpa -s."
+        },
+        {
+          "en": "You can't miss it.",
+          "arti": "Pasti kelihatan, kok.",
+          "note": "Diucapkan setelah memberi arah, artinya tempatnya mudah ditemukan."
+        },
+        {
+          "en": "It's on your left.",
+          "arti": "Ada di sebelah kirimu.",
+          "note": "Penutup petunjuk arah. Ganti dengan on your right kalau di sebelah kanan."
+        },
+        {
+          "en": "Which bus goes to the city?",
+          "arti": "Bus mana yang ke pusat kota?",
+          "note": "Di Australia, the city biasanya berarti pusat kota (CBD)."
+        },
+        {
+          "en": "Does this train stop at Central?",
+          "arti": "Apakah kereta ini berhenti di Central?",
+          "note": "Tanyakan ke petugas atau penumpang lain kalau ragu sebelum naik."
+        },
+        {
+          "en": "Where do I get off?",
+          "arti": "Saya turun di mana?",
+          "note": "Tanyakan ke sopir bus atau penumpang lain."
+        },
+        {
+          "en": "Sorry, I'm not from around here.",
+          "arti": "Maaf, saya bukan orang sini.",
+          "note": "Jawaban sopan kalau kamu ditanya arah tapi tidak tahu."
+        },
+        {
+          "en": "Can you show me on the map?",
+          "arti": "Bisa tunjukkan di peta?",
+          "note": "Berguna kalau petunjuk arahnya terlalu cepat atau rumit."
+        },
+        {
+          "en": "Tap on and tap off.",
+          "arti": "Tempelkan kartu saat naik dan saat turun.",
+          "note": "Aturan transportasi umum di Australia. Kartu atau HP ditempel ke alat pembaca."
+        }
+      ],
+      "grammar": {
+        "title": "Imperative: memberi arahan & petunjuk jalan",
+        "summary": "Untuk memberi perintah atau petunjuk, mulai kalimat langsung dengan kata kerja bentuk dasar. Untuk larangan, pakai Don't + kata kerja.",
+        "explain": [
+          "Imperative adalah kalimat perintah atau petunjuk. Polanya paling sederhana dalam bahasa Inggris: mulai langsung dengan **kata kerja bentuk dasar**, tanpa subjek: `Turn left.` `Take the train.` `Wait here.`",
+          "Untuk larangan, pakai **Don't** + kata kerja: `Don't cross here.` `Don't get off yet.` Jangan memakai not atau no saja: `Not cross here` salah.",
+          "Imperative sangat berguna untuk menunjukkan jalan. Urutkan langkahnya dengan **first, then, after that**: `First, go straight ahead. Then turn right at the traffic lights. After that, it's on your left.`",
+          "Saat meminta sesuatu kepada orang lain, imperative bisa terdengar terlalu langsung. Tambahkan **please** atau pakai `Can you...?`: `Please wait here.` `Can you show me on the map?` Untuk memberi petunjuk jalan, imperative tanpa please sudah biasa dan sopan.",
+          "Untuk bertanya arah, pola yang paling berguna adalah `How do I get to...?`, `Is there a ... near here?`, dan `Which bus goes to...?`"
+        ],
+        "table": {
+          "head": [
+            "Fungsi",
+            "Pola",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "Perintah / arahan",
+              "kata kerja dasar",
+              "Turn left at the corner."
+            ],
+            [
+              "Larangan",
+              "Don't + kata kerja",
+              "Don't take the 370 bus."
+            ],
+            [
+              "Lebih sopan",
+              "Please + kata kerja",
+              "Please stand behind the yellow line."
+            ],
+            [
+              "Bertanya arah",
+              "How do I get to...?",
+              "How do I get to the station?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Go straight ahead and turn left at the traffic lights.",
+            "arti": "Jalan lurus, lalu belok kiri di lampu merah."
+          },
+          {
+            "en": "Take the tram to Flinders Street.",
+            "arti": "Naik trem ke Flinders Street."
+          },
+          {
+            "en": "Get off at the second stop.",
+            "arti": "Turun di halte kedua."
+          },
+          {
+            "en": "Don't forget to tap off.",
+            "arti": "Jangan lupa tap kartumu saat turun."
+          },
+          {
+            "en": "Cross the road and walk past the bank.",
+            "arti": "Seberangi jalan, lalu jalan terus melewati bank."
+          },
+          {
+            "en": "Please wait behind the yellow line.",
+            "arti": "Harap menunggu di belakang garis kuning."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Not cross the road here.",
+            "right": "Don't cross the road here.",
+            "note": "Larangan selalu memakai Don't + kata kerja."
+          },
+          {
+            "wrong": "Please to wait here.",
+            "right": "Please wait here.",
+            "note": "Setelah please, langsung kata kerja bentuk dasar tanpa to."
+          },
+          {
+            "wrong": "Turning left at the lights.",
+            "right": "Turn left at the lights.",
+            "note": "Imperative memakai bentuk dasar, bukan bentuk -ing."
+          },
+          {
+            "wrong": "How I can go to the station?",
+            "right": "How do I get to the station?",
+            "note": "Pertanyaan butuh kata bantu di depan subjek. Untuk arah, pola yang paling natural adalah How do I get to...?"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "___ the road at the traffic lights.",
+            "options": [
+              "Cross",
+              "Crossing",
+              "To cross"
+            ],
+            "answer": 0,
+            "explain": "Imperative dimulai dengan kata kerja bentuk dasar."
+          },
+          {
+            "type": "choice",
+            "q": "___ get off here. This isn't your stop.",
+            "options": [
+              "Not",
+              "Don't",
+              "No"
+            ],
+            "answer": 1,
+            "explain": "Larangan memakai Don't + kata kerja."
+          },
+          {
+            "type": "choice",
+            "q": "Excuse me, ___ the bus stop?",
+            "options": [
+              "where's",
+              "where",
+              "where are"
+            ],
+            "answer": 0,
+            "explain": "The bus stop tunggal, jadi where's (where is)."
+          },
+          {
+            "type": "fill",
+            "q": "___ forget your ticket! (larangan)",
+            "answer": [
+              "Don't",
+              "Do not"
+            ],
+            "explain": "Larangan: Don't + kata kerja."
+          },
+          {
+            "type": "fill",
+            "q": "Go ___ the post office and turn right. (melewati)",
+            "answer": [
+              "past"
+            ],
+            "explain": "Melewati = go past."
+          },
+          {
+            "type": "fill",
+            "q": "Excuse me, how do I ___ to the city? (sampai)",
+            "answer": [
+              "get"
+            ],
+            "explain": "Pola bertanya arah: How do I get to...?"
+          },
+          {
+            "type": "order",
+            "words": [
+              "and",
+              "turn",
+              "right.",
+              "the",
+              "bank",
+              "past",
+              "Walk"
+            ],
+            "answer": "Walk past the bank and turn right.",
+            "explain": "Dua perintah disambung dengan and, masing-masing dimulai kata kerja."
+          },
+          {
+            "type": "order",
+            "words": [
+              "the",
+              "Take",
+              "Beach.",
+              "Bondi",
+              "bus",
+              "to"
+            ],
+            "answer": "Take the bus to Bondi Beach.",
+            "explain": "Imperative: Take + kendaraan + to + tujuan."
+          },
+          {
+            "type": "fix",
+            "q": "Not walk on the grass.",
+            "answer": [
+              "Don't walk on the grass.",
+              "Do not walk on the grass."
+            ],
+            "explain": "Larangan memakai Don't, bukan Not."
+          },
+          {
+            "type": "fix",
+            "q": "How I get to the beach?",
+            "answer": [
+              "How do I get to the beach?",
+              "How can I get to the beach?"
+            ],
+            "explain": "Pertanyaan butuh kata bantu (do atau can) sebelum subjek."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Belok kiri di lampu merah.",
+            "en": "Turn left at the traffic lights."
+          },
+          {
+            "arti": "Jalan lurus terus sampai kamu melihat stasiun.",
+            "en": "Go straight ahead until you see the station."
+          },
+          {
+            "arti": "Jangan menyeberang di sini.",
+            "en": "Don't cross the road here."
+          },
+          {
+            "arti": "Naik kereta ke pusat kota.",
+            "en": "Take the train to the city."
+          },
+          {
+            "arti": "Turun di halte berikutnya.",
+            "en": "Get off at the next stop."
+          },
+          {
+            "arti": "Permisi, apakah ada ATM di dekat sini?",
+            "en": "Excuse me, is there an ATM near here?"
+          },
+          {
+            "arti": "Stasiunnya ada di sebelah kananmu.",
+            "en": "The station is on your right."
+          },
+          {
+            "arti": "Tunggu saya di halte bus.",
+            "en": "Wait for me at the bus stop."
+          }
+        ]
+      },
+      "tip": "Di Sydney kamu memakai kartu Opal, di Melbourne kartu myki, di Brisbane go card, dan di banyak kota kamu juga bisa langsung tap dengan kartu bank. Jangan lupa tap on saat naik dan, di kebanyakan kota, tap off saat turun. Kalau lupa tap off, biasanya kamu dikenai tarif maksimal."
+    },
+    {
+      "id": "l1u11",
+      "title": "Cuaca, Pakaian & Sekarang",
+      "titleEn": "Weather, Clothes & Right Now",
+      "goal": "Bisa membicarakan cuaca dan pakaian, serta membedakan yang sedang terjadi sekarang (present continuous) dengan kebiasaan (present simple).",
+      "vocab": [
+        {
+          "en": "weather",
+          "arti": "cuaca",
+          "ex": "The weather in Brisbane is great.",
+          "exArti": "Cuaca di Brisbane bagus.",
+          "pos": "n"
+        },
+        {
+          "en": "sunny",
+          "arti": "cerah, terik",
+          "ex": "It's sunny and warm today.",
+          "exArti": "Hari ini cerah dan hangat.",
+          "pos": "adj"
+        },
+        {
+          "en": "cloudy",
+          "arti": "berawan, mendung",
+          "ex": "It's cloudy, but it isn't raining.",
+          "exArti": "Mendung, tapi tidak hujan.",
+          "pos": "adj"
+        },
+        {
+          "en": "windy",
+          "arti": "berangin",
+          "ex": "Melbourne is often windy in spring.",
+          "exArti": "Melbourne sering berangin saat musim semi.",
+          "pos": "adj"
+        },
+        {
+          "en": "hot",
+          "arti": "panas",
+          "ex": "It's really hot in Darwin all year.",
+          "exArti": "Di Darwin panas sekali sepanjang tahun.",
+          "pos": "adj"
+        },
+        {
+          "en": "cold",
+          "arti": "dingin",
+          "ex": "Canberra is very cold in winter.",
+          "exArti": "Canberra sangat dingin saat musim dingin.",
+          "pos": "adj"
+        },
+        {
+          "en": "warm",
+          "arti": "hangat",
+          "ex": "Bring something warm for the evening.",
+          "exArti": "Bawa baju hangat untuk malam hari.",
+          "pos": "adj"
+        },
+        {
+          "en": "rain",
+          "arti": "hujan; turun hujan",
+          "ex": "It's raining again!",
+          "exArti": "Hujan lagi!",
+          "pos": "v"
+        },
+        {
+          "en": "umbrella",
+          "arti": "payung",
+          "ex": "Don't forget your umbrella.",
+          "exArti": "Jangan lupa payungmu.",
+          "pos": "n"
+        },
+        {
+          "en": "jacket",
+          "arti": "jaket",
+          "ex": "Raka is wearing his black jacket.",
+          "exArti": "Raka sedang memakai jaket hitamnya.",
+          "pos": "n"
+        },
+        {
+          "en": "jumper",
+          "arti": "sweter",
+          "ex": "You need a jumper in Melbourne.",
+          "exArti": "Kamu butuh sweter di Melbourne.",
+          "pos": "n"
+        },
+        {
+          "en": "T-shirt",
+          "arti": "kaus",
+          "ex": "I wear a T-shirt when I work out.",
+          "exArti": "Saya pakai kaus waktu olahraga.",
+          "pos": "n"
+        },
+        {
+          "en": "shorts",
+          "arti": "celana pendek",
+          "ex": "Australians wear shorts everywhere in summer.",
+          "exArti": "Orang Australia memakai celana pendek ke mana-mana saat musim panas.",
+          "pos": "n"
+        },
+        {
+          "en": "jeans",
+          "arti": "celana jin",
+          "ex": "These jeans are too big.",
+          "exArti": "Celana jin ini terlalu besar.",
+          "pos": "n"
+        },
+        {
+          "en": "dress",
+          "arti": "gaun, baju terusan",
+          "ex": "Lila is wearing a blue dress today.",
+          "exArti": "Hari ini Lila memakai gaun biru.",
+          "pos": "n"
+        },
+        {
+          "en": "shoes",
+          "arti": "sepatu",
+          "ex": "I need new running shoes.",
+          "exArti": "Saya butuh sepatu lari baru.",
+          "pos": "n"
+        },
+        {
+          "en": "hat",
+          "arti": "topi",
+          "ex": "Wear a hat in the sun.",
+          "exArti": "Pakai topi kalau di bawah terik matahari.",
+          "pos": "n"
+        },
+        {
+          "en": "sunglasses",
+          "arti": "kacamata hitam",
+          "ex": "Where are my sunglasses?",
+          "exArti": "Kacamata hitam saya di mana?",
+          "pos": "n"
+        },
+        {
+          "en": "sunscreen",
+          "arti": "tabir surya, sunscreen",
+          "ex": "Put on some sunscreen. The sun is very strong.",
+          "exArti": "Pakai tabir surya. Mataharinya terik sekali.",
+          "pos": "n"
+        },
+        {
+          "en": "wear",
+          "arti": "memakai (baju, sepatu, kacamata)",
+          "ex": "Nurses wear a uniform at work.",
+          "exArti": "Perawat memakai seragam di tempat kerja.",
+          "pos": "v"
+        },
+        {
+          "en": "put on",
+          "arti": "mengenakan, memakai (tindakan memakai)",
+          "ex": "Put on your jacket. It's cold outside.",
+          "exArti": "Pakai jaketmu. Di luar dingin.",
+          "pos": "v"
+        },
+        {
+          "en": "take off",
+          "arti": "melepas (baju, sepatu)",
+          "ex": "Please take off your shoes inside.",
+          "exArti": "Tolong lepas sepatu di dalam rumah.",
+          "pos": "v"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "What's the weather like today?",
+          "arti": "Cuacanya hari ini bagaimana?",
+          "note": "Pertanyaan umum tentang cuaca. Like di sini artinya 'seperti apa', bukan 'suka'."
+        },
+        {
+          "en": "It's freezing!",
+          "arti": "Dingin banget!",
+          "note": "Cara santai dan berlebihan untuk bilang sangat dingin."
+        },
+        {
+          "en": "It's boiling today.",
+          "arti": "Panas banget hari ini.",
+          "note": "Cara santai untuk bilang sangat panas, sering terdengar saat musim panas di Australia."
+        },
+        {
+          "en": "Lovely day, isn't it?",
+          "arti": "Harinya cerah, ya?",
+          "note": "Basa-basi tentang cuaca yang sangat umum dengan tetangga, kasir, atau rekan kerja."
+        },
+        {
+          "en": "It looks like rain.",
+          "arti": "Sepertinya mau hujan.",
+          "note": "Diucapkan saat langit mulai gelap. Bawa payung!"
+        },
+        {
+          "en": "What are you doing?",
+          "arti": "Kamu sedang apa?",
+          "note": "Pertanyaan santai lewat telepon atau pesan, misalnya kepada pasangan."
+        },
+        {
+          "en": "I'm on my way.",
+          "arti": "Saya sedang di jalan.",
+          "note": "Untuk memberi tahu bahwa kamu sudah berangkat dan segera tiba."
+        },
+        {
+          "en": "I'm getting ready.",
+          "arti": "Saya lagi siap-siap.",
+          "note": "Artinya sedang berpakaian atau bersiap sebelum pergi."
+        },
+        {
+          "en": "You look nice today.",
+          "arti": "Kamu kelihatan rapi hari ini.",
+          "note": "Pujian sopan untuk penampilan seseorang. Cocok untuk pasangan, juga aman untuk teman."
+        },
+        {
+          "en": "Slip, slop, slap!",
+          "arti": "Pakai baju, oles tabir surya, pakai topi!",
+          "note": "Slogan terkenal Australia untuk melindungi diri dari matahari: slip on a shirt, slop on sunscreen, slap on a hat."
+        },
+        {
+          "en": "Can I call you back? I'm driving.",
+          "arti": "Nanti saya telepon balik, ya? Saya lagi menyetir.",
+          "note": "Di Australia, memegang HP saat menyetir dilarang dan dendanya besar."
+        }
+      ],
+      "grammar": {
+        "title": "Present continuous vs present simple",
+        "summary": "Pakai present continuous (am/is/are + -ing) untuk yang sedang terjadi sekarang, dan present simple untuk kebiasaan atau fakta.",
+        "explain": [
+          "Present continuous dibentuk dengan **am / is / are + kata kerja -ing**: `I'm working.` `It's raining.` `They're watching TV.` Tense ini dipakai untuk hal yang **sedang terjadi sekarang**, di sekitar waktu bicara. Kata seperti now, right now, at the moment, dan today sering muncul.",
+          "Present simple (unit 4 dan 5) dipakai untuk **kebiasaan, rutinitas, dan fakta**: `I wear a uniform at work.` `It rains a lot in Bogor.` Bandingkan: `Raka wears glasses` (selalu, kebiasaan) dan `Raka is wearing a jacket today` (hari ini saja).",
+          "Bahasa Indonesia cukup memakai kata 'sedang', atau tidak memakai penanda sama sekali, sehingga dua tense ini sering tertukar. Tanyakan pada dirimu: ini kebiasaan (present simple), atau sedang terjadi sekarang (present continuous)?",
+          "Negatif dan pertanyaan mengikuti to be: `It isn't raining.` `Are you working now?` `What are you doing?` Jangan lupa to be-nya: `I'm cooking`, bukan `I cooking`.",
+          "Ejaan -ing: kebanyakan langsung ditambah -ing (`wear` jadi `wearing`). Kata berakhiran -e, buang e-nya (`make` jadi `making`). Kata pendek berpola konsonan-vokal-konsonan, gandakan huruf terakhir (`run` jadi `running`, `swim` jadi `swimming`).",
+          "Beberapa kata kerja seperti **like, love, want, need, know, understand** hampir tidak pernah memakai -ing, karena menunjukkan keadaan, bukan aksi: `I want a coffee`, bukan `I'm wanting a coffee`."
+        ],
+        "table": {
+          "head": [
+            "",
+            "Present simple (kebiasaan)",
+            "Present continuous (sekarang)"
+          ],
+          "rows": [
+            [
+              "Positif",
+              "It rains a lot in Bogor.",
+              "It's raining now."
+            ],
+            [
+              "Negatif",
+              "I don't wear a hat.",
+              "I'm not wearing a hat."
+            ],
+            [
+              "Tanya",
+              "Do you work on Sundays?",
+              "Are you working now?"
+            ],
+            [
+              "Kata penanda",
+              "every day, on Mondays, in summer",
+              "now, right now, at the moment, today"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Look! It's raining.",
+            "arti": "Lihat, hujan!"
+          },
+          {
+            "en": "It rains a lot in Bogor.",
+            "arti": "Di Bogor sering hujan."
+          },
+          {
+            "en": "Lila is wearing a red jumper today.",
+            "arti": "Hari ini Lila memakai sweter merah."
+          },
+          {
+            "en": "Raka wears shorts at home.",
+            "arti": "Raka memakai celana pendek di rumah."
+          },
+          {
+            "en": "What are you doing? I'm drawing.",
+            "arti": "Kamu lagi apa? Aku lagi menggambar."
+          },
+          {
+            "en": "I don't need an umbrella. It isn't raining.",
+            "arti": "Saya tidak perlu payung. Lagi tidak hujan."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "I cooking now.",
+            "right": "I'm cooking now.",
+            "note": "Present continuous wajib memakai am/is/are sebelum kata kerja -ing."
+          },
+          {
+            "wrong": "Look! It rains.",
+            "right": "Look! It's raining.",
+            "note": "Yang sedang terjadi sekarang memakai present continuous, bukan present simple."
+          },
+          {
+            "wrong": "I'm wanting a coffee.",
+            "right": "I want a coffee.",
+            "note": "Want menunjukkan keadaan, jadi tidak memakai -ing."
+          },
+          {
+            "wrong": "She is work in a bank.",
+            "right": "She works in a bank.",
+            "note": "Pekerjaan adalah fakta atau kebiasaan, jadi pakai present simple. Jangan gabungkan is dengan kata kerja bentuk dasar."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Shh! The baby ___.",
+            "options": [
+              "sleeps",
+              "is sleeping",
+              "sleep"
+            ],
+            "answer": 1,
+            "explain": "Shh! menunjukkan bayinya sedang tidur sekarang, jadi present continuous."
+          },
+          {
+            "type": "choice",
+            "q": "Lila ___ a uniform at work every day.",
+            "options": [
+              "wears",
+              "is wearing",
+              "wear"
+            ],
+            "answer": 0,
+            "explain": "Every day menunjukkan kebiasaan, jadi present simple: wears."
+          },
+          {
+            "type": "choice",
+            "q": "Take an umbrella. It ___ now.",
+            "options": [
+              "rains",
+              "is raining",
+              "raining"
+            ],
+            "answer": 1,
+            "explain": "Now menunjukkan sedang terjadi, jadi is raining."
+          },
+          {
+            "type": "fill",
+            "q": "Raka is in the park. He ___ out right now. (work)",
+            "answer": [
+              "is working"
+            ],
+            "explain": "Right now, jadi present continuous: is working."
+          },
+          {
+            "type": "fill",
+            "q": "I ___ to the gym on Mondays and Thursdays. (go)",
+            "answer": [
+              "go"
+            ],
+            "explain": "On Mondays and Thursdays menunjukkan kebiasaan, jadi present simple."
+          },
+          {
+            "type": "fill",
+            "q": "Sari can't answer the phone. She ___ a shower. (have)",
+            "answer": [
+              "is having"
+            ],
+            "explain": "Sedang terjadi saat ini, jadi present continuous: is having."
+          },
+          {
+            "type": "order",
+            "words": [
+              "are",
+              "you",
+              "doing",
+              "now?",
+              "What",
+              "right"
+            ],
+            "answer": "What are you doing right now?",
+            "explain": "Kata tanya + are + subjek + kata kerja -ing."
+          },
+          {
+            "type": "order",
+            "words": [
+              "wearing",
+              "is",
+              "dress.",
+              "a",
+              "Ayu",
+              "yellow"
+            ],
+            "answer": "Ayu is wearing a yellow dress.",
+            "explain": "Subjek + is + kata kerja -ing + benda."
+          },
+          {
+            "type": "fix",
+            "q": "Dimas wear a funny hat today.",
+            "answer": [
+              "Dimas is wearing a funny hat today."
+            ],
+            "explain": "Today (hari ini saja) memakai present continuous: is wearing."
+          },
+          {
+            "type": "fix",
+            "q": "She cooking dinner now.",
+            "answer": [
+              "She is cooking dinner now.",
+              "She's cooking dinner now."
+            ],
+            "explain": "Present continuous butuh to be: She is cooking."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Di luar sedang hujan.",
+            "en": "It's raining outside."
+          },
+          {
+            "arti": "Kamu sedang apa sekarang?",
+            "en": "What are you doing now?"
+          },
+          {
+            "arti": "Lila sedang memakai jaket biru.",
+            "en": "Lila is wearing a blue jacket."
+          },
+          {
+            "arti": "Saya sedang menggambar di kamar.",
+            "en": "I'm drawing in my room."
+          },
+          {
+            "arti": "Di Perth jarang hujan saat musim panas.",
+            "en": "It doesn't rain much in Perth in summer."
+          },
+          {
+            "arti": "Raka tidak bekerja hari ini.",
+            "en": "Raka isn't working today."
+          },
+          {
+            "arti": "Ayah saya memakai kacamata hitam setiap hari.",
+            "en": "My dad wears sunglasses every day."
+          },
+          {
+            "arti": "Kami sedang menunggu bus.",
+            "en": "We're waiting for the bus."
+          }
+        ]
+      },
+      "tip": "Matahari di Australia jauh lebih kuat daripada yang kamu kira, bahkan saat mendung. Orang Australia memakai tabir surya, topi, dan kacamata hitam hampir setiap hari, jadi biasakan membawa ketiganya saat keluar rumah."
+    },
+    {
+      "id": "l1u12",
+      "title": "Pekerjaan & Kebiasaan",
+      "titleEn": "Jobs & Habits",
+      "goal": "Bisa membicarakan pekerjaan dan seberapa sering kamu melakukan sesuatu, serta bertanya dengan what, where, when, who, why, dan how.",
+      "vocab": [
+        {
+          "en": "job",
+          "arti": "pekerjaan",
+          "ex": "I want to get a job in Australia.",
+          "exArti": "Saya ingin mendapat pekerjaan di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "nurse",
+          "arti": "perawat",
+          "ex": "Nurses often work at night.",
+          "exArti": "Perawat sering bekerja di malam hari.",
+          "pos": "n"
+        },
+        {
+          "en": "chef",
+          "arti": "koki",
+          "ex": "Ayu is a chef in a Thai restaurant.",
+          "exArti": "Ayu seorang koki di restoran Thailand.",
+          "pos": "n"
+        },
+        {
+          "en": "cleaner",
+          "arti": "petugas kebersihan",
+          "ex": "Many students work as cleaners in Sydney.",
+          "exArti": "Banyak pelajar bekerja sebagai petugas kebersihan di Sydney.",
+          "pos": "n"
+        },
+        {
+          "en": "builder",
+          "arti": "tukang bangunan",
+          "ex": "Budi is a builder. He always wears a hard hat.",
+          "exArti": "Budi tukang bangunan. Dia selalu memakai helm proyek.",
+          "pos": "n"
+        },
+        {
+          "en": "electrician",
+          "arti": "teknisi listrik",
+          "ex": "Electricians are in demand in Australia.",
+          "exArti": "Teknisi listrik banyak dicari di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "barista",
+          "arti": "barista, peracik kopi",
+          "ex": "Dimas works as a barista on weekends.",
+          "exArti": "Dimas bekerja sebagai barista setiap akhir pekan.",
+          "pos": "n"
+        },
+        {
+          "en": "carer",
+          "arti": "pendamping atau perawat (lansia, penyandang disabilitas)",
+          "ex": "Sari is a carer in an aged care home.",
+          "exArti": "Sari bekerja sebagai pendamping di panti wreda.",
+          "pos": "n"
+        },
+        {
+          "en": "farm",
+          "arti": "pertanian, peternakan",
+          "ex": "Dimas works on a farm in Queensland.",
+          "exArti": "Dimas bekerja di sebuah pertanian di Queensland.",
+          "pos": "n"
+        },
+        {
+          "en": "office",
+          "arti": "kantor",
+          "ex": "My office is in the city.",
+          "exArti": "Kantor saya di pusat kota.",
+          "pos": "n"
+        },
+        {
+          "en": "boss",
+          "arti": "atasan, bos",
+          "ex": "My boss is very friendly.",
+          "exArti": "Bos saya sangat ramah.",
+          "pos": "n"
+        },
+        {
+          "en": "workmate",
+          "arti": "rekan kerja",
+          "ex": "My workmates usually have lunch together.",
+          "exArti": "Rekan-rekan kerja saya biasanya makan siang bersama.",
+          "pos": "n"
+        },
+        {
+          "en": "full-time",
+          "arti": "penuh waktu",
+          "ex": "Lila works full-time at a hospital.",
+          "exArti": "Lila bekerja penuh waktu di rumah sakit.",
+          "pos": "adv"
+        },
+        {
+          "en": "part-time",
+          "arti": "paruh waktu",
+          "ex": "Students can work part-time in Australia.",
+          "exArti": "Pelajar boleh bekerja paruh waktu di Australia.",
+          "pos": "adv"
+        },
+        {
+          "en": "always",
+          "arti": "selalu",
+          "ex": "I always check my emails first.",
+          "exArti": "Saya selalu mengecek email lebih dulu.",
+          "pos": "adv"
+        },
+        {
+          "en": "usually",
+          "arti": "biasanya",
+          "ex": "We usually finish at five.",
+          "exArti": "Kami biasanya selesai jam lima.",
+          "pos": "adv"
+        },
+        {
+          "en": "often",
+          "arti": "sering",
+          "ex": "Do you often work late?",
+          "exArti": "Kamu sering kerja sampai malam?",
+          "pos": "adv"
+        },
+        {
+          "en": "sometimes",
+          "arti": "kadang-kadang",
+          "ex": "Sometimes I draw on the train.",
+          "exArti": "Kadang-kadang saya menggambar di kereta.",
+          "pos": "adv"
+        },
+        {
+          "en": "never",
+          "arti": "tidak pernah",
+          "ex": "Raka never misses his workout.",
+          "exArti": "Raka tidak pernah melewatkan latihannya.",
+          "pos": "adv"
+        },
+        {
+          "en": "hardly ever",
+          "arti": "hampir tidak pernah",
+          "ex": "I hardly ever take a day off.",
+          "exArti": "Saya hampir tidak pernah ambil libur.",
+          "pos": "adv"
+        },
+        {
+          "en": "once a week",
+          "arti": "seminggu sekali",
+          "ex": "I call my grandparents once a week.",
+          "exArti": "Saya menelepon kakek dan nenek seminggu sekali.",
+          "pos": "phr"
+        },
+        {
+          "en": "twice",
+          "arti": "dua kali",
+          "ex": "We go to the beach twice a week.",
+          "exArti": "Kami ke pantai dua kali seminggu.",
+          "pos": "adv"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "What do you do?",
+          "arti": "Kamu kerja apa?",
+          "note": "Artinya menanyakan pekerjaan, bukan 'sedang apa'. Jawab: I'm a nurse atau I work in IT."
+        },
+        {
+          "en": "I work as a nurse.",
+          "arti": "Saya bekerja sebagai perawat.",
+          "note": "Pola work as + pekerjaan. Ganti nurse dengan pekerjaanmu."
+        },
+        {
+          "en": "I'm looking for a job.",
+          "arti": "Saya sedang mencari kerja.",
+          "note": "Ungkapan penting saat baru tiba di Australia."
+        },
+        {
+          "en": "Where do you work?",
+          "arti": "Kamu kerja di mana?",
+          "note": "Menanyakan tempat kerja. Jawab: I work at a hospital in Perth."
+        },
+        {
+          "en": "How often do you work out?",
+          "arti": "Seberapa sering kamu olahraga?",
+          "note": "How often menanyakan frekuensi. Jawab: Three times a week."
+        },
+        {
+          "en": "Why do you want this job?",
+          "arti": "Kenapa kamu menginginkan pekerjaan ini?",
+          "note": "Pertanyaan klasik saat wawancara kerja. Siapkan jawaban dua atau tiga kalimat."
+        },
+        {
+          "en": "How do you get to work?",
+          "arti": "Kamu berangkat kerja naik apa?",
+          "note": "Jawab: By train, By bus, atau I walk."
+        },
+        {
+          "en": "When do you start?",
+          "arti": "Kapan kamu mulai kerja?",
+          "note": "Bisa berarti jam mulai kerja hari ini, atau tanggal mulai di pekerjaan baru."
+        },
+        {
+          "en": "I work nine to five.",
+          "arti": "Saya kerja dari jam sembilan sampai jam lima.",
+          "note": "Nine to five juga berarti pekerjaan kantor biasa dengan jam kerja normal."
+        },
+        {
+          "en": "Every now and then.",
+          "arti": "Sesekali.",
+          "note": "Jawaban santai untuk How often...? kalau jawabannya kadang-kadang saja."
+        },
+        {
+          "en": "I love my job.",
+          "arti": "Saya suka pekerjaan saya.",
+          "note": "Ungkapan positif yang bagus untuk small talk dan wawancara."
+        }
+      ],
+      "grammar": {
+        "title": "Adverbs of frequency & kata tanya",
+        "summary": "Taruh always, usually, often, sometimes, dan never sebelum kata kerja biasa tapi setelah to be. Untuk bertanya, pakai kata tanya + do/does + subjek + kata kerja.",
+        "explain": [
+          "Adverbs of frequency menunjukkan seberapa sering sesuatu terjadi: **always** (selalu), **usually** (biasanya), **often** (sering), **sometimes** (kadang-kadang), **hardly ever** (hampir tidak pernah), **never** (tidak pernah).",
+          "Posisinya penting: taruh **sebelum kata kerja biasa** (`I often work late.` `She never drinks coffee.`) tetapi **setelah to be** (`I'm always tired.` `He's never late.`). Sometimes juga boleh di awal kalimat: `Sometimes I work on Sundays.`",
+          "Never sudah berarti 'tidak pernah', jadi jangan tambahkan don't: `I never eat pork`, bukan `I don't never eat pork`. Karena ini kebiasaan, pakai present simple, dan -s untuk he/she/it tetap wajib: `He usually works late.`",
+          "Kata tanya: **what** (apa), **where** (di mana), **when** (kapan), **who** (siapa), **why** (kenapa), **how** (bagaimana), dan **how often** (seberapa sering). Polanya: **kata tanya + do/does + subjek + kata kerja dasar**: `Where do you work?` `What time does Lila start?`",
+          "Dengan to be, polanya kata tanya + am/is/are + subjek: `Where is your office?` `Why are you tired?` Orang Indonesia sering lupa kata bantunya dan bilang `Where you work?` Ingat: setiap pertanyaan butuh do/does atau to be.",
+          "Untuk menjawab how often, kamu juga bisa memakai ungkapan di akhir kalimat: `every day`, `once a week`, `twice a month`, `three times a year`."
+        ],
+        "table": {
+          "head": [
+            "Kata tanya",
+            "Contoh",
+            "Arti"
+          ],
+          "rows": [
+            [
+              "What",
+              "What do you do?",
+              "Kamu kerja apa?"
+            ],
+            [
+              "Where",
+              "Where does she work?",
+              "Dia (perempuan) kerja di mana?"
+            ],
+            [
+              "When",
+              "When do you start work?",
+              "Kapan kamu mulai kerja?"
+            ],
+            [
+              "Who",
+              "Who is your boss?",
+              "Siapa bosmu?"
+            ],
+            [
+              "Why",
+              "Why are you tired?",
+              "Kenapa kamu capek?"
+            ],
+            [
+              "How / How often",
+              "How often do you work out?",
+              "Seberapa sering kamu olahraga?"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I usually start work at eight.",
+            "arti": "Saya biasanya mulai kerja jam delapan."
+          },
+          {
+            "en": "Lila is always kind to her patients.",
+            "arti": "Lila selalu baik kepada pasien-pasiennya."
+          },
+          {
+            "en": "Dimas never works on Sundays.",
+            "arti": "Dimas tidak pernah bekerja pada hari Minggu."
+          },
+          {
+            "en": "Where does your sister work?",
+            "arti": "Saudara perempuanmu kerja di mana?"
+          },
+          {
+            "en": "Why do you want to work in Australia?",
+            "arti": "Kenapa kamu ingin bekerja di Australia?"
+          },
+          {
+            "en": "How often do you visit your parents?",
+            "arti": "Seberapa sering kamu mengunjungi orang tuamu?"
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "I go always to the gym.",
+            "right": "I always go to the gym.",
+            "note": "Adverb of frequency diletakkan sebelum kata kerja biasa."
+          },
+          {
+            "wrong": "She never is late.",
+            "right": "She is never late.",
+            "note": "Dengan to be, adverb of frequency diletakkan setelah am/is/are."
+          },
+          {
+            "wrong": "Where you work?",
+            "right": "Where do you work?",
+            "note": "Pertanyaan dengan kata kerja biasa butuh do/does setelah kata tanya."
+          },
+          {
+            "wrong": "I don't never eat pork.",
+            "right": "I never eat pork.",
+            "note": "Never sudah bermakna negatif. Jangan digabung dengan don't."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Kalimat mana yang benar?",
+            "options": [
+              "I usually am tired after work.",
+              "I am usually tired after work.",
+              "I am tired usually after work."
+            ],
+            "answer": 1,
+            "explain": "Dengan to be, usually diletakkan setelah am."
+          },
+          {
+            "type": "choice",
+            "q": "___ does Raka work? In a cafe in Perth.",
+            "options": [
+              "Where",
+              "When",
+              "Who"
+            ],
+            "answer": 0,
+            "explain": "Jawabannya tempat (in a cafe), jadi Where."
+          },
+          {
+            "type": "choice",
+            "q": "___ do you go to the gym? Three times a week.",
+            "options": [
+              "How often",
+              "How much",
+              "When"
+            ],
+            "answer": 0,
+            "explain": "Jawabannya frekuensi (three times a week), jadi How often."
+          },
+          {
+            "type": "fill",
+            "q": "___ is your boss? Mr Thompson. (kata tanya)",
+            "answer": [
+              "Who"
+            ],
+            "explain": "Jawabannya orang, jadi Who."
+          },
+          {
+            "type": "fill",
+            "q": "What time ___ Lila finish work? (do/does)",
+            "answer": [
+              "does"
+            ],
+            "explain": "Lila = she, jadi does."
+          },
+          {
+            "type": "fill",
+            "q": "I ___ drink coffee at night. It keeps me awake. (tidak pernah)",
+            "answer": [
+              "never"
+            ],
+            "explain": "Tidak pernah = never, diletakkan sebelum kata kerja."
+          },
+          {
+            "type": "order",
+            "words": [
+              "on",
+              "Saturdays.",
+              "often",
+              "She",
+              "works"
+            ],
+            "answer": "She often works on Saturdays.",
+            "explain": "Subjek + often + kata kerja (+ -s)."
+          },
+          {
+            "type": "order",
+            "words": [
+              "does",
+              "work?",
+              "Where",
+              "partner",
+              "your"
+            ],
+            "answer": "Where does your partner work?",
+            "explain": "Kata tanya + does + subjek + kata kerja dasar."
+          },
+          {
+            "type": "fix",
+            "q": "Budi always is happy at work.",
+            "answer": [
+              "Budi is always happy at work.",
+              "Budi's always happy at work."
+            ],
+            "explain": "Dengan to be, always diletakkan setelah is."
+          },
+          {
+            "type": "fix",
+            "q": "What you do on Sundays?",
+            "answer": [
+              "What do you do on Sundays?"
+            ],
+            "explain": "Pertanyaan butuh do: What do you do...?"
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya biasanya bangun jam enam.",
+            "en": "I usually get up at six."
+          },
+          {
+            "arti": "Lila sering kerja sif malam.",
+            "en": "Lila often works night shifts."
+          },
+          {
+            "arti": "Pacarmu kerja di mana?",
+            "en": "Where does your girlfriend work?"
+          },
+          {
+            "arti": "Raka tidak pernah terlambat.",
+            "en": "Raka is never late."
+          },
+          {
+            "arti": "Kami olahraga tiga kali seminggu.",
+            "en": "We work out three times a week."
+          },
+          {
+            "arti": "Kapan kamu mulai pekerjaan barumu?",
+            "en": "When do you start your new job?"
+          },
+          {
+            "arti": "Dimas kadang-kadang bekerja saat akhir pekan.",
+            "en": "Dimas sometimes works on the weekend."
+          },
+          {
+            "arti": "Ayah saya hampir tidak pernah minum kopi.",
+            "en": "My dad hardly ever drinks coffee."
+          }
+        ]
+      },
+      "tip": "Di IELTS Speaking Part 1, kamu hampir pasti ditanya Do you work or are you a student? Jawab dengan dua atau tiga kalimat dan sisipkan adverb of frequency, misalnya: I work as a nurse. I usually work night shifts, so I often sleep during the day."
+    }
+  ]
+}
