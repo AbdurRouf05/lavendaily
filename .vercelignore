@@ -1,0 +1,5 @@
+tools
+README.md
+.env*
+*recovery-codes*
+*.txt

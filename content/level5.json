@@ -1,0 +1,1393 @@
+{
+  "level": 5,
+  "code": "C1",
+  "title": "Mahir",
+  "subtitle": "Kosakata akademik & strategi band 7",
+  "units": [
+    {
+      "id": "l5u01",
+      "title": "Pendidikan & Riset",
+      "titleEn": "Education & Research",
+      "goal": "Bisa menulis kalimat akademik yang padat dengan nominalisasi dan membahas topik pendidikan serta riset dengan kosakata band 7.",
+      "vocab": [
+        {
+          "en": "conduct research",
+          "arti": "melakukan penelitian",
+          "ex": "The university plans to conduct research into the effects of online learning.",
+          "exArti": "Universitas itu berencana melakukan penelitian tentang dampak pembelajaran daring.",
+          "pos": "phr"
+        },
+        {
+          "en": "empirical evidence",
+          "arti": "bukti empiris (berdasarkan data dan pengamatan)",
+          "ex": "Education policy should be based on empirical evidence rather than personal opinion.",
+          "exArti": "Kebijakan pendidikan seharusnya didasarkan pada bukti empiris, bukan opini pribadi.",
+          "pos": "phr"
+        },
+        {
+          "en": "a growing body of research",
+          "arti": "semakin banyak penelitian (yang mendukung suatu hal)",
+          "ex": "A growing body of research suggests that bilingual children are better at solving problems.",
+          "exArti": "Semakin banyak penelitian yang menunjukkan bahwa anak bilingual lebih pandai memecahkan masalah.",
+          "pos": "phr"
+        },
+        {
+          "en": "hypothesis",
+          "arti": "hipotesis, dugaan ilmiah",
+          "ex": "The researchers tested the hypothesis that sleep improves long-term memory.",
+          "exArti": "Para peneliti menguji hipotesis bahwa tidur meningkatkan daya ingat jangka panjang.",
+          "pos": "n"
+        },
+        {
+          "en": "methodology",
+          "arti": "metodologi, cara penelitian dilakukan",
+          "ex": "The study was criticised for its flawed methodology.",
+          "exArti": "Studi itu dikritik karena metodologinya cacat.",
+          "pos": "n"
+        },
+        {
+          "en": "findings",
+          "arti": "temuan, hasil penelitian",
+          "ex": "The findings were published in a leading medical journal.",
+          "exArti": "Temuan itu diterbitkan di jurnal kedokteran terkemuka.",
+          "pos": "n"
+        },
+        {
+          "en": "draw a conclusion",
+          "arti": "menarik kesimpulan",
+          "ex": "It is too early to draw a firm conclusion from such a small sample.",
+          "exArti": "Terlalu dini untuk menarik kesimpulan pasti dari sampel sekecil itu.",
+          "pos": "phr"
+        },
+        {
+          "en": "rote learning",
+          "arti": "belajar dengan menghafal mentah-mentah",
+          "ex": "Critics argue that rote learning discourages students from asking questions.",
+          "exArti": "Para pengkritik berpendapat bahwa sistem hafalan membuat siswa enggan bertanya.",
+          "pos": "n"
+        },
+        {
+          "en": "foster critical thinking",
+          "arti": "menumbuhkan kemampuan berpikir kritis",
+          "ex": "Group projects can foster critical thinking and teamwork.",
+          "exArti": "Proyek kelompok bisa menumbuhkan kemampuan berpikir kritis dan kerja sama tim.",
+          "pos": "phr"
+        },
+        {
+          "en": "academic attainment",
+          "arti": "prestasi atau pencapaian akademik",
+          "ex": "Poverty remains one of the strongest predictors of low academic attainment.",
+          "exArti": "Kemiskinan masih menjadi salah satu prediktor terkuat rendahnya prestasi akademik.",
+          "pos": "n"
+        },
+        {
+          "en": "tertiary education",
+          "arti": "pendidikan tinggi (universitas, politeknik)",
+          "ex": "Access to tertiary education has expanded dramatically in Indonesia.",
+          "exArti": "Akses ke pendidikan tinggi telah meluas secara drastis di Indonesia.",
+          "pos": "n"
+        },
+        {
+          "en": "vocational training",
+          "arti": "pelatihan vokasi, pelatihan keterampilan kerja",
+          "ex": "Vocational training gives young people practical skills that employers value.",
+          "exArti": "Pelatihan vokasi memberi anak muda keterampilan praktis yang dihargai pemberi kerja.",
+          "pos": "n"
+        },
+        {
+          "en": "place a burden on",
+          "arti": "membebani",
+          "ex": "Rising tuition fees place a heavy burden on low-income families.",
+          "exArti": "Biaya kuliah yang terus naik sangat membebani keluarga berpenghasilan rendah.",
+          "pos": "phr"
+        },
+        {
+          "en": "equitable",
+          "arti": "adil dan merata",
+          "ex": "Governments should ensure equitable access to quality education.",
+          "exArti": "Pemerintah harus menjamin akses yang adil dan merata ke pendidikan berkualitas.",
+          "pos": "adj"
+        },
+        {
+          "en": "disparity",
+          "arti": "kesenjangan, ketimpangan",
+          "ex": "There is a wide disparity in funding between urban and rural schools.",
+          "exArti": "Ada kesenjangan dana yang lebar antara sekolah di kota dan di desa.",
+          "pos": "n"
+        },
+        {
+          "en": "acquire",
+          "arti": "memperoleh, menguasai (ilmu atau keterampilan)",
+          "ex": "Children tend to acquire a second language more easily than adults.",
+          "exArti": "Anak-anak cenderung lebih mudah menguasai bahasa kedua dibanding orang dewasa.",
+          "pos": "v"
+        },
+        {
+          "en": "comprehensive",
+          "arti": "menyeluruh, lengkap",
+          "ex": "The report provides a comprehensive analysis of student performance.",
+          "exArti": "Laporan itu menyajikan analisis yang menyeluruh tentang kinerja siswa.",
+          "pos": "adj"
+        },
+        {
+          "en": "rigorous",
+          "arti": "ketat dan cermat",
+          "ex": "Every study must undergo rigorous peer review before it is published.",
+          "exArti": "Setiap studi harus melalui telaah sejawat yang ketat sebelum diterbitkan.",
+          "pos": "adj"
+        },
+        {
+          "en": "secure funding",
+          "arti": "berhasil mendapatkan dana",
+          "ex": "The team struggled to secure funding for a second trial.",
+          "exArti": "Tim itu kesulitan mendapatkan dana untuk uji coba kedua.",
+          "pos": "phr"
+        },
+        {
+          "en": "plagiarism",
+          "arti": "plagiarisme, penjiplakan karya orang lain",
+          "ex": "Australian universities treat plagiarism as a serious breach of academic integrity.",
+          "exArti": "Universitas di Australia menganggap plagiarisme sebagai pelanggaran serius terhadap integritas akademik.",
+          "pos": "n"
+        },
+        {
+          "en": "lifelong learning",
+          "arti": "belajar sepanjang hayat",
+          "ex": "Lifelong learning has become essential in a rapidly changing job market.",
+          "exArti": "Belajar sepanjang hayat menjadi sangat penting di pasar kerja yang cepat berubah.",
+          "pos": "n"
+        },
+        {
+          "en": "be correlated with",
+          "arti": "berkorelasi dengan, berhubungan dengan",
+          "ex": "Reading for pleasure is strongly correlated with a wider vocabulary.",
+          "exArti": "Membaca untuk kesenangan berkorelasi kuat dengan kosakata yang lebih luas.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Research suggests that...",
+          "arti": "Penelitian menunjukkan bahwa...",
+          "note": "Untuk mendukung argumen di Writing Task 2 tanpa menyebut studi tertentu. Jangan mengarang angka persis (misalnya '87% siswa...') karena terdengar dibuat-buat dan tidak menambah nilai."
+        },
+        {
+          "en": "There is compelling evidence that...",
+          "arti": "Ada bukti yang kuat bahwa...",
+          "note": "Pakai hanya untuk klaim yang memang diterima luas. Untuk hal yang masih diperdebatkan, lebih aman: 'There is some evidence that...'."
+        },
+        {
+          "en": "A case in point is...",
+          "arti": "Contoh nyatanya adalah...",
+          "note": "Memperkenalkan contoh konkret setelah klaim umum. Variasi yang bagus untuk 'for example', tapi jangan dipakai di setiap paragraf."
+        },
+        {
+          "en": "This is particularly true of...",
+          "arti": "Hal ini terutama berlaku untuk...",
+          "note": "Mempersempit klaim umum ke kelompok tertentu, misalnya 'This is particularly true of students in rural areas.' Menunjukkan cara berpikir yang teliti."
+        },
+        {
+          "en": "The underlying reason is that...",
+          "arti": "Alasan mendasarnya adalah...",
+          "note": "Menjelaskan akar masalah, bukan gejala permukaan. Cocok di paragraf isi esai atau jawaban Speaking Part 3."
+        },
+        {
+          "en": "This has far-reaching implications for...",
+          "arti": "Hal ini berdampak luas bagi...",
+          "note": "Menunjukkan konsekuensi jangka panjang. Harus langsung diikuti penjelasan konkret; kalau tidak, terdengar seperti hafalan kosong dan examiner bisa menganggapnya memorised language."
+        },
+        {
+          "en": "This raises the question of whether...",
+          "arti": "Hal ini memunculkan pertanyaan apakah...",
+          "note": "Transisi menuju sisi lain argumen. Hindari 'begs the question' karena maknanya sering salah dipakai."
+        },
+        {
+          "en": "It is worth noting that...",
+          "arti": "Perlu dicatat bahwa...",
+          "note": "Menambahkan poin penting yang mungkin terlewat. Cukup sekali dalam satu esai; kalau berulang, terdengar seperti template."
+        },
+        {
+          "en": "Studies have consistently shown that...",
+          "arti": "Berbagai studi secara konsisten menunjukkan bahwa...",
+          "note": "Untuk fakta yang sudah mapan, misalnya manfaat membaca. Jangan dipakai untuk opini pribadi yang belum terbukti."
+        },
+        {
+          "en": "When I was at university, I found that...",
+          "arti": "Waktu kuliah dulu, saya mendapati bahwa...",
+          "note": "Speaking Part 3: beri contoh pribadi singkat supaya jawaban tidak terlalu abstrak, lalu kembali ke poin umum."
+        },
+        {
+          "en": "I'm a firm believer in...",
+          "arti": "Saya sangat yakin akan pentingnya...",
+          "note": "Speaking: menyatakan opini kuat secara natural, diikuti noun atau -ing ('I'm a firm believer in learning by doing'). Di Writing, pilih bahasa yang lebih netral."
+        }
+      ],
+      "grammar": {
+        "title": "Nominalisasi: gaya tulisan akademik",
+        "summary": "Ubah kata kerja atau kata sifat menjadi kata benda (expand → expansion, aware → awareness) supaya kalimatmu padat, formal, dan terdengar akademik.",
+        "explain": [
+          "**Nominalisasi** artinya mengubah kata kerja (verb) atau kata sifat (adjective) menjadi kata benda (noun). Bandingkan: *Prices rose sharply, so many students dropped out* dengan *The sharp rise in prices led to a high dropout rate.* Kalimat kedua lebih padat dan objektif, persis gaya teks akademik.",
+          "Kenapa penting untuk band 7? Di deskriptor **Grammatical Range & Accuracy**, examiner mencari variasi struktur kompleks, dan frasa benda panjang seperti *the government's decision to cut funding* adalah salah satunya. Di **Lexical Resource**, kamu dinilai dari penguasaan bentuk kata (word form). Di **Coherence & Cohesion**, nominalisasi membantu merangkum ide sebelumnya: *This expansion has...*",
+          "Caranya ada tiga langkah: (1) ubah verb/adjective jadi noun dengan akhiran seperti -tion, -ment, -ance, -ure, -al, -ity, -ness; (2) ubah adverb jadi adjective (*expand rapidly* → *rapid expansion*); (3) pindahkan pelaku ke bentuk posesif atau *of* (*the government decided* → *the government's decision*; *universities expanded* → *the expansion of universities*).",
+          "Perhatikan **preposisi** setelah kata benda hasil nominalisasi: *an increase in*, *a decline in*, *a lack of*, *access to*, *reliance on*, *demand for*, *the impact of X on Y*. Salah preposisi memang kesalahan kecil, tapi kalau sering muncul, skor akurasimu ikut turun.",
+          "Jangan berlebihan. Kalau setiap kalimat penuh kata benda, tulisanmu jadi berat dan sulit dibaca. Pakai nominalisasi untuk kalimat pembuka paragraf dan ringkasan, lalu jelaskan detailnya dengan verb biasa. Di Speaking, cukup sesekali supaya tetap terdengar natural."
+        ],
+        "table": {
+          "head": [
+            "Kalimat biasa",
+            "Versi nominalisasi",
+            "Perubahan"
+          ],
+          "rows": [
+            [
+              "Prices rose sharply.",
+              "There was a sharp rise in prices.",
+              "rise (v) → a rise in; sharply → sharp"
+            ],
+            [
+              "Universities expanded rapidly.",
+              "the rapid expansion of universities",
+              "expand → expansion + of"
+            ],
+            [
+              "The government decided to cut funding.",
+              "the government's decision to cut funding",
+              "decide → decision + to"
+            ],
+            [
+              "Students rely heavily on the internet.",
+              "students' heavy reliance on the internet",
+              "rely on → reliance on"
+            ],
+            [
+              "Many people are not aware of the risks.",
+              "a lack of awareness of the risks",
+              "aware → awareness"
+            ],
+            [
+              "Free courses are widely available.",
+              "the wide availability of free courses",
+              "available → availability"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "The rapid expansion of online learning has transformed tertiary education.",
+            "arti": "Pesatnya perluasan pembelajaran daring telah mengubah wajah pendidikan tinggi."
+          },
+          {
+            "en": "The government's decision to cut research funding has been widely criticised.",
+            "arti": "Keputusan pemerintah untuk memangkas dana riset banyak dikritik."
+          },
+          {
+            "en": "A shortage of qualified teachers remains a serious problem in remote areas.",
+            "arti": "Kekurangan guru yang berkualifikasi masih menjadi masalah serius di daerah terpencil."
+          },
+          {
+            "en": "Growing awareness of mental health has changed how schools support students.",
+            "arti": "Meningkatnya kesadaran tentang kesehatan mental telah mengubah cara sekolah mendukung siswa."
+          },
+          {
+            "en": "The availability of free online courses has made learning more equitable.",
+            "arti": "Tersedianya kursus daring gratis membuat kesempatan belajar lebih merata."
+          },
+          {
+            "en": "There has been a significant improvement in literacy rates over the past decade.",
+            "arti": "Ada peningkatan signifikan pada angka melek huruf dalam sepuluh tahun terakhir."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "The important of education cannot be ignored.",
+            "right": "The importance of education cannot be ignored.",
+            "note": "Important adalah adjective. Sebagai subjek kamu butuh noun: importance. Kesalahan bentuk kata seperti ini langsung menurunkan skor Lexical Resource."
+          },
+          {
+            "wrong": "The develop of technology has changed education.",
+            "right": "The development of technology has changed education.",
+            "note": "Develop adalah verb; bentuk noun-nya development."
+          },
+          {
+            "wrong": "There was a sharp increase of tuition fees.",
+            "right": "There was a sharp increase in tuition fees.",
+            "note": "Increase, rise, decline + in untuk hal yang berubah. Increase of dipakai untuk besarnya perubahan: an increase of 10%."
+          },
+          {
+            "wrong": "The government's quickly response surprised everyone.",
+            "right": "The government's quick response surprised everyone.",
+            "note": "Setelah diubah jadi noun, kata penjelasnya harus adjective (quick), bukan adverb (quickly)."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Pilih nominalisasi yang benar untuk 'Universities expanded rapidly.'",
+            "options": [
+              "the rapid expansion of universities",
+              "the rapidly expansion of universities",
+              "the rapid expand of universities"
+            ],
+            "answer": 0,
+            "explain": "Expand → expansion (noun), dan adverb rapidly ikut berubah jadi adjective rapid."
+          },
+          {
+            "type": "choice",
+            "q": "There has been a steady decline ___ the number of students studying abroad.",
+            "options": [
+              "of",
+              "in",
+              "on",
+              "at"
+            ],
+            "answer": 1,
+            "explain": "Decline, increase, dan rise diikuti in + hal yang berubah."
+          },
+          {
+            "type": "choice",
+            "q": "The university's ___ to raise tuition fees sparked protests.",
+            "options": [
+              "decide",
+              "decisive",
+              "decision"
+            ],
+            "answer": 2,
+            "explain": "Setelah bentuk posesif (university's) dibutuhkan noun: decision."
+          },
+          {
+            "type": "fill",
+            "q": "Many parents worry about children's heavy ___ on smartphones. (rely)",
+            "answer": [
+              "reliance"
+            ],
+            "explain": "Rely on → reliance on. Heavy reliance adalah kolokasi yang umum."
+          },
+          {
+            "type": "fill",
+            "q": "A lack of ___ about mental health stops many students from seeking help. (aware)",
+            "answer": [
+              "awareness"
+            ],
+            "explain": "Aware (adjective) → awareness (noun) setelah a lack of."
+          },
+          {
+            "type": "fill",
+            "q": "The wide ___ of free online courses has made learning more equitable. (available)",
+            "answer": [
+              "availability"
+            ],
+            "explain": "Available → availability. Setelah the + adjective (wide), kita butuh noun."
+          },
+          {
+            "type": "order",
+            "words": [
+              "learning",
+              "online",
+              "The",
+              "has",
+              "transformed",
+              "growth",
+              "education.",
+              "rapid",
+              "of"
+            ],
+            "answer": "The rapid growth of online learning has transformed education.",
+            "explain": "Frasa benda panjang (The rapid growth of online learning) menjadi subjek, lalu verb has transformed."
+          },
+          {
+            "type": "order",
+            "words": [
+              "delayed",
+              "data",
+              "share",
+              "research.",
+              "Their",
+              "refusal",
+              "the",
+              "to"
+            ],
+            "answer": "Their refusal to share data delayed the research.",
+            "explain": "Refuse → refusal. Frasa Their refusal to share data berfungsi sebagai subjek kalimat."
+          },
+          {
+            "type": "fix",
+            "q": "The important of vocational training is often underestimated.",
+            "answer": [
+              "The importance of vocational training is often underestimated."
+            ],
+            "explain": "Subjek harus noun: importance, bukan adjective important."
+          },
+          {
+            "type": "fix",
+            "q": "There was a sharp increase of plagiarism cases last year.",
+            "answer": [
+              "There was a sharp increase in plagiarism cases last year.",
+              "There was a sharp increase in the number of plagiarism cases last year."
+            ],
+            "explain": "Increase in + hal yang berubah. Increase of hanya untuk besarnya perubahan (an increase of 20%)."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Kurangnya dana menghambat riset di banyak universitas.",
+            "en": "A lack of funding hinders research at many universities."
+          },
+          {
+            "arti": "Ada kenaikan tajam pada biaya kuliah dalam lima tahun terakhir.",
+            "en": "There has been a sharp increase in tuition fees over the past five years."
+          },
+          {
+            "arti": "Keputusan universitas untuk menaikkan biaya kuliah memicu protes.",
+            "en": "The university's decision to raise tuition fees sparked protests."
+          },
+          {
+            "arti": "Keterlibatan orang tua berkorelasi kuat dengan prestasi akademik.",
+            "en": "Parental involvement is strongly correlated with academic attainment."
+          },
+          {
+            "arti": "Temuan studi ini menunjukkan perlunya pelatihan vokasi.",
+            "en": "The findings of this study highlight the need for vocational training."
+          },
+          {
+            "arti": "Kesenjangan antara sekolah di kota dan di desa semakin lebar.",
+            "en": "The disparity between urban and rural schools is widening."
+          },
+          {
+            "arti": "Belum ada bukti empiris bahwa PR meningkatkan nilai ujian.",
+            "en": "There is still no empirical evidence that homework improves exam results."
+          },
+          {
+            "arti": "Pesatnya perubahan teknologi membuat belajar sepanjang hayat jadi sangat penting.",
+            "en": "The rapid pace of technological change makes lifelong learning essential."
+          }
+        ]
+      },
+      "tip": "Di Writing Task 2, buka paragraf isi dengan kalimat nominalisasi (misalnya 'The rapid expansion of online learning has...'), lalu jelaskan detailnya dengan kalimat biasa. Campuran seperti ini terdengar natural dan langsung menunjukkan range ke examiner."
+    },
+    {
+      "id": "l5u02",
+      "title": "Teknologi & Masyarakat",
+      "titleEn": "Technology & Society",
+      "goal": "Bisa menghubungkan ide dengan referensi yang tepat (this/these/such, the former/the latter) dan membahas dampak teknologi pada masyarakat.",
+      "vocab": [
+        {
+          "en": "automation",
+          "arti": "otomatisasi (mesin menggantikan tenaga manusia)",
+          "ex": "Automation is likely to replace many routine jobs in manufacturing.",
+          "exArti": "Otomatisasi kemungkinan besar akan menggantikan banyak pekerjaan rutin di sektor manufaktur.",
+          "pos": "n"
+        },
+        {
+          "en": "algorithm",
+          "arti": "algoritma",
+          "ex": "Social media algorithms decide which posts we see first.",
+          "exArti": "Algoritma media sosial menentukan unggahan mana yang kita lihat lebih dulu.",
+          "pos": "n"
+        },
+        {
+          "en": "surveillance",
+          "arti": "pengawasan (terhadap orang atau warga)",
+          "ex": "The spread of online surveillance has raised concerns about civil liberties.",
+          "exArti": "Meluasnya pengawasan daring menimbulkan kekhawatiran tentang kebebasan sipil.",
+          "pos": "n"
+        },
+        {
+          "en": "invasion of privacy",
+          "arti": "pelanggaran privasi",
+          "ex": "Many people regard facial recognition in public places as an invasion of privacy.",
+          "exArti": "Banyak orang menganggap pengenalan wajah di tempat umum sebagai pelanggaran privasi.",
+          "pos": "phr"
+        },
+        {
+          "en": "data breach",
+          "arti": "kebocoran data",
+          "ex": "A major data breach exposed the personal details of millions of customers.",
+          "exArti": "Sebuah kebocoran data besar membuat data pribadi jutaan pelanggan terekspos.",
+          "pos": "n"
+        },
+        {
+          "en": "cyberbullying",
+          "arti": "perundungan di dunia maya",
+          "ex": "Schools have introduced clear policies to deal with cyberbullying.",
+          "exArti": "Sekolah-sekolah telah menerapkan kebijakan yang jelas untuk menangani perundungan di dunia maya.",
+          "pos": "n"
+        },
+        {
+          "en": "the digital divide",
+          "arti": "kesenjangan digital (antara yang punya dan tidak punya akses teknologi)",
+          "ex": "The digital divide prevents many rural families from accessing online services.",
+          "exArti": "Kesenjangan digital membuat banyak keluarga di desa tidak bisa mengakses layanan daring.",
+          "pos": "n"
+        },
+        {
+          "en": "render something obsolete",
+          "arti": "membuat sesuatu jadi usang atau tidak terpakai",
+          "ex": "Smartphones have rendered pocket cameras almost obsolete.",
+          "exArti": "Ponsel pintar membuat kamera saku hampir tidak terpakai lagi.",
+          "pos": "phr"
+        },
+        {
+          "en": "dependence on",
+          "arti": "ketergantungan pada",
+          "ex": "Our growing dependence on technology makes us vulnerable to power outages.",
+          "exArti": "Ketergantungan kita yang makin besar pada teknologi membuat kita rentan saat listrik padam.",
+          "pos": "n"
+        },
+        {
+          "en": "pose a threat to",
+          "arti": "menjadi ancaman bagi",
+          "ex": "Fake videos pose a real threat to public trust in the media.",
+          "exArti": "Video palsu menjadi ancaman nyata bagi kepercayaan publik terhadap media.",
+          "pos": "phr"
+        },
+        {
+          "en": "unprecedented",
+          "arti": "belum pernah terjadi sebelumnya",
+          "ex": "The internet has given ordinary people unprecedented access to information.",
+          "exArti": "Internet memberi orang biasa akses informasi yang belum pernah ada sebelumnya.",
+          "pos": "adj"
+        },
+        {
+          "en": "disruptive",
+          "arti": "disruptif, mengguncang cara-cara lama",
+          "ex": "Ride-sharing apps have had a disruptive effect on the taxi industry.",
+          "exArti": "Aplikasi transportasi daring memberi dampak disruptif pada industri taksi.",
+          "pos": "adj"
+        },
+        {
+          "en": "keep pace with",
+          "arti": "mengimbangi (laju perubahan)",
+          "ex": "Many older workers struggle to keep pace with new software.",
+          "exArti": "Banyak pekerja senior kesulitan mengimbangi perangkat lunak baru.",
+          "pos": "phr"
+        },
+        {
+          "en": "regulate",
+          "arti": "mengatur (dengan aturan resmi)",
+          "ex": "Governments are struggling to regulate global tech companies.",
+          "exArti": "Pemerintah kesulitan mengatur perusahaan teknologi global.",
+          "pos": "v"
+        },
+        {
+          "en": "raise ethical concerns",
+          "arti": "menimbulkan kekhawatiran etis",
+          "ex": "Genetic testing of embryos raises serious ethical concerns.",
+          "exArti": "Tes genetik pada embrio menimbulkan kekhawatiran etis yang serius.",
+          "pos": "phr"
+        },
+        {
+          "en": "integral",
+          "arti": "tak terpisahkan, bagian yang sangat penting",
+          "ex": "Mobile banking has become an integral part of daily life in Indonesia.",
+          "exArti": "Mobile banking telah menjadi bagian tak terpisahkan dari kehidupan sehari-hari di Indonesia.",
+          "pos": "adj"
+        },
+        {
+          "en": "facilitate",
+          "arti": "memudahkan, memperlancar",
+          "ex": "Video calls facilitate communication between couples in long-distance relationships.",
+          "exArti": "Panggilan video memperlancar komunikasi pasangan yang menjalani hubungan jarak jauh.",
+          "pos": "v"
+        },
+        {
+          "en": "erode",
+          "arti": "mengikis, melemahkan sedikit demi sedikit",
+          "ex": "Constant notifications can erode our ability to concentrate.",
+          "exArti": "Notifikasi yang terus-menerus bisa mengikis kemampuan kita untuk berkonsentrasi.",
+          "pos": "v"
+        },
+        {
+          "en": "prevalent",
+          "arti": "lazim, banyak terjadi",
+          "ex": "Online scams have become increasingly prevalent in recent years.",
+          "exArti": "Penipuan daring semakin marak dalam beberapa tahun terakhir.",
+          "pos": "adj"
+        },
+        {
+          "en": "blur the line between",
+          "arti": "mengaburkan batas antara",
+          "ex": "Smartphones have blurred the line between work and leisure time.",
+          "exArti": "Ponsel pintar telah mengaburkan batas antara jam kerja dan waktu santai.",
+          "pos": "phr"
+        },
+        {
+          "en": "exposure to",
+          "arti": "paparan terhadap",
+          "ex": "Excessive exposure to screens can disrupt children's sleep.",
+          "exArti": "Paparan layar yang berlebihan bisa mengganggu tidur anak-anak.",
+          "pos": "n"
+        },
+        {
+          "en": "harness",
+          "arti": "memanfaatkan (secara optimal)",
+          "ex": "Farmers can harness technology to monitor their crops more efficiently.",
+          "exArti": "Petani bisa memanfaatkan teknologi untuk memantau tanaman mereka dengan lebih efisien.",
+          "pos": "v"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "This trend is likely to continue.",
+          "arti": "Tren ini kemungkinan besar akan berlanjut.",
+          "note": "Merujuk balik ke tren yang baru kamu jelaskan. Cocok di akhir paragraf Task 2 atau saat memprediksi di Speaking Part 3. Jangan dipakai kalau trennya belum kamu sebutkan."
+        },
+        {
+          "en": "Such measures would...",
+          "arti": "Langkah-langkah seperti itu akan...",
+          "note": "Merangkum solusi yang baru disebut, lalu menilai dampaknya. Pastikan memang sudah ada beberapa langkah yang kamu sebut sebelumnya."
+        },
+        {
+          "en": "The former..., whereas the latter...",
+          "arti": "Yang pertama..., sedangkan yang kedua...",
+          "note": "Hanya untuk tepat dua hal yang baru saja disebut. Kalau jaraknya jauh atau ada lebih dari dua hal, sebut ulang namanya supaya pembaca tidak bingung."
+        },
+        {
+          "en": "This is not to say that...",
+          "arti": "Ini bukan berarti bahwa...",
+          "note": "Mencegah generalisasi berlebihan setelah klaim yang kuat. Menunjukkan argumen yang seimbang, ciri tulisan band 7 ke atas."
+        },
+        {
+          "en": "In light of this, ...",
+          "arti": "Mengingat hal ini, ...",
+          "note": "Formal; menghubungkan fakta dengan rekomendasi atau kesimpulan. Terlalu kaku untuk obrolan santai di Speaking Part 1."
+        },
+        {
+          "en": "With this in mind, ...",
+          "arti": "Dengan mempertimbangkan hal ini, ...",
+          "note": "Transisi halus dari masalah ke solusi. Bisa dipakai di Writing maupun Speaking Part 3."
+        },
+        {
+          "en": "Another key consideration is...",
+          "arti": "Pertimbangan penting lainnya adalah...",
+          "note": "Kalimat topik untuk paragraf isi kedua, lebih natural daripada 'Secondly, another reason is...'. Jangan digabung dengan 'Secondly' karena jadi berulang."
+        },
+        {
+          "en": "On the other hand, ...",
+          "arti": "Di sisi lain, ...",
+          "note": "Hanya untuk kontras dua sisi yang berlawanan, bukan untuk menambah poin. Memakainya sebagai pengganti 'moreover' adalah kesalahan kohesi yang sering dilihat examiner."
+        },
+        {
+          "en": "Having said that, ...",
+          "arti": "Meskipun begitu, ...",
+          "note": "Memberi sisi sebaliknya setelah poinmu. Natural di Speaking dan cukup formal untuk Writing; cukup sekali per jawaban."
+        },
+        {
+          "en": "What I mean by that is...",
+          "arti": "Maksud saya...",
+          "note": "Speaking: memperjelas ide abstrak dengan contoh. Menunjukkan kamu bisa memparafrasa ucapanmu sendiri, bukan sekadar mengulang."
+        },
+        {
+          "en": "That's partly because...",
+          "arti": "Itu sebagian karena...",
+          "note": "Speaking Part 3: memberi alasan tanpa terdengar terlalu mutlak. Lanjutkan dengan alasan kedua: '...and partly because...'."
+        }
+      ],
+      "grammar": {
+        "title": "Kohesi & referensi: this, these, such, the former/the latter",
+        "summary": "Hubungkan kalimat dengan merujuk balik ke ide sebelumnya (this + noun, such + noun, the former/the latter) supaya tulisanmu mengalir tanpa mengulang kata.",
+        "explain": [
+          "**Kohesi** adalah 'lem' antar kalimat. Selain kata sambung (however, moreover), penulis band 7 memakai **referensi**, yaitu kata yang menunjuk balik ke ide sebelumnya. Contoh: *Many apps track users' locations.* **This practice** *raises serious privacy concerns.*",
+          "Deskriptor **Coherence & Cohesion** band 7 menuntut penggunaan berbagai alat kohesi secara tepat, termasuk referensi. Tulisan band 6 sering terasa mekanis (Firstly, Secondly, Moreover di setiap kalimat) atau rujukannya tidak jelas. Referensi yang tepat membuat tulisanmu mengalir tanpa mengulang kata yang sama.",
+          "Pakai **this/these + noun ringkasan**, jangan *this* sendirian: *this trend, this problem, these measures, this shift*. *This* tanpa noun sering ambigu karena pembaca tidak tahu apa yang dirujuk. Noun ringkasan sekaligus menambah variasi kosakata (Lexical Resource).",
+          "**Such + noun** berarti 'yang seperti itu' (merujuk jenis): *such measures*, dan untuk tunggal *such a policy*. **The former / the latter** hanya untuk dua hal yang baru disebut: the former = yang pertama, the latter = yang kedua. Kalau ada tiga hal atau lebih, pakai *the first* / *the last*.",
+          "Referensi lain: **do so** untuk mengganti kata kerja + objek (*Some schools have banned phones, and others plan to do so.*) dan **one/ones** untuk mengganti noun (*older devices and newer ones*). Pastikan tunggal-jamaknya cocok: *these problems*, bukan *these problem*, karena bahasa Indonesia tidak membedakan 'ini' tunggal dan jamak."
+        ],
+        "table": {
+          "head": [
+            "Alat",
+            "Fungsi",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "this/that + noun",
+              "merujuk satu ide sebelumnya",
+              "This shift has changed how we work."
+            ],
+            [
+              "these/those + noun",
+              "merujuk beberapa hal (jamak)",
+              "These measures are expensive."
+            ],
+            [
+              "such (a) + noun",
+              "'yang seperti itu' (jenis)",
+              "Such a policy would be unpopular."
+            ],
+            [
+              "the former / the latter",
+              "yang pertama / yang kedua dari dua hal",
+              "The former is cheaper; the latter is safer."
+            ],
+            [
+              "do so",
+              "mengganti kata kerja + objek",
+              "Few firms allow it, but more should do so."
+            ],
+            [
+              "one / ones",
+              "mengganti noun yang sama",
+              "I replaced my old laptop with a lighter one."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Many apps collect users' location data. This practice raises serious privacy concerns.",
+            "arti": "Banyak aplikasi mengumpulkan data lokasi pengguna. Praktik ini menimbulkan kekhawatiran serius soal privasi."
+          },
+          {
+            "en": "Some schools have banned smartphones in class, and others are planning to do so.",
+            "arti": "Beberapa sekolah sudah melarang ponsel di kelas, dan sekolah lain berencana melakukan hal yang sama."
+          },
+          {
+            "en": "Governments can regulate tech companies or trust them to regulate themselves; the former is usually more effective.",
+            "arti": "Pemerintah bisa mengatur perusahaan teknologi atau memercayakan pengaturan pada perusahaan itu sendiri; cara pertama biasanya lebih efektif."
+          },
+          {
+            "en": "Online scams have become more prevalent. Such crimes often target elderly people.",
+            "arti": "Penipuan daring semakin marak. Kejahatan semacam itu sering menyasar orang lanjut usia."
+          },
+          {
+            "en": "Automation has replaced many factory jobs. This shift has forced workers to retrain.",
+            "arti": "Otomatisasi telah menggantikan banyak pekerjaan pabrik. Pergeseran ini memaksa para pekerja belajar keterampilan baru."
+          },
+          {
+            "en": "Raka compared a laptop and a tablet and chose the latter because it was lighter.",
+            "arti": "Raka membandingkan laptop dan tablet, lalu memilih tablet karena lebih ringan."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Many people use social media late at night. This make them anxious.",
+            "right": "Many people use social media late at night. This habit makes them anxious.",
+            "note": "This sendirian ambigu, dan verb-nya harus tunggal (makes). Tambahkan noun ringkasan seperti this habit."
+          },
+          {
+            "wrong": "These problem can be solved with better laws.",
+            "right": "These problems can be solved with better laws.",
+            "note": "These/those untuk jamak, this/that untuk tunggal. Bahasa Indonesia tidak membedakan 'ini' tunggal dan jamak, jadi bagian ini sering keliru."
+          },
+          {
+            "wrong": "Cars and bicycles are both common in Perth, but the latter cause more pollution.",
+            "right": "Cars and bicycles are both common in Perth, but the former cause more pollution.",
+            "note": "The former = yang disebut pertama (cars), the latter = yang kedua (bicycles). Salah rujukan membuat argumenmu jadi tidak masuk akal."
+          },
+          {
+            "wrong": "Such policy would be difficult to enforce.",
+            "right": "Such a policy would be difficult to enforce.",
+            "note": "Untuk noun tunggal yang bisa dihitung, pakai such a/an + noun. Untuk jamak atau uncountable, tanpa a: such policies, such information."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Many apps track their users' locations. ___ raises serious privacy concerns.",
+            "options": [
+              "This practice",
+              "These practice",
+              "Such practices"
+            ],
+            "answer": 0,
+            "explain": "Satu ide (melacak lokasi) dirujuk dengan this + noun tunggal, dan verb raises cocok dengan subjek tunggal."
+          },
+          {
+            "type": "choice",
+            "q": "Video calls and messaging apps help families stay in touch. ___ tools are especially valuable for migrants.",
+            "options": [
+              "This",
+              "These",
+              "Such a"
+            ],
+            "answer": 1,
+            "explain": "Tools jamak, jadi pakai these. This dan such a hanya untuk noun tunggal."
+          },
+          {
+            "type": "choice",
+            "q": "Lila can take the train or drive to work. She prefers ___ because she can sketch on the way.",
+            "options": [
+              "the former",
+              "the latter",
+              "the both"
+            ],
+            "answer": 0,
+            "explain": "Kamu tidak bisa menggambar sambil menyetir, jadi yang dimaksud adalah pilihan pertama (the train): the former."
+          },
+          {
+            "type": "fill",
+            "q": "Some companies allow staff to work from home, and many others are planning to do ___.",
+            "answer": [
+              "so"
+            ],
+            "explain": "Do so menggantikan 'allow staff to work from home' supaya tidak diulang."
+          },
+          {
+            "type": "fill",
+            "q": "My old phone kept freezing, so I bought a new ___.",
+            "answer": [
+              "one"
+            ],
+            "explain": "One menggantikan noun tunggal (phone). Untuk jamak pakai ones."
+          },
+          {
+            "type": "fill",
+            "q": "Indonesia and Australia both have growing tech sectors, but the ___ has a far larger population.",
+            "answer": [
+              "former"
+            ],
+            "explain": "Indonesia disebut pertama dan penduduknya jauh lebih banyak, jadi pakai the former."
+          },
+          {
+            "type": "order",
+            "words": [
+              "the",
+              "in",
+              "continue",
+              "to",
+              "is",
+              "trend",
+              "coming",
+              "years.",
+              "This",
+              "likely"
+            ],
+            "answer": "This trend is likely to continue in the coming years.",
+            "explain": "This + noun ringkasan (trend) di awal kalimat, lalu is likely to + verb."
+          },
+          {
+            "type": "order",
+            "words": [
+              "users'",
+              "Such",
+              "data.",
+              "protect",
+              "would",
+              "personal",
+              "measures"
+            ],
+            "answer": "Such measures would protect users' personal data.",
+            "explain": "Such + noun jamak (measures) merangkum langkah-langkah yang baru disebut."
+          },
+          {
+            "type": "fix",
+            "q": "Many teenagers stay online until midnight. This affect their sleep.",
+            "answer": [
+              "Many teenagers stay online until midnight. This habit affects their sleep.",
+              "Many teenagers stay online until midnight. This affects their sleep."
+            ],
+            "explain": "Subjek this tunggal, jadi verb-nya affects. Lebih baik lagi tambahkan noun ringkasan: this habit."
+          },
+          {
+            "type": "fix",
+            "q": "Such policy would be difficult to enforce.",
+            "answer": [
+              "Such a policy would be difficult to enforce.",
+              "Such policies would be difficult to enforce."
+            ],
+            "explain": "Noun tunggal yang bisa dihitung butuh such a. Alternatifnya, ubah ke jamak: such policies."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Banyak aplikasi mengumpulkan data pribadi, dan praktik ini mengkhawatirkan.",
+            "en": "Many apps collect personal data, and this practice is worrying."
+          },
+          {
+            "arti": "Otomatisasi telah menggantikan banyak pekerjaan, dan tren ini kemungkinan akan berlanjut.",
+            "en": "Automation has replaced many jobs, and this trend is likely to continue."
+          },
+          {
+            "arti": "Undang-undang seperti itu sulit ditegakkan di dunia maya.",
+            "en": "Such laws are difficult to enforce online."
+          },
+          {
+            "arti": "Hukum belum mampu mengimbangi perubahan teknologi.",
+            "en": "The law has failed to keep pace with technological change."
+          },
+          {
+            "arti": "Bekerja dari rumah telah mengaburkan batas antara pekerjaan dan kehidupan pribadi.",
+            "en": "Working from home has blurred the line between work and personal life."
+          },
+          {
+            "arti": "Saya bisa naik kereta atau menyetir, tapi saya lebih suka yang pertama.",
+            "en": "I can take the train or drive, but I prefer the former."
+          },
+          {
+            "arti": "Kebocoran data semacam itu mengikis kepercayaan publik.",
+            "en": "Such data breaches erode public trust."
+          },
+          {
+            "arti": "Beberapa negara sudah melarang ponsel di sekolah, dan negara lain berencana melakukan hal yang sama.",
+            "en": "Some countries have banned phones in schools, and others plan to do so."
+          }
+        ]
+      },
+      "tip": "Saat mengecek esaimu, lingkari setiap 'this' dan 'it', lalu tanya: merujuk ke apa? Kalau jawabannya tidak jelas, tambahkan noun ringkasan (this problem, this approach). Trik kecil ini sangat membantu skor Coherence & Cohesion."
+    },
+    {
+      "id": "l5u03",
+      "title": "Kesehatan & Gaya Hidup",
+      "titleEn": "Health & Lifestyle",
+      "goal": "Bisa menyampaikan klaim tentang kesehatan dan gaya hidup secara hati-hati dan akademik (tend to, may, arguably, it could be argued).",
+      "vocab": [
+        {
+          "en": "sedentary lifestyle",
+          "arti": "gaya hidup kurang gerak",
+          "ex": "A sedentary lifestyle significantly increases the risk of heart disease.",
+          "exArti": "Gaya hidup kurang gerak meningkatkan risiko penyakit jantung secara signifikan.",
+          "pos": "phr"
+        },
+        {
+          "en": "childhood obesity",
+          "arti": "obesitas pada anak",
+          "ex": "Childhood obesity has become a major concern in many developed countries.",
+          "exArti": "Obesitas pada anak telah menjadi kekhawatiran besar di banyak negara maju.",
+          "pos": "n"
+        },
+        {
+          "en": "public health",
+          "arti": "kesehatan masyarakat",
+          "ex": "Smoking bans in restaurants have brought clear benefits for public health.",
+          "exArti": "Larangan merokok di restoran telah membawa manfaat nyata bagi kesehatan masyarakat.",
+          "pos": "n"
+        },
+        {
+          "en": "chronic illness",
+          "arti": "penyakit kronis (jangka panjang)",
+          "ex": "Living with a chronic illness can affect a person's ability to work.",
+          "exArti": "Hidup dengan penyakit kronis bisa memengaruhi kemampuan seseorang untuk bekerja.",
+          "pos": "n"
+        },
+        {
+          "en": "preventive measures",
+          "arti": "langkah pencegahan",
+          "ex": "Preventive measures such as vaccination are far cheaper than treatment.",
+          "exArti": "Langkah pencegahan seperti vaksinasi jauh lebih murah daripada pengobatan.",
+          "pos": "phr"
+        },
+        {
+          "en": "longevity",
+          "arti": "umur panjang",
+          "ex": "Researchers have long been interested in the longevity of people in Okinawa.",
+          "exArti": "Para peneliti sudah lama tertarik pada umur panjang penduduk Okinawa.",
+          "pos": "n"
+        },
+        {
+          "en": "be linked to",
+          "arti": "dikaitkan dengan, berkaitan dengan",
+          "ex": "Excessive sugar consumption has been linked to type 2 diabetes.",
+          "exArti": "Konsumsi gula berlebihan dikaitkan dengan diabetes tipe 2.",
+          "pos": "phr"
+        },
+        {
+          "en": "susceptible to",
+          "arti": "rentan terhadap",
+          "ex": "Elderly people are more susceptible to infections during winter.",
+          "exArti": "Orang lanjut usia lebih rentan terhadap infeksi saat musim dingin.",
+          "pos": "adj"
+        },
+        {
+          "en": "adverse effects",
+          "arti": "efek buruk, efek merugikan",
+          "ex": "Some painkillers can have adverse effects if they are taken for too long.",
+          "exArti": "Beberapa obat pereda nyeri bisa menimbulkan efek buruk jika dikonsumsi terlalu lama.",
+          "pos": "phr"
+        },
+        {
+          "en": "well-being",
+          "arti": "kesejahteraan (fisik dan mental)",
+          "ex": "Spending time outdoors improves both physical and mental well-being.",
+          "exArti": "Menghabiskan waktu di luar ruangan meningkatkan kesejahteraan fisik sekaligus mental.",
+          "pos": "n"
+        },
+        {
+          "en": "in moderation",
+          "arti": "secukupnya, tidak berlebihan",
+          "ex": "Most nutritionists agree that coffee is fine in moderation.",
+          "exArti": "Sebagian besar ahli gizi sepakat bahwa kopi tidak masalah asal secukupnya.",
+          "pos": "phr"
+        },
+        {
+          "en": "nutritional value",
+          "arti": "nilai gizi",
+          "ex": "Many snacks are high in calories but have little nutritional value.",
+          "exArti": "Banyak camilan tinggi kalori tetapi nilai gizinya rendah.",
+          "pos": "phr"
+        },
+        {
+          "en": "processed food",
+          "arti": "makanan olahan",
+          "ex": "Processed food often contains large amounts of hidden salt and sugar.",
+          "exArti": "Makanan olahan sering mengandung banyak garam dan gula tersembunyi.",
+          "pos": "n"
+        },
+        {
+          "en": "curb",
+          "arti": "menekan, membatasi (hal yang buruk)",
+          "ex": "A tax on sugary drinks could help curb rising obesity rates.",
+          "exArti": "Pajak minuman manis bisa membantu menekan angka obesitas yang terus naik.",
+          "pos": "v"
+        },
+        {
+          "en": "consumption",
+          "arti": "konsumsi",
+          "ex": "Reducing alcohol consumption is one of the simplest ways to improve your health.",
+          "exArti": "Mengurangi konsumsi alkohol adalah salah satu cara paling sederhana untuk memperbaiki kesehatan.",
+          "pos": "n"
+        },
+        {
+          "en": "stigma",
+          "arti": "stigma, cap buruk dari masyarakat",
+          "ex": "The stigma surrounding mental illness stops many people from seeking help.",
+          "exArti": "Stigma seputar gangguan mental membuat banyak orang enggan mencari bantuan.",
+          "pos": "n"
+        },
+        {
+          "en": "burnout",
+          "arti": "kelelahan fisik dan mental akibat kerja berlebihan",
+          "ex": "Long hours and constant pressure are common causes of burnout among nurses.",
+          "exArti": "Jam kerja panjang dan tekanan terus-menerus adalah penyebab umum burnout di kalangan perawat.",
+          "pos": "n"
+        },
+        {
+          "en": "take a toll on",
+          "arti": "berdampak buruk pada (perlahan-lahan)",
+          "ex": "Caring for a sick parent took a toll on Sari's own health.",
+          "exArti": "Merawat orang tua yang sakit berdampak buruk pada kesehatan Sari sendiri.",
+          "pos": "phr"
+        },
+        {
+          "en": "holistic",
+          "arti": "holistik, menyeluruh",
+          "ex": "Some clinics take a holistic approach that treats the whole person, not just the symptoms.",
+          "exArti": "Beberapa klinik menerapkan pendekatan holistik yang menangani manusia secara utuh, bukan hanya gejalanya.",
+          "pos": "adj"
+        },
+        {
+          "en": "exacerbate",
+          "arti": "memperparah, memperburuk",
+          "ex": "Stress can exacerbate existing health problems such as asthma.",
+          "exArti": "Stres bisa memperparah masalah kesehatan yang sudah ada, seperti asma.",
+          "pos": "v"
+        },
+        {
+          "en": "sleep deprivation",
+          "arti": "kurang tidur (dalam jangka panjang)",
+          "ex": "Chronic sleep deprivation affects memory, mood and decision-making.",
+          "exArti": "Kurang tidur kronis memengaruhi daya ingat, suasana hati, dan pengambilan keputusan.",
+          "pos": "n"
+        },
+        {
+          "en": "contain an outbreak",
+          "arti": "mengendalikan wabah (agar tidak menyebar)",
+          "ex": "Health authorities acted quickly to contain the outbreak.",
+          "exArti": "Otoritas kesehatan bertindak cepat untuk mengendalikan wabah itu.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "It could be argued that...",
+          "arti": "Bisa dikatakan bahwa...",
+          "note": "Memperkenalkan pendapat dengan hati-hati, terutama pandangan pihak lain atau klaim yang masih diperdebatkan. Jangan dipakai untuk thesis utamamu, karena thesis harus tegas."
+        },
+        {
+          "en": "There is a tendency for... to...",
+          "arti": "Ada kecenderungan... untuk...",
+          "note": "Generalisasi yang aman: 'There is a tendency for young people to skip breakfast.' Lebih akademik daripada 'Young people always...'."
+        },
+        {
+          "en": "To a certain extent, ...",
+          "arti": "Sampai batas tertentu, ...",
+          "note": "Untuk setuju sebagian, cocok untuk soal 'To what extent do you agree?'. Wajib jelaskan batasnya; kalau tidak, posisimu terlihat tidak jelas."
+        },
+        {
+          "en": "In most cases, ...",
+          "arti": "Dalam kebanyakan kasus, ...",
+          "note": "Pengganti 'always' dan 'everyone' yang terlalu mutlak. Klaim mutlak mudah dibantah dan melemahkan argumen."
+        },
+        {
+          "en": "This may be due to...",
+          "arti": "Hal ini mungkin disebabkan oleh...",
+          "note": "Memberi penjelasan yang masuk akal tanpa mengklaim kepastian. Cocok untuk Task 2 dan Speaking. Di Task 1, jangan menebak alasan yang tidak ada di data."
+        },
+        {
+          "en": "It is generally accepted that...",
+          "arti": "Secara umum diterima bahwa...",
+          "note": "Untuk fakta yang hampir semua orang setujui, misalnya bahaya merokok. Jangan dipakai untuk opini kontroversial, karena terdengar seperti klaim tanpa dasar."
+        },
+        {
+          "en": "Arguably, ...",
+          "arti": "Bisa dibilang, ...",
+          "note": "Hedging yang padat: 'Sleep is arguably as important as diet.' Artinya 'ada alasan kuat untuk mengatakan', bukan 'meragukan'. Jangan dipakai di setiap paragraf."
+        },
+        {
+          "en": "I'd be inclined to say that...",
+          "arti": "Saya cenderung berpendapat bahwa...",
+          "note": "Speaking Part 3: menyatakan opini dengan sopan dan tidak terlalu keras. Terdengar dewasa, tapi kalau dipakai di setiap jawaban akan terdengar seperti hafalan."
+        },
+        {
+          "en": "It's hard to generalise, but...",
+          "arti": "Sulit untuk menyamaratakan, tapi...",
+          "note": "Speaking Part 3 untuk pertanyaan tentang 'people' secara umum. Langsung lanjutkan dengan pendapat dan contohmu; jangan berhenti di frasa ini saja."
+        },
+        {
+          "en": "I'm not entirely sure, but I'd imagine...",
+          "arti": "Saya tidak sepenuhnya yakin, tapi saya kira...",
+          "note": "Speaking Part 3 kalau kamu tidak tahu faktanya. Examiner menilai bahasamu, bukan pengetahuanmu, jadi berspekulasi dengan jujur jauh lebih baik daripada diam."
+        },
+        {
+          "en": "As far as I know, ...",
+          "arti": "Sejauh yang saya tahu, ...",
+          "note": "Membatasi klaim pada pengetahuanmu. Natural di Speaking, tapi kurang formal untuk esai."
+        }
+      ],
+      "grammar": {
+        "title": "Hedging: menyampaikan klaim dengan hati-hati",
+        "summary": "Lunakkan klaim yang terlalu mutlak dengan tend to, may/might, likely, arguably, it could be argued, dan quantifier seperti many/most, supaya argumenmu akurat dan sulit dibantah.",
+        "explain": [
+          "**Hedging** adalah cara melunakkan klaim supaya tidak terlalu mutlak. Bandingkan *Fast food causes obesity.* (terlalu pasti dan mudah dibantah) dengan *Regular consumption of fast food* **may contribute to** *obesity.* (akurat dan akademik). Penulis akademik jarang memakai *always, never, everyone* tanpa bukti.",
+          "Untuk IELTS: generalisasi berlebihan seperti *All teenagers are addicted to their phones* membuat argumen terlihat lemah di mata examiner. Di **Grammatical Range & Accuracy**, hedging menunjukkan penguasaan modal dan struktur impersonal seperti *It could be argued that...*. Di Speaking Part 3, hedging membuat jawabanmu terdengar dewasa dan natural.",
+          "Alat hedging utama: (1) **modal**: may, might, could; (2) **verb**: tend to, appear to, seem to, suggest; (3) **adverb/adjective**: arguably, probably, likely, generally; (4) **quantifier**: many, most, some, a significant number of (bukan all); (5) **frasa impersonal**: *It could be argued that*, *There is evidence to suggest that*.",
+          "Perhatikan bentuknya: *tend to + verb dasar* (*People tend to eat more when stressed*), *be likely to + verb dasar* (*Prices are likely to rise*), tetapi *It is likely that + kalimat*. *Arguably* biasanya diletakkan tepat sebelum bagian yang dinilai: *Sleep is arguably the most underrated health habit.*",
+          "Jangan over-hedging. *It might possibly be suggested that perhaps...* terdengar ragu dan berbelit. Thesis statement harus tetap tegas; hedging dipakai untuk klaim pendukung, generalisasi, dan prediksi. Satu penanda per klaim biasanya sudah cukup."
+        ],
+        "table": {
+          "head": [
+            "Terlalu mutlak",
+            "Dengan hedging",
+            "Alat"
+          ],
+          "rows": [
+            [
+              "Fast food causes obesity.",
+              "Fast food may contribute to obesity.",
+              "modal may"
+            ],
+            [
+              "Teenagers sleep too little.",
+              "Teenagers tend to sleep too little.",
+              "tend to + verb"
+            ],
+            [
+              "Everyone in cities is stressed.",
+              "Many people in cities appear to be stressed.",
+              "quantifier + appear to"
+            ],
+            [
+              "Exercise is the best medicine.",
+              "Exercise is arguably the best medicine.",
+              "adverb arguably"
+            ],
+            [
+              "Sugar taxes reduce obesity.",
+              "It could be argued that sugar taxes reduce obesity.",
+              "frasa impersonal"
+            ],
+            [
+              "Costs will rise.",
+              "Costs are likely to rise.",
+              "be likely to"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "People who work night shifts tend to have a higher risk of heart disease.",
+            "arti": "Orang yang bekerja sif malam cenderung punya risiko penyakit jantung yang lebih tinggi."
+          },
+          {
+            "en": "It could be argued that a sugar tax unfairly punishes low-income families.",
+            "arti": "Bisa dikatakan bahwa pajak gula secara tidak adil membebani keluarga berpenghasilan rendah."
+          },
+          {
+            "en": "Regular exercise is arguably the most effective way to reduce stress.",
+            "arti": "Olahraga rutin bisa dibilang cara paling efektif untuk mengurangi stres."
+          },
+          {
+            "en": "A sedentary lifestyle may increase the risk of depression.",
+            "arti": "Gaya hidup kurang gerak dapat meningkatkan risiko depresi."
+          },
+          {
+            "en": "Healthcare costs are likely to rise as the population ages.",
+            "arti": "Biaya layanan kesehatan kemungkinan besar akan naik seiring menuanya populasi."
+          },
+          {
+            "en": "There is evidence to suggest that heavy social media use can affect teenagers' sleep.",
+            "arti": "Ada bukti yang menunjukkan bahwa penggunaan media sosial yang berlebihan bisa memengaruhi tidur remaja."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "People tend to eating more when they are stressed.",
+            "right": "People tend to eat more when they are stressed.",
+            "note": "Tend to diikuti verb dasar, bukan -ing. To di sini bagian dari infinitive, bukan preposisi."
+          },
+          {
+            "wrong": "Everyone who eats fast food will become obese.",
+            "right": "People who eat fast food regularly are more likely to become obese.",
+            "note": "Klaim mutlak (everyone, will) mudah dibantah. Ganti dengan subjek yang lebih spesifik dan be more likely to."
+          },
+          {
+            "wrong": "It is likely to the government will raise taxes.",
+            "right": "It is likely that the government will raise taxes.",
+            "note": "It is likely + that + kalimat. Pola lainnya: The government is likely to raise taxes."
+          },
+          {
+            "wrong": "It may be possibly suggested that perhaps exercise might help.",
+            "right": "It could be argued that exercise helps.",
+            "note": "Over-hedging: terlalu banyak penanda ragu membuat kalimat berbelit dan terdengar tidak yakin. Satu penanda sudah cukup."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Which sentence is the most appropriate for an academic essay?",
+            "options": [
+              "Fast food always makes people fat.",
+              "Fast food may contribute to weight gain.",
+              "Fast food might possibly perhaps cause weight gain."
+            ],
+            "answer": 1,
+            "explain": "Kalimat pertama terlalu mutlak, kalimat ketiga over-hedging. May contribute to akurat dan akademik."
+          },
+          {
+            "type": "choice",
+            "q": "Young people ___ spend more time on screens than older adults.",
+            "options": [
+              "tend to",
+              "tend",
+              "are tend to"
+            ],
+            "answer": 0,
+            "explain": "Tend to + verb dasar. Tend sudah verb, jadi tidak perlu are."
+          },
+          {
+            "type": "choice",
+            "q": "Healthcare costs are ___ to rise as the population ages.",
+            "options": [
+              "likely",
+              "probably",
+              "possibly"
+            ],
+            "answer": 0,
+            "explain": "Be likely to + verb. Probably dan possibly adalah adverb, jadi tidak bisa diikuti to + verb."
+          },
+          {
+            "type": "fill",
+            "q": "It could be ___ that sugar taxes punish low-income families. (argue)",
+            "answer": [
+              "argued"
+            ],
+            "explain": "It could be argued that... memakai bentuk pasif: be + V3."
+          },
+          {
+            "type": "fill",
+            "q": "Office workers who sit all day ___ to have more back problems.",
+            "answer": [
+              "tend",
+              "seem",
+              "appear"
+            ],
+            "explain": "Tend to, seem to, dan appear to sama-sama hedging verb yang diikuti verb dasar."
+          },
+          {
+            "type": "fill",
+            "q": "Sleep is ___ the most underrated part of a healthy lifestyle. (argue)",
+            "answer": [
+              "arguably"
+            ],
+            "explain": "Adverb arguably (bisa dibilang) diletakkan sebelum frasa yang dinilai."
+          },
+          {
+            "type": "order",
+            "words": [
+              "is",
+              "immune",
+              "weakens",
+              "the",
+              "There",
+              "system.",
+              "that",
+              "to",
+              "stress",
+              "suggest",
+              "evidence"
+            ],
+            "answer": "There is evidence to suggest that stress weakens the immune system.",
+            "explain": "Frasa impersonal There is evidence to suggest that + kalimat lengkap."
+          },
+          {
+            "type": "order",
+            "words": [
+              "matters",
+              "be",
+              "than",
+              "more",
+              "It",
+              "that",
+              "diet.",
+              "exercise",
+              "argued",
+              "could"
+            ],
+            "answer": "It could be argued that exercise matters more than diet.",
+            "explain": "It could be argued that + subjek + verb. Struktur impersonal ini menjauhkan klaim dari dirimu."
+          },
+          {
+            "type": "fix",
+            "q": "People tend to eating more when they are stressed.",
+            "answer": [
+              "People tend to eat more when they are stressed."
+            ],
+            "explain": "Tend to + verb dasar (eat), bukan -ing."
+          },
+          {
+            "type": "fix",
+            "q": "It is likely to the government will introduce a sugar tax.",
+            "answer": [
+              "It is likely that the government will introduce a sugar tax.",
+              "The government is likely to introduce a sugar tax."
+            ],
+            "explain": "Pilih salah satu pola: It is likely that + kalimat, atau Subjek + is likely to + verb."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Orang yang kurang tidur cenderung membuat keputusan yang buruk.",
+            "en": "People who don't get enough sleep tend to make poor decisions."
+          },
+          {
+            "arti": "Bisa dikatakan bahwa pajak gula tidak adil bagi keluarga miskin.",
+            "en": "It could be argued that a sugar tax is unfair to poor families."
+          },
+          {
+            "arti": "Olahraga rutin bisa dibilang obat terbaik untuk stres.",
+            "en": "Regular exercise is arguably the best medicine for stress."
+          },
+          {
+            "arti": "Gaya hidup kurang gerak dapat memperparah masalah punggung.",
+            "en": "A sedentary lifestyle can exacerbate back problems."
+          },
+          {
+            "arti": "Biaya kesehatan kemungkinan besar akan naik dalam sepuluh tahun ke depan.",
+            "en": "Healthcare costs are likely to rise over the next ten years."
+          },
+          {
+            "arti": "Ada bukti bahwa makanan olahan berkaitan dengan penyakit kronis.",
+            "en": "There is evidence that processed food is linked to chronic illness."
+          },
+          {
+            "arti": "Dalam kebanyakan kasus, burnout bisa dicegah.",
+            "en": "In most cases, burnout can be prevented."
+          },
+          {
+            "arti": "Kerja sif malam bertahun-tahun bisa berdampak buruk pada kesehatanmu.",
+            "en": "Years of night shifts can take a toll on your health."
+          }
+        ]
+      },
+      "tip": "Di Speaking Part 3, examiner sering bertanya tentang 'people' secara umum. Jawab dengan 'Generally speaking, people tend to...', lalu beri satu contoh nyata. Ini menunjukkan hedging sekaligus mencegah generalisasi berlebihan."
+    }
+  ]
+}

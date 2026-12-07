@@ -1,8 +1,13 @@
-// Service worker: bikin aplikasi tetap jalan offline.
-// Naikkan versi ini kalau ingin memaksa semua file diperbarui.
-const CACHE = 'lavendaily-v3';
+// Service worker: offline-first.
+// Semua file aplikasi + kurikulum disimpan saat pemasangan, lalu disajikan dari cache.
+// NAIKKAN VERSION setiap kali ada file yang berubah supaya HP mengunduh versi baru.
+const VERSION = 'v4';
+const CACHE = `lavendaily-${VERSION}`;
 const ASSETS = [
-  './', './index.html', './style.css', './app.js', './icons.js', './starter.js', './manifest.webmanifest',
+  './', './index.html', './manifest.webmanifest',
+  './style.css', './learn.css', './gallery.css',
+  './icons.js', './deco.js', './xlsx.js', './backup.js', './store.js', './gallery.js', './learn.js', './app.js',
+  './content/level1.json', './content/level2.json', './content/level3.json', './content/level4.json', './content/level5.json',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
 ];
 
@@ -13,24 +18,36 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('lavendaily-') && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
 
-// Stale-while-revalidate: tampilkan dari cache (cepat & offline), lalu perbarui di belakang layar.
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
-  const url = new URL(e.request.url);
-  const ok = url.origin === location.origin || url.hostname.endsWith('googleapis.com') || url.hostname.endsWith('gstatic.com');
-  if (!ok) return;
-  e.respondWith(
-    caches.open(CACHE).then(async (cache) => {
-      const cached = await cache.match(e.request, { ignoreSearch: url.origin === location.origin });
-      const net = fetch(e.request)
-        .then((res) => { if (res.ok || res.type === 'opaque') cache.put(e.request, res.clone()); return res; })
-        .catch(() => cached);
-      return cached || net;
-    })
-  );
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  const same = url.origin === location.origin;
+  if (same && url.pathname.startsWith('/api/')) return; // data selalu lewat jaringan
+  const font = url.hostname.endsWith('googleapis.com') || url.hostname.endsWith('gstatic.com');
+  if (!same && !font) return;
+
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    // Halaman: selalu index.html dari cache (link #gabung=... tetap jalan offline)
+    if (req.mode === 'navigate') {
+      const shell = await cache.match('./index.html') || await cache.match('./');
+      if (shell) return shell;
+    }
+    const hit = await cache.match(req, { ignoreSearch: same });
+    if (hit) return hit;
+    try {
+      const res = await fetch(req);
+      if (res.ok || res.type === 'opaque') cache.put(req, res.clone());
+      return res;
+    } catch (err) {
+      if (req.mode === 'navigate') return (await cache.match('./index.html')) || Response.error();
+      return Response.error();
+    }
+  })());
 });
