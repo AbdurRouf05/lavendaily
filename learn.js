@@ -4,12 +4,13 @@
 (() => {
   'use strict';
 
+  // band = perkiraan setara IELTS (pemetaan CEFR ke IELTS)
   const LEVELS = [
-    { level: 1, code: 'A1', title: 'Dasar', subtitle: 'Kata & kalimat sehari-hari' },
-    { level: 2, code: 'A2', title: 'Dasar Lanjut', subtitle: 'Cerita, rencana & kebutuhan harian' },
-    { level: 3, code: 'B1', title: 'Menengah', subtitle: 'Bekerja, beradaptasi & berpendapat' },
-    { level: 4, code: 'B2', title: 'Menengah Atas', subtitle: 'Bahasa untuk IELTS & tempat kerja' },
-    { level: 5, code: 'C1', title: 'Mahir', subtitle: 'Kosakata akademik & strategi band 7' },
+    { level: 1, code: 'A1', band: '< 3', title: 'Dasar', subtitle: 'Kata & kalimat sehari-hari' },
+    { level: 2, code: 'A2', band: '3 - 3.5', title: 'Dasar Lanjut', subtitle: 'Cerita, rencana & kebutuhan harian' },
+    { level: 3, code: 'B1', band: '4 - 5', title: 'Menengah', subtitle: 'Bekerja, beradaptasi & berpendapat' },
+    { level: 4, code: 'B2', band: '5.5 - 6.5', title: 'Menengah Atas', subtitle: 'Bahasa untuk IELTS & tempat kerja' },
+    { level: 5, code: 'C1', band: '7 - 8', title: 'Mahir', subtitle: 'Kosakata akademik & strategi band 7' },
   ];
   const TABS = [['vocab', 'Kosakata', 'book'], ['phrases', 'Frasa', 'letter'], ['grammar', 'Grammar', 'bookOpen'], ['practice', 'Latihan', 'target']];
   const ASK = { choice: 'Pilih jawaban yang tepat', fill: 'Isi bagian yang kosong', order: 'Susun jadi kalimat', fix: 'Perbaiki kalimat ini' };
@@ -52,6 +53,7 @@
       return {
         level: m.level,
         code: (L && L.code) || m.code,
+        band: (L && L.band) || m.band,
         title: (L && L.title) || m.title,
         subtitle: (L && L.subtitle) || m.subtitle,
         units: L && Array.isArray(L.units) ? L.units : [],
@@ -239,7 +241,7 @@
           </div>
           <div class="ln-hstats">
             <div><b>${done}<small>/${order.length}</small></b><span>grammar selesai</span></div>
-            <div><b>${esc(meta.code)}</b><span>level ${meta.level} · ${esc(meta.title)}</span></div>
+            <div><b>${esc(meta.code)}</b><span>level ${meta.level} · setara IELTS ${esc(meta.band)}</span></div>
           </div>
           ${curU ? `<button class="ln-go" data-act="ln.open" data-u="${esc(cur)}">
             <span class="ln-go-n">${uNum(cur)}</span>
@@ -269,7 +271,7 @@
       <button class="ln-lvhead" ${ready ? `data-act="ln.lvl" data-level="${L.level}" aria-expanded="${open}"` : 'disabled'}>
         <span class="ln-code">${esc(L.code)}</span>
         <span class="ln-lvtext">
-          <small>Level ${L.level}${here ? ' · <em>sedang di sini</em>' : ''}</small>
+          <small>Level ${L.level} · IELTS ${esc(L.band)}${here ? ' · <em>sedang di sini</em>' : ''}</small>
           <b>${esc(L.title)}</b>
           <span>${esc(L.subtitle)}</span>
         </span>

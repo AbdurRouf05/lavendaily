@@ -1388,6 +1388,4114 @@
         ]
       },
       "tip": "Di Speaking Part 3, examiner sering bertanya tentang 'people' secara umum. Jawab dengan 'Generally speaking, people tend to...', lalu beri satu contoh nyata. Ini menunjukkan hedging sekaligus mencegah generalisasi berlebihan."
+    },
+    {
+      "id": "l5u04",
+      "title": "Globalisasi & Budaya",
+      "titleEn": "Globalisation & Culture",
+      "goal": "Bisa memberi penekanan dengan inversi (Not only..., Never before..., Rarely..., Only by...) dan membahas globalisasi serta budaya dengan kosakata akademik.",
+      "vocab": [
+        {
+          "en": "cultural homogenisation",
+          "arti": "penyeragaman budaya",
+          "ex": "Critics fear that globalisation will lead to cultural homogenisation.",
+          "exArti": "Para pengkritik khawatir globalisasi akan menyebabkan penyeragaman budaya.",
+          "pos": "n"
+        },
+        {
+          "en": "cultural identity",
+          "arti": "identitas budaya",
+          "ex": "For many migrants, food is an important link to their cultural identity.",
+          "exArti": "Bagi banyak migran, makanan adalah penghubung penting dengan identitas budaya mereka.",
+          "pos": "n"
+        },
+        {
+          "en": "preserve traditions",
+          "arti": "melestarikan tradisi",
+          "ex": "Many communities in Yogyakarta work hard to preserve traditions such as batik making.",
+          "exArti": "Banyak komunitas di Yogyakarta berusaha keras melestarikan tradisi seperti membatik.",
+          "pos": "phr"
+        },
+        {
+          "en": "indigenous",
+          "arti": "asli, pribumi (penduduk asli suatu wilayah)",
+          "ex": "Indigenous Australians have one of the oldest continuous cultures in the world.",
+          "exArti": "Penduduk asli Australia memiliki salah satu budaya tertua yang terus bertahan di dunia.",
+          "pos": "adj"
+        },
+        {
+          "en": "heritage",
+          "arti": "warisan (budaya atau sejarah)",
+          "ex": "Batik is recognised by UNESCO as part of Indonesia's cultural heritage.",
+          "exArti": "Batik diakui oleh UNESCO sebagai bagian dari warisan budaya Indonesia.",
+          "pos": "n"
+        },
+        {
+          "en": "multinational corporation",
+          "arti": "perusahaan multinasional",
+          "ex": "A multinational corporation can move production to wherever labour is cheapest.",
+          "exArti": "Perusahaan multinasional bisa memindahkan produksi ke mana pun tenaga kerja paling murah.",
+          "pos": "n"
+        },
+        {
+          "en": "interconnected",
+          "arti": "saling terhubung",
+          "ex": "Today's economies are so interconnected that a crisis in one country can spread worldwide.",
+          "exArti": "Ekonomi saat ini begitu saling terhubung sehingga krisis di satu negara bisa menyebar ke seluruh dunia.",
+          "pos": "adj"
+        },
+        {
+          "en": "assimilate into",
+          "arti": "membaur dengan, berasimilasi ke dalam",
+          "ex": "Some older migrants find it hard to assimilate into a new culture.",
+          "exArti": "Sebagian migran yang lebih tua merasa sulit membaur dengan budaya baru.",
+          "pos": "phr"
+        },
+        {
+          "en": "cultural diversity",
+          "arti": "keberagaman budaya",
+          "ex": "Melbourne is well known for its cultural diversity.",
+          "exArti": "Melbourne terkenal dengan keberagaman budayanya.",
+          "pos": "n"
+        },
+        {
+          "en": "dilute",
+          "arti": "melunturkan, melemahkan (ciri khas)",
+          "ex": "Some residents worry that mass tourism will dilute the island's traditional culture.",
+          "exArti": "Sebagian warga khawatir pariwisata massal akan melunturkan budaya tradisional pulau itu.",
+          "pos": "v"
+        },
+        {
+          "en": "cross-cultural",
+          "arti": "lintas budaya",
+          "ex": "Cross-cultural communication skills are highly valued in global companies.",
+          "exArti": "Keterampilan komunikasi lintas budaya sangat dihargai di perusahaan global.",
+          "pos": "adj"
+        },
+        {
+          "en": "mother tongue",
+          "arti": "bahasa ibu",
+          "ex": "Many children of migrants gradually lose fluency in their mother tongue.",
+          "exArti": "Banyak anak migran perlahan kehilangan kefasihan dalam bahasa ibu mereka.",
+          "pos": "n"
+        },
+        {
+          "en": "endangered language",
+          "arti": "bahasa yang terancam punah",
+          "ex": "When the last speaker of an endangered language dies, a unique way of seeing the world disappears.",
+          "exArti": "Ketika penutur terakhir sebuah bahasa yang terancam punah meninggal, satu cara pandang yang unik terhadap dunia ikut hilang.",
+          "pos": "n"
+        },
+        {
+          "en": "foster mutual understanding",
+          "arti": "menumbuhkan saling pengertian",
+          "ex": "Student exchange programs foster mutual understanding between nations.",
+          "exArti": "Program pertukaran pelajar menumbuhkan saling pengertian antarbangsa.",
+          "pos": "phr"
+        },
+        {
+          "en": "break down stereotypes",
+          "arti": "mematahkan atau meruntuhkan stereotip",
+          "ex": "Living abroad helped Dimas break down his own stereotypes about other cultures.",
+          "exArti": "Tinggal di luar negeri membantu Dimas mematahkan stereotipnya sendiri tentang budaya lain.",
+          "pos": "phr"
+        },
+        {
+          "en": "embrace",
+          "arti": "menerima dengan terbuka, merangkul",
+          "ex": "Australia has largely embraced multiculturalism since the 1970s.",
+          "exArti": "Sejak tahun 1970-an, Australia pada umumnya menerima multikulturalisme dengan terbuka.",
+          "pos": "v"
+        },
+        {
+          "en": "consumerism",
+          "arti": "konsumerisme, budaya konsumtif",
+          "ex": "Critics link the spread of global brands to rising consumerism.",
+          "exArti": "Para pengkritik mengaitkan menyebarnya merek global dengan meningkatnya konsumerisme.",
+          "pos": "n"
+        },
+        {
+          "en": "local customs",
+          "arti": "adat atau kebiasaan setempat",
+          "ex": "Visitors should respect local customs, especially at religious sites.",
+          "exArti": "Pengunjung harus menghormati adat setempat, terutama di tempat ibadah.",
+          "pos": "n"
+        },
+        {
+          "en": "a sense of belonging",
+          "arti": "rasa diterima dan memiliki",
+          "ex": "Community festivals give new migrants a sense of belonging.",
+          "exArti": "Festival komunitas memberi para migran baru rasa diterima dan memiliki.",
+          "pos": "phr"
+        },
+        {
+          "en": "Westernisation",
+          "arti": "westernisasi, kebarat-baratan",
+          "ex": "Some older Indonesians are concerned about the Westernisation of youth culture.",
+          "exArti": "Sebagian orang Indonesia yang lebih tua khawatir dengan westernisasi budaya anak muda.",
+          "pos": "n"
+        },
+        {
+          "en": "the exchange of ideas",
+          "arti": "pertukaran gagasan",
+          "ex": "The internet has accelerated the exchange of ideas between cultures.",
+          "exArti": "Internet telah mempercepat pertukaran gagasan antarbudaya.",
+          "pos": "phr"
+        },
+        {
+          "en": "vibrant",
+          "arti": "semarak, hidup dan penuh warna",
+          "ex": "Sydney has a vibrant food scene shaped by generations of migrants.",
+          "exArti": "Sydney punya dunia kuliner yang semarak, dibentuk oleh migran dari generasi ke generasi.",
+          "pos": "adj"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Few would dispute that...",
+          "arti": "Hampir tidak ada yang akan membantah bahwa...",
+          "note": "Pembuka yang kuat untuk fakta yang diterima luas. Jangan dipakai untuk klaim kontroversial, karena examiner akan menganggapnya berlebihan."
+        },
+        {
+          "en": "Not only does..., but it also...",
+          "arti": "Tidak hanya..., tetapi juga...",
+          "note": "Menekankan dua dampak sekaligus dengan inversi. Cukup sekali dalam satu esai; lebih dari itu terdengar dipaksakan."
+        },
+        {
+          "en": "Never before has... been so...",
+          "arti": "Belum pernah sebelumnya... se-... ini.",
+          "note": "Kalimat latar yang dramatis di pendahuluan, misalnya 'Never before has travel been so affordable.' Terlalu formal untuk Speaking Part 1."
+        },
+        {
+          "en": "Only by... can we...",
+          "arti": "Hanya dengan... kita bisa...",
+          "note": "Menekankan satu-satunya solusi, cocok di paragraf solusi atau kesimpulan. Pastikan solusinya memang masuk akal sebagai 'satu-satunya cara'."
+        },
+        {
+          "en": "It would be naive to assume that...",
+          "arti": "Naif jika menganggap bahwa...",
+          "note": "Membantah pandangan yang terlalu sederhana. Tajam tapi sopan untuk esai; di Speaking, lebih halus: 'I don't think it's that simple.'"
+        },
+        {
+          "en": "This is by no means a new phenomenon.",
+          "arti": "Ini sama sekali bukan fenomena baru.",
+          "note": "Menambahkan perspektif sejarah, lalu beri contoh singkat. Jangan dipakai kalau kamu tidak bisa menjelaskan sejak kapan fenomena itu ada."
+        },
+        {
+          "en": "There is a fine line between... and...",
+          "arti": "Ada batas tipis antara... dan...",
+          "note": "Membandingkan dua hal yang mirip, misalnya menghargai budaya dan mengeksploitasinya. Bagus untuk Task 2 dan Speaking Part 3."
+        },
+        {
+          "en": "Under no circumstances should...",
+          "arti": "Dalam keadaan apa pun, ... tidak boleh...",
+          "note": "Larangan yang sangat tegas dan formal. Pakai hanya untuk hal yang memang mutlak, misalnya merusak situs bersejarah."
+        },
+        {
+          "en": "What struck me most was...",
+          "arti": "Yang paling membuat saya terkesan adalah...",
+          "note": "Speaking Part 2 saat menceritakan tempat, budaya, atau acara. Langsung lanjutkan dengan detail yang hidup supaya tidak terdengar hafalan."
+        },
+        {
+          "en": "Coming from Indonesia, I...",
+          "arti": "Sebagai orang Indonesia, saya...",
+          "note": "Speaking: mengaitkan pertanyaan budaya dengan pengalamanmu sendiri secara natural. Jangan dipakai di setiap jawaban."
+        },
+        {
+          "en": "In a sense, ...",
+          "arti": "Dalam arti tertentu, ...",
+          "note": "Menyatakan bahwa sesuatu benar sebagian atau dari sudut pandang tertentu. Cocok di Speaking Part 3 dan Writing."
+        }
+      ],
+      "grammar": {
+        "title": "Inversi untuk penekanan: Not only..., Rarely..., Never before...",
+        "summary": "Letakkan ungkapan negatif atau pembatas (not only, rarely, never before, only by, under no circumstances) di awal kalimat, lalu balik urutan subjek dan auxiliary seperti pola pertanyaan.",
+        "explain": [
+          "**Inversi** berarti membalik urutan subjek dan kata kerja bantu (auxiliary), seperti di kalimat tanya. Ini terjadi ketika ungkapan negatif atau pembatas diletakkan di awal kalimat untuk penekanan: *We have never seen such rapid change* → **Never before have we** *seen such rapid change.*",
+          "Kenapa berguna? Deskriptor band 7 **Grammatical Range & Accuracy** menuntut variasi struktur kompleks. Satu kalimat inversi yang benar di esai langsung menunjukkan range tersebut. Tapi pakai **satu atau dua kali saja** per esai; terlalu sering akan terdengar dibuat-buat.",
+          "Rumusnya: **ungkapan + auxiliary + subjek + verb**. Kalau kalimat aslinya tidak punya auxiliary (present/past simple), tambahkan *do/does/did*: *Globalisation not only spreads products...* → **Not only does globalisation spread** *products...* Setelah *does/did*, verb kembali ke bentuk dasar (*spread*, bukan *spreads*).",
+          "Ungkapan yang sering dipakai: *Not only... but also*, *Never before*, *Rarely*, *Seldom*, *Little* (*Little did they know...*), *Only by + -ing*, *Under no circumstances*. Untuk *Only when/after...* dan *Not until...*, inversinya ada di **klausa utama**: *Only when the tourists left* **did the village return** *to normal.*",
+          "Di Speaking, inversi terdengar sangat formal. Sesekali pakai yang natural seperti *Never have I seen...* saat bercerita. Yang terpenting tetap akurasi: inversi yang salah susun justru menurunkan skor."
+        ],
+        "table": {
+          "head": [
+            "Kalimat biasa",
+            "Inversi",
+            "Pola"
+          ],
+          "rows": [
+            [
+              "Globalisation spreads products and ideas.",
+              "Not only does globalisation spread products, but it also spreads ideas.",
+              "Not only + do/does/did + S + V"
+            ],
+            [
+              "We have never seen such rapid change.",
+              "Never before have we seen such rapid change.",
+              "Never before + have + S + V3"
+            ],
+            [
+              "Tourists rarely visit this village.",
+              "Rarely do tourists visit this village.",
+              "Rarely + do + S + V"
+            ],
+            [
+              "We can protect heritage only by investing in it.",
+              "Only by investing in heritage can we protect it.",
+              "Only by + -ing + modal + S + V"
+            ],
+            [
+              "Visitors must not touch the carvings in any situation.",
+              "Under no circumstances should visitors touch the carvings.",
+              "Under no circumstances + should/must + S + V"
+            ],
+            [
+              "They did not realise how much they would miss home.",
+              "Little did they realise how much they would miss home.",
+              "Little + did + S + V"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Not only has globalisation created jobs, but it has also widened inequality.",
+            "arti": "Globalisasi tidak hanya menciptakan lapangan kerja, tetapi juga memperlebar ketimpangan."
+          },
+          {
+            "en": "Never before have people had such easy access to other cultures.",
+            "arti": "Belum pernah sebelumnya orang punya akses semudah ini ke budaya lain."
+          },
+          {
+            "en": "Rarely do tourists see the everyday life of local communities.",
+            "arti": "Jarang sekali wisatawan melihat kehidupan sehari-hari masyarakat setempat."
+          },
+          {
+            "en": "Only by teaching children their mother tongue can we keep regional languages alive.",
+            "arti": "Hanya dengan mengajarkan bahasa ibu kepada anak-anak, kita bisa menjaga bahasa daerah tetap hidup."
+          },
+          {
+            "en": "Little did Raka know how much he would miss Indonesian food in Perth.",
+            "arti": "Raka sama sekali tidak menyangka betapa ia akan merindukan masakan Indonesia di Perth."
+          },
+          {
+            "en": "Only when she moved to Sydney did Ayu appreciate her own culture.",
+            "arti": "Baru setelah pindah ke Sydney, Ayu benar-benar menghargai budayanya sendiri."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Not only globalisation creates jobs, but it also increases inequality.",
+            "right": "Not only does globalisation create jobs, but it also increases inequality.",
+            "note": "Not only di awal kalimat wajib diikuti inversi. Karena present simple, tambahkan does dan kembalikan verb ke bentuk dasar (create)."
+          },
+          {
+            "wrong": "Rarely tourists visit this village.",
+            "right": "Rarely do tourists visit this village.",
+            "note": "Rarely atau Seldom di awal kalimat butuh auxiliary sebelum subjek, seperti pola pertanyaan."
+          },
+          {
+            "wrong": "Never before we have seen such change.",
+            "right": "Never before have we seen such change.",
+            "note": "Auxiliary (have) harus diletakkan di depan subjek (we)."
+          },
+          {
+            "wrong": "Only when she moved to Sydney she appreciated her own culture.",
+            "right": "Only when she moved to Sydney did she appreciate her own culture.",
+            "note": "Dengan Only when, inversi terjadi di klausa utama (did she appreciate), bukan di klausa when."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Not only ___ tourism bring money, but it also creates jobs.",
+            "options": [
+              "does",
+              "is",
+              "it"
+            ],
+            "answer": 0,
+            "explain": "Present simple tanpa auxiliary, jadi tambahkan does setelah Not only. Verb bring tetap bentuk dasar."
+          },
+          {
+            "type": "choice",
+            "q": "Never before ___ so many people travelled abroad for work.",
+            "options": [
+              "have",
+              "did",
+              "were"
+            ],
+            "answer": 0,
+            "explain": "Travelled adalah V3 di sini, jadi polanya Never before + have + subjek + V3."
+          },
+          {
+            "type": "choice",
+            "q": "Which sentence is correct?",
+            "options": [
+              "Rarely we see such cultural diversity.",
+              "Rarely do we see such cultural diversity.",
+              "Rarely we do see such cultural diversity."
+            ],
+            "answer": 1,
+            "explain": "Rarely di awal kalimat: auxiliary (do) + subjek (we) + verb dasar (see)."
+          },
+          {
+            "type": "fill",
+            "q": "Little ___ they know that the small festival would become world-famous.",
+            "answer": [
+              "did"
+            ],
+            "explain": "Little + did + subjek + verb dasar (know) untuk masa lampau."
+          },
+          {
+            "type": "fill",
+            "q": "Not until the 1970s ___ Australia officially embrace multiculturalism.",
+            "answer": [
+              "did"
+            ],
+            "explain": "Not until + waktu, lalu inversi di klausa utama: did + subjek + verb dasar."
+          },
+          {
+            "type": "fill",
+            "q": "Seldom ___ we stop to think about where our clothes are made.",
+            "answer": [
+              "do"
+            ],
+            "explain": "Present simple dengan subjek we, jadi auxiliary-nya do."
+          },
+          {
+            "type": "order",
+            "words": [
+              "it",
+              "create",
+              "only",
+              "but",
+              "also",
+              "does",
+              "crafts.",
+              "jobs,",
+              "tourism",
+              "supports",
+              "Not",
+              "local"
+            ],
+            "answer": "Not only does tourism create jobs, but it also supports local crafts.",
+            "explain": "Not only + does + subjek + verb dasar, lalu but it also + verb biasa."
+          },
+          {
+            "type": "order",
+            "words": [
+              "before",
+              "Never",
+              "have",
+              "cultures",
+              "so",
+              "closely",
+              "interconnected.",
+              "been"
+            ],
+            "answer": "Never before have cultures been so closely interconnected.",
+            "explain": "Never before + have + subjek (cultures) + been + adjective."
+          },
+          {
+            "type": "fix",
+            "q": "Rarely tourists visit the villages in the interior.",
+            "answer": [
+              "Rarely do tourists visit the villages in the interior."
+            ],
+            "explain": "Setelah Rarely, tambahkan auxiliary do sebelum subjek."
+          },
+          {
+            "type": "fix",
+            "q": "Only when he moved abroad he realised how much he loved Indonesian food.",
+            "answer": [
+              "Only when he moved abroad did he realise how much he loved Indonesian food."
+            ],
+            "explain": "Inversi di klausa utama: did he realise (verb dasar setelah did)."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Globalisasi tidak hanya menyebarkan produk, tetapi juga gagasan.",
+            "en": "Not only does globalisation spread products, but it also spreads ideas."
+          },
+          {
+            "arti": "Belum pernah sebelumnya kita punya akses semudah ini ke budaya lain.",
+            "en": "Never before have we had such easy access to other cultures."
+          },
+          {
+            "arti": "Jarang sekali kita memikirkan dari mana pakaian kita berasal.",
+            "en": "Rarely do we think about where our clothes come from."
+          },
+          {
+            "arti": "Hanya dengan melestarikan tradisi, kita bisa melindungi identitas budaya kita.",
+            "en": "Only by preserving traditions can we protect our cultural identity."
+          },
+          {
+            "arti": "Raka sama sekali tidak menyangka betapa ia akan merindukan rumah.",
+            "en": "Little did Raka know how much he would miss home."
+          },
+          {
+            "arti": "Baru setelah tinggal di Melbourne, saya menghargai keberagaman budaya.",
+            "en": "Only after living in Melbourne did I appreciate cultural diversity."
+          },
+          {
+            "arti": "Dalam keadaan apa pun, pengunjung tidak boleh menyentuh ukiran itu.",
+            "en": "Under no circumstances should visitors touch the carvings."
+          },
+          {
+            "arti": "Pertukaran pelajar tidak hanya menumbuhkan saling pengertian, tetapi juga mematahkan stereotip.",
+            "en": "Not only do student exchanges foster mutual understanding, but they also break down stereotypes."
+          }
+        ]
+      },
+      "tip": "Pakai paling banyak satu atau dua inversi per esai, idealnya di pendahuluan atau kesimpulan. Examiner menghargai struktur kompleks yang akurat dan wajar, bukan yang dipaksakan di setiap paragraf."
+    },
+    {
+      "id": "l5u05",
+      "title": "Media & Iklan",
+      "titleEn": "Media & Advertising",
+      "goal": "Bisa memberi fokus pada informasi penting dengan cleft sentence (What... is..., It is... that...) dan membahas media serta iklan dengan kosakata band 7.",
+      "vocab": [
+        {
+          "en": "mass media",
+          "arti": "media massa",
+          "ex": "The mass media plays a powerful role in shaping public opinion.",
+          "exArti": "Media massa berperan besar dalam membentuk opini publik.",
+          "pos": "n"
+        },
+        {
+          "en": "target audience",
+          "arti": "sasaran audiens",
+          "ex": "The target audience for this campaign is teenagers.",
+          "exArti": "Sasaran audiens kampanye ini adalah remaja.",
+          "pos": "n"
+        },
+        {
+          "en": "persuasive",
+          "arti": "persuasif, meyakinkan",
+          "ex": "Television advertisements are often highly persuasive.",
+          "exArti": "Iklan televisi sering kali sangat persuasif.",
+          "pos": "adj"
+        },
+        {
+          "en": "misleading",
+          "arti": "menyesatkan",
+          "ex": "Some health products make misleading claims about their benefits.",
+          "exArti": "Sebagian produk kesehatan membuat klaim yang menyesatkan tentang manfaatnya.",
+          "pos": "adj"
+        },
+        {
+          "en": "sensationalism",
+          "arti": "sensasionalisme, berita dibesar-besarkan",
+          "ex": "Sensationalism attracts readers but damages trust in journalism.",
+          "exArti": "Sensasionalisme menarik pembaca tetapi merusak kepercayaan pada jurnalisme.",
+          "pos": "n"
+        },
+        {
+          "en": "editorial independence",
+          "arti": "independensi redaksi",
+          "ex": "Public broadcasters must protect their editorial independence.",
+          "exArti": "Lembaga penyiaran publik harus menjaga independensi redaksinya.",
+          "pos": "n"
+        },
+        {
+          "en": "biased",
+          "arti": "berat sebelah, bias",
+          "ex": "Many viewers feel that the coverage was biased.",
+          "exArti": "Banyak penonton merasa liputannya berat sebelah.",
+          "pos": "adj"
+        },
+        {
+          "en": "manipulate",
+          "arti": "memanipulasi",
+          "ex": "Advertisers sometimes manipulate our emotions to sell products.",
+          "exArti": "Pengiklan terkadang memanipulasi emosi kita untuk menjual produk.",
+          "pos": "v"
+        },
+        {
+          "en": "consumer behaviour",
+          "arti": "perilaku konsumen",
+          "ex": "Social media influencers have changed consumer behaviour dramatically.",
+          "exArti": "Influencer media sosial telah mengubah perilaku konsumen secara drastis.",
+          "pos": "n"
+        },
+        {
+          "en": "brand loyalty",
+          "arti": "loyalitas merek",
+          "ex": "Clever marketing can build brand loyalty from a young age.",
+          "exArti": "Pemasaran yang cerdik bisa membangun loyalitas merek sejak usia muda.",
+          "pos": "n"
+        },
+        {
+          "en": "impulse buying",
+          "arti": "belanja impulsif",
+          "ex": "Flash sales are designed to encourage impulse buying.",
+          "exArti": "Flash sale dirancang untuk mendorong belanja impulsif.",
+          "pos": "n"
+        },
+        {
+          "en": "materialistic",
+          "arti": "materialistis",
+          "ex": "Constant advertising may make children more materialistic.",
+          "exArti": "Iklan yang terus-menerus bisa membuat anak lebih materialistis.",
+          "pos": "adj"
+        },
+        {
+          "en": "credibility",
+          "arti": "kredibilitas",
+          "ex": "Fake news has undermined the credibility of online sources.",
+          "exArti": "Berita palsu telah merusak kredibilitas sumber daring.",
+          "pos": "n"
+        },
+        {
+          "en": "misinformation",
+          "arti": "informasi keliru, misinformasi",
+          "ex": "Misinformation spreads faster than corrections on social media.",
+          "exArti": "Misinformasi menyebar lebih cepat daripada koreksinya di media sosial.",
+          "pos": "n"
+        },
+        {
+          "en": "go viral",
+          "arti": "menjadi viral",
+          "ex": "Her drawing went viral after a famous artist shared it.",
+          "exArti": "Gambarnya menjadi viral setelah seorang seniman terkenal membagikannya.",
+          "pos": "phr"
+        },
+        {
+          "en": "endorse",
+          "arti": "mempromosikan, mendukung (produk)",
+          "ex": "Many athletes are paid to endorse sports drinks.",
+          "exArti": "Banyak atlet dibayar untuk mempromosikan minuman olahraga.",
+          "pos": "v"
+        },
+        {
+          "en": "subtle",
+          "arti": "halus, tidak kentara",
+          "ex": "Product placement is a subtle form of advertising.",
+          "exArti": "Penempatan produk adalah bentuk iklan yang halus.",
+          "pos": "adj"
+        },
+        {
+          "en": "vulnerable",
+          "arti": "rentan",
+          "ex": "Young children are especially vulnerable to advertising.",
+          "exArti": "Anak kecil sangat rentan terhadap iklan.",
+          "pos": "adj"
+        },
+        {
+          "en": "censorship",
+          "arti": "sensor",
+          "ex": "Strict censorship limits freedom of expression.",
+          "exArti": "Sensor yang ketat membatasi kebebasan berekspresi.",
+          "pos": "n"
+        },
+        {
+          "en": "freedom of the press",
+          "arti": "kebebasan pers",
+          "ex": "Freedom of the press is essential in a healthy democracy.",
+          "exArti": "Kebebasan pers sangat penting dalam demokrasi yang sehat.",
+          "pos": "n"
+        },
+        {
+          "en": "shape public opinion",
+          "arti": "membentuk opini publik",
+          "ex": "Newspapers no longer shape public opinion as much as they used to.",
+          "exArti": "Surat kabar tidak lagi membentuk opini publik sebesar dulu.",
+          "pos": "phr"
+        },
+        {
+          "en": "ban something outright",
+          "arti": "melarang sesuatu sepenuhnya",
+          "ex": "Some countries have banned junk food advertising outright during children's programs.",
+          "exArti": "Beberapa negara telah melarang sepenuhnya iklan makanan tidak sehat selama acara anak-anak.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "What concerns me most is...",
+          "arti": "Yang paling saya khawatirkan adalah...",
+          "note": "Cleft sentence untuk menonjolkan inti kekhawatiran. Cocok di Speaking Part 3 dan pendahuluan esai."
+        },
+        {
+          "en": "It is... that should be held responsible.",
+          "arti": "...-lah yang seharusnya bertanggung jawab.",
+          "note": "Menegaskan siapa yang bertanggung jawab. Isi bagian titik-titik dengan pihak tertentu, misalnya the government."
+        },
+        {
+          "en": "What we need is...",
+          "arti": "Yang kita butuhkan adalah...",
+          "note": "Pembuka solusi yang kuat untuk paragraf solusi atau kesimpulan."
+        },
+        {
+          "en": "The reason why... is that...",
+          "arti": "Alasan mengapa... adalah karena...",
+          "note": "Gunakan that, bukan because, setelah is. Sangat sering salah di esai."
+        },
+        {
+          "en": "All I'm saying is...",
+          "arti": "Maksud saya cuma...",
+          "note": "Informal, untuk Speaking. Melunakkan pendapat yang mungkin terdengar keras."
+        },
+        {
+          "en": "From a commercial point of view, ...",
+          "arti": "Dari sudut pandang bisnis, ...",
+          "note": "Menunjukkan kamu melihat isu dari beberapa sisi, poin plus untuk Task Response."
+        },
+        {
+          "en": "This is a double-edged sword.",
+          "arti": "Ini seperti pedang bermata dua.",
+          "note": "Idiom alami untuk hal yang punya sisi baik dan buruk. Pakai sekali saja, jangan berlebihan."
+        },
+        {
+          "en": "It goes without saying that...",
+          "arti": "Sudah jelas bahwa...",
+          "note": "Untuk fakta yang sangat jelas. Lebih cocok di Speaking daripada esai formal."
+        },
+        {
+          "en": "Advertisers are well aware that...",
+          "arti": "Para pengiklan sangat sadar bahwa...",
+          "note": "Pembuka natural untuk menjelaskan strategi iklan di Writing Task 2."
+        },
+        {
+          "en": "I rarely pay attention to ads, to be honest.",
+          "arti": "Jujur saja, saya jarang memperhatikan iklan.",
+          "note": "Jawaban Speaking Part 1 yang natural. Lanjutkan dengan alasan supaya jawabanmu tidak terlalu pendek."
+        },
+        {
+          "en": "The thing that annoys me about... is...",
+          "arti": "Hal yang bikin saya kesal soal... adalah...",
+          "note": "Cleft sentence santai untuk Speaking. Terdengar natural dan menunjukkan range grammar."
+        }
+      ],
+      "grammar": {
+        "title": "Cleft sentences: What... is... dan It is... that...",
+        "summary": "Pecah satu kalimat menjadi dua bagian untuk menonjolkan informasi yang paling penting: What + klausa + is/was + fokus, atau It is/was + fokus + that/who + sisa kalimat.",
+        "explain": [
+          "**Cleft sentence** (cleft = terbelah) adalah kalimat yang sengaja dipecah dua supaya satu bagian mendapat sorotan. Kalimat biasa: *Advertising influences children.* Versi cleft: **It is children that** *advertising influences most.* atau **What advertising influences most is** *children.*",
+          "Pola **It is/was + X + that/who...** dipakai untuk menonjolkan siapa/apa/kapan: *It was the government* **that** *banned the ads.* Pakai **who** kalau X adalah orang (boleh juga *that*). Pakai **was** kalau peristiwanya di masa lalu.",
+          "Pola **What + subjek + verb + is/was + X** dipakai untuk menonjolkan hal atau tindakan: **What worries me is** *the amount of misinformation.* Kalau yang ditonjolkan adalah tindakan, pakai *do*: **What advertisers do is** *(to) create a need.*",
+          "Kenapa penting untuk IELTS? Cleft sentence menambah variasi struktur (Grammatical Range) dan membantu alur (Coherence), terutama di Speaking Part 3: *What I find interesting is...* terdengar natural dan matang. Jangan dipakai di setiap kalimat; sekali atau dua kali sudah cukup.",
+          "Jebakan utama: jangan tambahkan *it* lagi setelah klausa What (*What I need it is...* salah), dan setelah *The reason why... is* pakai **that**, bukan *because*."
+        ],
+        "table": {
+          "head": [
+            "Kalimat biasa",
+            "Cleft sentence",
+            "Fokus"
+          ],
+          "rows": [
+            [
+              "The government banned the ads.",
+              "It was the government that banned the ads.",
+              "siapa pelakunya"
+            ],
+            [
+              "The ads target children.",
+              "It is children that the ads target.",
+              "sasarannya"
+            ],
+            [
+              "Misinformation worries me.",
+              "What worries me is misinformation.",
+              "hal yang dikhawatirkan"
+            ],
+            [
+              "We need stricter rules.",
+              "What we need is stricter rules.",
+              "kebutuhan"
+            ],
+            [
+              "Advertisers create a need.",
+              "What advertisers do is create a need.",
+              "tindakan (pakai do)"
+            ],
+            [
+              "I stopped buying it in 2020.",
+              "It was in 2020 that I stopped buying it.",
+              "waktu"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "What concerns me most is the spread of misinformation online.",
+            "arti": "Yang paling saya khawatirkan adalah penyebaran misinformasi di internet."
+          },
+          {
+            "en": "It is young children who are most vulnerable to advertising.",
+            "arti": "Anak kecil-lah yang paling rentan terhadap iklan."
+          },
+          {
+            "en": "It was only after the scandal that the company changed its policy.",
+            "arti": "Baru setelah skandal itulah perusahaan mengubah kebijakannya."
+          },
+          {
+            "en": "What advertisers do is create a feeling that something is missing.",
+            "arti": "Yang dilakukan pengiklan adalah menciptakan perasaan bahwa ada sesuatu yang kurang."
+          },
+          {
+            "en": "The reason why fake news spreads so fast is that people rarely check sources.",
+            "arti": "Alasan berita palsu menyebar sangat cepat adalah karena orang jarang mengecek sumbernya."
+          },
+          {
+            "en": "What I like about Australian TV is that there are fewer ad breaks on the ABC.",
+            "arti": "Yang saya suka dari TV Australia adalah jeda iklan di ABC lebih sedikit."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "What I need it is more time.",
+            "right": "What I need is more time.",
+            "note": "Klausa What sudah menjadi subjek, jadi tidak perlu it lagi."
+          },
+          {
+            "wrong": "The reason why people buy it is because it is cheap.",
+            "right": "The reason why people buy it is that it is cheap.",
+            "note": "The reason... is because terhitung berlebihan (redundan) di tulisan formal. Pakai is that."
+          },
+          {
+            "wrong": "It was the influencers which made the product popular.",
+            "right": "It was the influencers who made the product popular.",
+            "note": "Untuk orang pakai who atau that, bukan which."
+          },
+          {
+            "wrong": "What advertisers do is they create a need.",
+            "right": "What advertisers do is create a need.",
+            "note": "Setelah What... do is, langsung verb dasar (create), tanpa mengulang subjek."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "It was the journalists ___ uncovered the scandal.",
+            "options": [
+              "who",
+              "which",
+              "what"
+            ],
+            "answer": 0,
+            "explain": "Journalists adalah orang, jadi pakai who (that juga bisa, tapi tidak ada di pilihan)."
+          },
+          {
+            "type": "choice",
+            "q": "___ worries parents most is the amount of screen time.",
+            "options": [
+              "It",
+              "What",
+              "That"
+            ],
+            "answer": 1,
+            "explain": "What + klausa menjadi subjek: What worries parents most is..."
+          },
+          {
+            "type": "choice",
+            "q": "Which sentence is correct?",
+            "options": [
+              "The reason why I left is because the pay was low.",
+              "The reason why I left is that the pay was low.",
+              "The reason why I left it is that the pay was low."
+            ],
+            "answer": 1,
+            "explain": "The reason why... is that... adalah bentuk yang tepat untuk tulisan formal."
+          },
+          {
+            "type": "fill",
+            "q": "It ___ in 2019 that the company launched its first online campaign.",
+            "answer": [
+              "was"
+            ],
+            "explain": "Peristiwanya di masa lalu, jadi It was... that."
+          },
+          {
+            "type": "fill",
+            "q": "What we need ___ stricter rules on advertising to children.",
+            "answer": [
+              "is"
+            ],
+            "explain": "Klausa What dianggap tunggal, jadi is."
+          },
+          {
+            "type": "fill",
+            "q": "What influencers ___ is make expensive products look normal.",
+            "answer": [
+              "do"
+            ],
+            "explain": "Untuk menonjolkan tindakan: What + subjek + do + is + verb dasar."
+          },
+          {
+            "type": "order",
+            "words": [
+              "concerns",
+              "most",
+              "What",
+              "the",
+              "me",
+              "of",
+              "is",
+              "misinformation.",
+              "spread"
+            ],
+            "answer": "What concerns me most is the spread of misinformation.",
+            "explain": "Pola What + klausa + is + fokus."
+          },
+          {
+            "type": "order",
+            "words": [
+              "are",
+              "most",
+              "to",
+              "It",
+              "who",
+              "children",
+              "advertising.",
+              "is",
+              "vulnerable"
+            ],
+            "answer": "It is children who are most vulnerable to advertising.",
+            "explain": "Pola It is + fokus (children) + who + sisa kalimat."
+          },
+          {
+            "type": "fix",
+            "q": "What I don't like it is the constant ad breaks.",
+            "answer": [
+              "What I don't like is the constant ad breaks.",
+              "What I do not like is the constant ad breaks."
+            ],
+            "explain": "Hapus it. Klausa What sudah berfungsi sebagai subjek."
+          },
+          {
+            "type": "fix",
+            "q": "It was the advertisers which paid for the study.",
+            "answer": [
+              "It was the advertisers who paid for the study.",
+              "It was the advertisers that paid for the study."
+            ],
+            "explain": "Advertisers adalah orang/pihak, jadi pakai who atau that."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Yang paling saya khawatirkan adalah penyebaran misinformasi.",
+            "en": "What concerns me most is the spread of misinformation."
+          },
+          {
+            "arti": "Anak kecil-lah yang paling rentan terhadap iklan.",
+            "en": "It is young children who are most vulnerable to advertising."
+          },
+          {
+            "arti": "Yang kita butuhkan adalah aturan yang lebih ketat untuk iklan daring.",
+            "en": "What we need is stricter rules for online advertising."
+          },
+          {
+            "arti": "Alasan orang membelinya adalah karena influencer mempromosikannya.",
+            "en": "The reason why people buy it is that influencers endorse it."
+          },
+          {
+            "arti": "Pemerintah-lah yang seharusnya mengatur iklan makanan tidak sehat.",
+            "en": "It is the government that should regulate junk food advertising."
+          },
+          {
+            "arti": "Yang dilakukan pengiklan adalah menciptakan kebutuhan yang sebenarnya tidak ada.",
+            "en": "What advertisers do is create a need that does not really exist."
+          },
+          {
+            "arti": "Baru setelah videonya viral, orang mulai memperhatikan masalah itu.",
+            "en": "It was only after the video went viral that people noticed the problem."
+          },
+          {
+            "arti": "Yang saya suka dari berita ABC adalah liputannya tidak sensasional.",
+            "en": "What I like about ABC News is that the coverage isn't sensationalist."
+          }
+        ]
+      },
+      "tip": "Di Speaking Part 3, mulai jawaban dengan cleft seperti What I find worrying is... atau What people often forget is... Ini memberi waktu berpikir sekaligus menunjukkan range grammar tanpa terdengar dihafal."
+    },
+    {
+      "id": "l5u06",
+      "title": "Lingkungan & Energi",
+      "titleEn": "Environment & Energy",
+      "goal": "Bisa memadatkan kalimat dengan participle clause (Having finished..., Faced with..., Using...) dan membahas energi serta perubahan iklim secara akademik.",
+      "vocab": [
+        {
+          "en": "renewable energy",
+          "arti": "energi terbarukan",
+          "ex": "Australia has huge potential for renewable energy, especially solar.",
+          "exArti": "Australia punya potensi besar untuk energi terbarukan, terutama tenaga surya.",
+          "pos": "n"
+        },
+        {
+          "en": "fossil fuels",
+          "arti": "bahan bakar fosil",
+          "ex": "Indonesia still relies heavily on fossil fuels such as coal.",
+          "exArti": "Indonesia masih sangat bergantung pada bahan bakar fosil seperti batu bara.",
+          "pos": "n"
+        },
+        {
+          "en": "carbon emissions",
+          "arti": "emisi karbon",
+          "ex": "Cutting carbon emissions requires cooperation between countries.",
+          "exArti": "Mengurangi emisi karbon membutuhkan kerja sama antarnegara.",
+          "pos": "n"
+        },
+        {
+          "en": "greenhouse gases",
+          "arti": "gas rumah kaca",
+          "ex": "Agriculture is a major source of greenhouse gases.",
+          "exArti": "Pertanian adalah sumber utama gas rumah kaca.",
+          "pos": "n"
+        },
+        {
+          "en": "climate change",
+          "arti": "perubahan iklim",
+          "ex": "Climate change is making bushfires more frequent in Australia.",
+          "exArti": "Perubahan iklim membuat kebakaran hutan semak lebih sering terjadi di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "deforestation",
+          "arti": "penggundulan hutan",
+          "ex": "Deforestation in Kalimantan has destroyed the habitat of orangutans.",
+          "exArti": "Penggundulan hutan di Kalimantan telah menghancurkan habitat orang utan.",
+          "pos": "n"
+        },
+        {
+          "en": "biodiversity",
+          "arti": "keanekaragaman hayati",
+          "ex": "Rising sea temperatures threaten the biodiversity of the Great Barrier Reef.",
+          "exArti": "Naiknya suhu laut mengancam keanekaragaman hayati Great Barrier Reef.",
+          "pos": "n"
+        },
+        {
+          "en": "sustainable",
+          "arti": "berkelanjutan",
+          "ex": "Cities need more sustainable forms of transport.",
+          "exArti": "Kota-kota membutuhkan bentuk transportasi yang lebih berkelanjutan.",
+          "pos": "adj"
+        },
+        {
+          "en": "carbon footprint",
+          "arti": "jejak karbon",
+          "ex": "Eating less meat is one way to reduce your carbon footprint.",
+          "exArti": "Mengurangi makan daging adalah salah satu cara memperkecil jejak karbonmu.",
+          "pos": "n"
+        },
+        {
+          "en": "phase out",
+          "arti": "menghentikan secara bertahap",
+          "ex": "The government plans to phase out coal power by 2040.",
+          "exArti": "Pemerintah berencana menghentikan pembangkit listrik batu bara secara bertahap pada 2040.",
+          "pos": "v"
+        },
+        {
+          "en": "transition to",
+          "arti": "beralih ke",
+          "ex": "The country is slowly transitioning to clean energy.",
+          "exArti": "Negara itu perlahan beralih ke energi bersih.",
+          "pos": "v"
+        },
+        {
+          "en": "depletion",
+          "arti": "penipisan, berkurangnya",
+          "ex": "The depletion of natural resources is a serious long-term risk.",
+          "exArti": "Penipisan sumber daya alam adalah risiko jangka panjang yang serius.",
+          "pos": "n"
+        },
+        {
+          "en": "irreversible",
+          "arti": "tidak bisa dipulihkan",
+          "ex": "Some scientists warn that the damage may be irreversible.",
+          "exArti": "Sebagian ilmuwan memperingatkan bahwa kerusakannya mungkin tidak bisa dipulihkan.",
+          "pos": "adj"
+        },
+        {
+          "en": "extreme weather events",
+          "arti": "cuaca ekstrem",
+          "ex": "Extreme weather events such as floods are becoming more common.",
+          "exArti": "Cuaca ekstrem seperti banjir semakin sering terjadi.",
+          "pos": "n"
+        },
+        {
+          "en": "environmentally friendly",
+          "arti": "ramah lingkungan",
+          "ex": "Many consumers are willing to pay more for environmentally friendly products.",
+          "exArti": "Banyak konsumen mau membayar lebih untuk produk ramah lingkungan.",
+          "pos": "adj"
+        },
+        {
+          "en": "mitigate the impact of",
+          "arti": "mengurangi dampak dari",
+          "ex": "Planting mangroves can mitigate the impact of rising sea levels.",
+          "exArti": "Menanam mangrove dapat mengurangi dampak naiknya permukaan air laut.",
+          "pos": "phr"
+        },
+        {
+          "en": "incentive",
+          "arti": "insentif, dorongan",
+          "ex": "Tax incentives encourage households to install solar panels.",
+          "exArti": "Insentif pajak mendorong rumah tangga untuk memasang panel surya.",
+          "pos": "n"
+        },
+        {
+          "en": "subsidise",
+          "arti": "menyubsidi",
+          "ex": "Should governments subsidise electric cars?",
+          "exArti": "Haruskah pemerintah menyubsidi mobil listrik?",
+          "pos": "v"
+        },
+        {
+          "en": "landfill",
+          "arti": "tempat pembuangan akhir sampah",
+          "ex": "Most plastic waste ends up in landfill or in the ocean.",
+          "exArti": "Sebagian besar sampah plastik berakhir di tempat pembuangan atau di laut.",
+          "pos": "n"
+        },
+        {
+          "en": "single-use plastics",
+          "arti": "plastik sekali pakai",
+          "ex": "Several Australian states have banned single-use plastics.",
+          "exArti": "Beberapa negara bagian Australia telah melarang plastik sekali pakai.",
+          "pos": "n"
+        },
+        {
+          "en": "take drastic action",
+          "arti": "mengambil tindakan tegas",
+          "ex": "Unless we take drastic action now, the situation will get worse.",
+          "exArti": "Kalau kita tidak mengambil tindakan tegas sekarang, situasinya akan memburuk.",
+          "pos": "phr"
+        },
+        {
+          "en": "a pressing issue",
+          "arti": "masalah yang mendesak",
+          "ex": "Air pollution in Jakarta has become a pressing issue.",
+          "exArti": "Polusi udara di Jakarta telah menjadi masalah yang mendesak.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Faced with rising costs, many families...",
+          "arti": "Menghadapi biaya yang terus naik, banyak keluarga...",
+          "note": "Participle clause pembuka yang elegan untuk menjelaskan sebab di Writing Task 2."
+        },
+        {
+          "en": "Having considered both sides, I believe that...",
+          "arti": "Setelah menimbang kedua sisi, saya yakin bahwa...",
+          "note": "Pembuka kesimpulan yang sangat cocok untuk esai discuss both views."
+        },
+        {
+          "en": "Left unchecked, this problem will...",
+          "arti": "Jika dibiarkan, masalah ini akan...",
+          "note": "Menunjukkan akibat bila tidak ada tindakan. Kuat untuk paragraf masalah."
+        },
+        {
+          "en": "Generally speaking, ...",
+          "arti": "Secara umum, ...",
+          "note": "Participle tetap yang aman dipakai kapan saja, baik Speaking maupun Writing."
+        },
+        {
+          "en": "Judging by..., it seems that...",
+          "arti": "Dilihat dari..., tampaknya...",
+          "note": "Untuk menarik kesimpulan dari bukti, misalnya data di grafik."
+        },
+        {
+          "en": "The most effective solution would be to...",
+          "arti": "Solusi paling efektif adalah...",
+          "note": "Pembuka paragraf solusi pada esai problem and solution."
+        },
+        {
+          "en": "This would go a long way towards...",
+          "arti": "Ini akan sangat membantu dalam...",
+          "note": "Kolokasi band 7 untuk menunjukkan dampak besar sebuah solusi."
+        },
+        {
+          "en": "Individuals can only do so much.",
+          "arti": "Kemampuan individu itu terbatas.",
+          "note": "Untuk berargumen bahwa pemerintah atau perusahaan juga harus bertindak."
+        },
+        {
+          "en": "It's something I've become more aware of recently.",
+          "arti": "Ini hal yang belakangan makin saya sadari.",
+          "note": "Jawaban Speaking yang natural untuk topik lingkungan. Lanjutkan dengan contoh pribadi."
+        },
+        {
+          "en": "Growing up in Jakarta, I was used to...",
+          "arti": "Karena tumbuh besar di Jakarta, saya terbiasa...",
+          "note": "Participle clause untuk cerita pribadi di Speaking Part 2."
+        },
+        {
+          "en": "On a personal level, I try to...",
+          "arti": "Secara pribadi, saya berusaha...",
+          "note": "Menggeser jawaban dari isu global ke tindakan pribadi di Speaking Part 1 atau 3."
+        }
+      ],
+      "grammar": {
+        "title": "Participle clause: Having finished..., Faced with..., Using...",
+        "summary": "Ganti klausa seperti 'After they had finished' atau 'Because they were faced with' dengan participle (-ing, having + V3, atau V3) supaya kalimat lebih padat dan akademik.",
+        "explain": [
+          "**Participle clause** adalah klausa tanpa subjek dan tanpa kata sambung yang diawali participle. Fungsinya memadatkan dua ide menjadi satu kalimat: *Because the government wanted to reduce emissions, it invested in solar.* → **Wanting to reduce emissions,** *the government invested in solar.*",
+          "Ada tiga bentuk. **-ing (present participle)** untuk tindakan aktif yang terjadi bersamaan atau sebagai sebab: **Using** *solar panels, households can cut their bills.* **Having + V3 (perfect participle)** untuk tindakan yang selesai lebih dulu: **Having lost** *their homes, many families moved inland.* **V3 (past participle)** untuk makna pasif: **Faced with** *floods, farmers changed their crops.*",
+          "**Aturan paling penting:** subjek participle clause harus sama dengan subjek klausa utama. *Walking to work, the air felt cleaner* salah, karena udara tidak berjalan. Yang benar: **Walking to work,** *I noticed the air felt cleaner.* Kesalahan ini disebut **dangling participle** dan sering muncul di esai.",
+          "Participle clause juga bisa muncul setelah kata benda sebagai pengganti relative clause: *Cars* **powered by electricity** *produce no exhaust fumes* (= cars which are powered by electricity).",
+          "Untuk IELTS, satu atau dua participle clause per esai sudah memperlihatkan range grammar. Pakai terutama di awal paragraf atau kesimpulan (*Having examined both views, ...*)."
+        ],
+        "table": {
+          "head": [
+            "Bentuk",
+            "Arti",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "V-ing",
+              "aktif, bersamaan / sebab",
+              "Living near the coast, they feel the effects of rising seas."
+            ],
+            [
+              "Having + V3",
+              "aktif, selesai lebih dulu",
+              "Having studied the data, the team changed its plan."
+            ],
+            [
+              "V3",
+              "pasif",
+              "Built in 1960, the power station is now outdated."
+            ],
+            [
+              "Not + V-ing",
+              "bentuk negatif",
+              "Not knowing the rules, he threw plastic in the wrong bin."
+            ],
+            [
+              "kata benda + V3",
+              "pengganti which is/are + V3",
+              "Cars powered by electricity are quieter."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Having lost their crops to floods, many farmers moved to the city.",
+            "arti": "Setelah kehilangan panen karena banjir, banyak petani pindah ke kota."
+          },
+          {
+            "en": "Faced with rising electricity prices, households are installing solar panels.",
+            "arti": "Menghadapi harga listrik yang terus naik, rumah tangga memasang panel surya."
+          },
+          {
+            "en": "Using public transport, commuters can reduce their carbon footprint.",
+            "arti": "Dengan naik transportasi umum, para komuter bisa memperkecil jejak karbon mereka."
+          },
+          {
+            "en": "Left unchecked, deforestation will cause irreversible damage.",
+            "arti": "Jika dibiarkan, penggundulan hutan akan menyebabkan kerusakan yang tidak bisa dipulihkan."
+          },
+          {
+            "en": "Most of the energy used in Indonesia comes from coal.",
+            "arti": "Sebagian besar energi yang dipakai di Indonesia berasal dari batu bara."
+          },
+          {
+            "en": "Not wanting to waste food, Lila keeps all the leftovers for lunch.",
+            "arti": "Karena tidak mau membuang makanan, Lila menyimpan semua sisa makanan untuk makan siang."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Walking along the beach, the plastic waste was everywhere.",
+            "right": "Walking along the beach, I saw plastic waste everywhere.",
+            "note": "Dangling participle: plastik tidak berjalan. Subjek klausa utama harus orang yang berjalan."
+          },
+          {
+            "wrong": "After finished the report, she sent it to her manager.",
+            "right": "Having finished the report, she sent it to her manager.",
+            "note": "Setelah after pakai V-ing (after finishing), atau pakai having + V3 tanpa after."
+          },
+          {
+            "wrong": "Faced with floods, so the farmers changed their crops.",
+            "right": "Faced with floods, the farmers changed their crops.",
+            "note": "Participle clause sudah menyatakan sebab, jadi jangan tambahkan so atau because."
+          },
+          {
+            "wrong": "Building in 1960, the power station is now outdated.",
+            "right": "Built in 1960, the power station is now outdated.",
+            "note": "Pembangkit itu dibangun (pasif), jadi pakai V3 built, bukan building."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "___ the report, the minister announced new targets.",
+            "options": [
+              "Having read",
+              "Read",
+              "Having reading"
+            ],
+            "answer": 0,
+            "explain": "Menteri membaca laporan lebih dulu, lalu mengumumkan. Pakai having + V3."
+          },
+          {
+            "type": "choice",
+            "q": "___ by the government, the solar scheme became very popular.",
+            "options": [
+              "Supporting",
+              "Supported",
+              "Having supporting"
+            ],
+            "answer": 1,
+            "explain": "Skema itu didukung (pasif), jadi pakai V3 supported."
+          },
+          {
+            "type": "choice",
+            "q": "Which sentence is correct?",
+            "options": [
+              "Cycling to work, the traffic didn't bother me.",
+              "Cycling to work, I wasn't bothered by the traffic.",
+              "Cycling to work, it was less stressful for me."
+            ],
+            "answer": 1,
+            "explain": "Yang bersepeda adalah I, jadi subjek klausa utama harus I."
+          },
+          {
+            "type": "fill",
+            "q": "___ (face) with severe droughts, farmers in the region are switching to new crops.",
+            "answer": [
+              "Faced"
+            ],
+            "explain": "Petani dihadapkan pada kekeringan (pasif), jadi Faced."
+          },
+          {
+            "type": "fill",
+            "q": "___ (live) near the coast, Dimas has seen the effects of rising sea levels.",
+            "answer": [
+              "Living"
+            ],
+            "explain": "Aktif dan bersamaan, jadi V-ing: Living."
+          },
+          {
+            "type": "fill",
+            "q": "Most of the electricity ___ (produce) in Australia now comes from cleaner sources than before.",
+            "answer": [
+              "produced"
+            ],
+            "explain": "Kata benda + V3 sebagai pengganti which is produced."
+          },
+          {
+            "type": "order",
+            "words": [
+              "team",
+              "the",
+              "plan.",
+              "data,",
+              "Having",
+              "changed",
+              "the",
+              "its",
+              "studied"
+            ],
+            "answer": "Having studied the data, the team changed its plan.",
+            "explain": "Having + V3 di depan untuk tindakan yang selesai lebih dulu."
+          },
+          {
+            "type": "order",
+            "words": [
+              "pollution",
+              "health.",
+              "damage",
+              "unchecked,",
+              "will",
+              "public",
+              "Left"
+            ],
+            "answer": "Left unchecked, pollution will damage public health.",
+            "explain": "V3 left untuk makna pasif: jika polusi dibiarkan."
+          },
+          {
+            "type": "fix",
+            "q": "After finished the project, they planted more trees.",
+            "answer": [
+              "Having finished the project, they planted more trees.",
+              "After finishing the project, they planted more trees."
+            ],
+            "explain": "Pakai having + V3, atau after + V-ing."
+          },
+          {
+            "type": "fix",
+            "q": "Built a new power station, the government created many jobs.",
+            "answer": [
+              "Having built a new power station, the government created many jobs.",
+              "Building a new power station, the government created many jobs."
+            ],
+            "explain": "Pemerintah yang membangun (aktif), jadi pakai Having built atau Building, bukan Built."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Menghadapi harga listrik yang terus naik, banyak keluarga memasang panel surya.",
+            "en": "Faced with rising electricity prices, many families are installing solar panels."
+          },
+          {
+            "arti": "Setelah menimbang kedua sisi, saya yakin pemerintah harus bertindak lebih cepat.",
+            "en": "Having considered both sides, I believe the government must act faster."
+          },
+          {
+            "arti": "Jika dibiarkan, penggundulan hutan akan menyebabkan kerusakan yang tidak bisa dipulihkan.",
+            "en": "Left unchecked, deforestation will cause irreversible damage."
+          },
+          {
+            "arti": "Dengan naik transportasi umum, kita bisa memperkecil jejak karbon kita.",
+            "en": "Using public transport, we can reduce our carbon footprint."
+          },
+          {
+            "arti": "Karena tumbuh besar di Jakarta, saya terbiasa dengan polusi udara.",
+            "en": "Growing up in Jakarta, I was used to air pollution."
+          },
+          {
+            "arti": "Mobil yang ditenagai listrik tidak menghasilkan asap knalpot.",
+            "en": "Cars powered by electricity produce no exhaust fumes."
+          },
+          {
+            "arti": "Pemerintah berencana menghentikan batu bara secara bertahap demi energi terbarukan.",
+            "en": "The government plans to phase out coal in favour of renewable energy."
+          },
+          {
+            "arti": "Insentif pajak akan sangat membantu dalam mendorong energi bersih.",
+            "en": "Tax incentives would go a long way towards promoting clean energy."
+          }
+        ]
+      },
+      "tip": "Saat proofreading esai, cek setiap kalimat yang diawali participle: siapa yang melakukan tindakan itu? Kalau bukan subjek setelah koma, ubah kalimatnya. Dangling participle adalah kesalahan yang mudah ditangkap examiner."
+    },
+    {
+      "id": "l5u07",
+      "title": "Hukum & Kriminalitas",
+      "titleEn": "Law & Crime",
+      "goal": "Bisa memparafrasekan soal IELTS dengan tiga teknik (sinonim, bentuk kata, struktur kalimat) dan membahas hukum serta kejahatan dengan kosakata yang tepat.",
+      "vocab": [
+        {
+          "en": "offender",
+          "arti": "pelaku kejahatan",
+          "ex": "Young offenders should be given a second chance.",
+          "exArti": "Pelaku kejahatan usia muda sebaiknya diberi kesempatan kedua.",
+          "pos": "n"
+        },
+        {
+          "en": "commit a crime",
+          "arti": "melakukan kejahatan",
+          "ex": "People who commit a crime out of poverty need support, not just punishment.",
+          "exArti": "Orang yang melakukan kejahatan karena kemiskinan butuh dukungan, bukan hanya hukuman.",
+          "pos": "phr"
+        },
+        {
+          "en": "deter",
+          "arti": "mencegah, membuat jera",
+          "ex": "Harsh sentences do not always deter people from crime.",
+          "exArti": "Hukuman berat tidak selalu membuat orang jera melakukan kejahatan.",
+          "pos": "v"
+        },
+        {
+          "en": "deterrent",
+          "arti": "efek jera, pencegah",
+          "ex": "Many people believe that prison acts as a deterrent.",
+          "exArti": "Banyak orang percaya bahwa penjara berfungsi sebagai pencegah.",
+          "pos": "n"
+        },
+        {
+          "en": "rehabilitation",
+          "arti": "rehabilitasi",
+          "ex": "Education in prison is an important part of rehabilitation.",
+          "exArti": "Pendidikan di penjara adalah bagian penting dari rehabilitasi.",
+          "pos": "n"
+        },
+        {
+          "en": "reoffend",
+          "arti": "mengulangi kejahatan",
+          "ex": "Prisoners who learn a trade are less likely to reoffend.",
+          "exArti": "Narapidana yang mempelajari keterampilan kerja lebih kecil kemungkinannya mengulangi kejahatan.",
+          "pos": "v"
+        },
+        {
+          "en": "custodial sentence",
+          "arti": "hukuman penjara",
+          "ex": "The judge decided that a custodial sentence was not necessary.",
+          "exArti": "Hakim memutuskan bahwa hukuman penjara tidak diperlukan.",
+          "pos": "n"
+        },
+        {
+          "en": "community service",
+          "arti": "kerja sosial (hukuman)",
+          "ex": "He was ordered to do 200 hours of community service.",
+          "exArti": "Dia diperintahkan menjalani 200 jam kerja sosial.",
+          "pos": "n"
+        },
+        {
+          "en": "law enforcement",
+          "arti": "penegakan hukum",
+          "ex": "Law enforcement agencies are using more surveillance technology.",
+          "exArti": "Lembaga penegak hukum semakin banyak memakai teknologi pengawasan.",
+          "pos": "n"
+        },
+        {
+          "en": "juvenile crime",
+          "arti": "kejahatan remaja",
+          "ex": "Juvenile crime is often linked to family problems.",
+          "exArti": "Kejahatan remaja sering dikaitkan dengan masalah keluarga.",
+          "pos": "n"
+        },
+        {
+          "en": "petty crime",
+          "arti": "kejahatan ringan",
+          "ex": "Petty crime such as shoplifting has increased in the city centre.",
+          "exArti": "Kejahatan ringan seperti mengutil meningkat di pusat kota.",
+          "pos": "n"
+        },
+        {
+          "en": "the root causes of",
+          "arti": "akar penyebab dari",
+          "ex": "We must address the root causes of crime, such as poverty.",
+          "exArti": "Kita harus mengatasi akar penyebab kejahatan, seperti kemiskinan.",
+          "pos": "phr"
+        },
+        {
+          "en": "the crime rate",
+          "arti": "angka kejahatan",
+          "ex": "The crime rate fell after more street lights were installed.",
+          "exArti": "Angka kejahatan turun setelah lebih banyak lampu jalan dipasang.",
+          "pos": "n"
+        },
+        {
+          "en": "legislation",
+          "arti": "undang-undang, peraturan perundangan",
+          "ex": "New legislation was introduced to tackle online fraud.",
+          "exArti": "Undang-undang baru diperkenalkan untuk menangani penipuan daring.",
+          "pos": "n"
+        },
+        {
+          "en": "enforce",
+          "arti": "menegakkan (aturan)",
+          "ex": "Laws are useless if nobody enforces them.",
+          "exArti": "Undang-undang tidak berguna kalau tidak ada yang menegakkannya.",
+          "pos": "v"
+        },
+        {
+          "en": "lenient",
+          "arti": "ringan, lunak (hukuman)",
+          "ex": "Critics argue that the sentence was too lenient.",
+          "exArti": "Para pengkritik berpendapat hukumannya terlalu ringan.",
+          "pos": "adj"
+        },
+        {
+          "en": "harsh",
+          "arti": "keras, berat",
+          "ex": "Some countries impose harsh penalties for drug offences.",
+          "exArti": "Beberapa negara menjatuhkan hukuman berat untuk pelanggaran narkoba.",
+          "pos": "adj"
+        },
+        {
+          "en": "penalty",
+          "arti": "hukuman, denda",
+          "ex": "The penalty for speeding in Victoria is quite high.",
+          "exArti": "Denda untuk ngebut di Victoria cukup tinggi.",
+          "pos": "n"
+        },
+        {
+          "en": "fraud",
+          "arti": "penipuan",
+          "ex": "Online fraud targets elderly people in particular.",
+          "exArti": "Penipuan daring terutama menyasar orang lanjut usia.",
+          "pos": "n"
+        },
+        {
+          "en": "corruption",
+          "arti": "korupsi",
+          "ex": "Corruption reduces public trust in the justice system.",
+          "exArti": "Korupsi mengurangi kepercayaan publik pada sistem peradilan.",
+          "pos": "n"
+        },
+        {
+          "en": "the justice system",
+          "arti": "sistem peradilan",
+          "ex": "The justice system should treat rich and poor people equally.",
+          "exArti": "Sistem peradilan seharusnya memperlakukan orang kaya dan miskin secara setara.",
+          "pos": "n"
+        },
+        {
+          "en": "be held accountable",
+          "arti": "dimintai pertanggungjawaban",
+          "ex": "Parents should be held accountable for their children's behaviour.",
+          "exArti": "Orang tua seharusnya dimintai pertanggungjawaban atas perilaku anak mereka.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "It is often argued that...",
+          "arti": "Sering dikatakan bahwa...",
+          "note": "Kalimat pertama yang aman untuk memparafrasekan pernyataan soal di pendahuluan esai."
+        },
+        {
+          "en": "Some people believe that..., while others feel that...",
+          "arti": "Sebagian orang percaya bahwa..., sementara yang lain merasa bahwa...",
+          "note": "Kerangka parafrase untuk soal discuss both views."
+        },
+        {
+          "en": "This essay will examine...",
+          "arti": "Esai ini akan membahas...",
+          "note": "Kalimat garis besar (outline) di akhir pendahuluan. Pakai satu kali saja."
+        },
+        {
+          "en": "In other words, ...",
+          "arti": "Dengan kata lain, ...",
+          "note": "Memparafrasekan idemu sendiri supaya lebih jelas. Berguna di Speaking ketika kamu ingin menjelaskan ulang."
+        },
+        {
+          "en": "To put it another way, ...",
+          "arti": "Dengan kata lain, ...",
+          "note": "Variasi dari in other words, terdengar lebih natural di Speaking."
+        },
+        {
+          "en": "What I mean is...",
+          "arti": "Maksud saya...",
+          "note": "Memperbaiki atau memperjelas ucapan sendiri. Examiner melihat ini sebagai kefasihan, bukan kelemahan."
+        },
+        {
+          "en": "The main reason people turn to crime is...",
+          "arti": "Alasan utama orang beralih ke kejahatan adalah...",
+          "note": "Turn to crime adalah kolokasi alami untuk penyebab kejahatan."
+        },
+        {
+          "en": "Prevention is better than cure.",
+          "arti": "Mencegah lebih baik daripada mengobati.",
+          "note": "Peribahasa yang pas untuk topik kejahatan dan kesehatan. Cukup sekali dalam satu jawaban."
+        },
+        {
+          "en": "There is no simple solution to this problem.",
+          "arti": "Tidak ada solusi sederhana untuk masalah ini.",
+          "note": "Menunjukkan sikap seimbang sebelum menawarkan beberapa solusi."
+        },
+        {
+          "en": "Fortunately, I've never been a victim of crime.",
+          "arti": "Untungnya, saya belum pernah menjadi korban kejahatan.",
+          "note": "Jawaban Speaking Part 1 yang natural. Lanjutkan dengan pengalaman orang lain atau situasi di kotamu."
+        },
+        {
+          "en": "Generally, I feel quite safe walking around at night.",
+          "arti": "Umumnya, saya merasa cukup aman berjalan-jalan di malam hari.",
+          "note": "Bahan untuk pertanyaan tentang keamanan kota di Speaking Part 1."
+        }
+      ],
+      "grammar": {
+        "title": "Teknik parafrase: sinonim, bentuk kata, dan struktur",
+        "summary": "Parafrase berarti mengatakan ide yang sama dengan kata-kata dan struktur berbeda. Gabungkan tiga teknik: ganti sinonim, ubah bentuk kata (verb ke noun dan sebaliknya), dan ubah struktur kalimat.",
+        "explain": [
+          "Di IELTS, kamu wajib memparafrasekan soal di **pendahuluan Writing Task 1 dan 2**. Menyalin kata-kata soal tidak dihitung oleh examiner dan bisa menurunkan skor Lexical Resource. Di Reading dan Listening, jawaban juga hampir selalu diparafrasekan dari teks, jadi skill ini membantu di semua bagian.",
+          "**Teknik 1: sinonim.** Ganti kata kunci dengan kata yang maknanya sama persis: *crime* → *criminal activity*, *young people* → *teenagers / the younger generation*, *punishment* → *penalties*. Hati-hati: sinonim harus cocok konteksnya. *Children commit crime* tidak bisa menjadi *kids make crime*.",
+          "**Teknik 2: bentuk kata.** Ubah verb menjadi noun, adjective menjadi adverb, dan sebaliknya: *Crime has increased* → *There has been an* **increase** *in crime.* *Prisons should* **rehabilitate** *offenders* → **Rehabilitation** *should be the main aim of prisons.*",
+          "**Teknik 3: struktur.** Ubah aktif ke pasif, pindahkan urutan klausa, atau pakai struktur lain: *The government should punish offenders more severely* → *Offenders should* **be punished** *more severely.* *If laws are stricter, crime will fall* → *Stricter laws* **would lead to** *a fall in crime.*",
+          "Parafrase terbaik biasanya **menggabungkan dua atau tiga teknik** sekaligus. Jangan ubah kata teknis yang memang tidak punya sinonim (misalnya *prison*, *police*), dan jangan sampai maknanya bergeser. Akurasi makna lebih penting daripada mengganti semua kata."
+        ],
+        "table": {
+          "head": [
+            "Teknik",
+            "Kalimat soal",
+            "Parafrase"
+          ],
+          "rows": [
+            [
+              "sinonim",
+              "Young people commit more crimes.",
+              "Teenagers are responsible for more criminal activity."
+            ],
+            [
+              "bentuk kata",
+              "Crime has increased sharply.",
+              "There has been a sharp increase in crime."
+            ],
+            [
+              "struktur (pasif)",
+              "The courts should punish offenders.",
+              "Offenders should be punished by the courts."
+            ],
+            [
+              "struktur (noun phrase)",
+              "Prisons should rehabilitate criminals.",
+              "Rehabilitation should be the main aim of prisons."
+            ],
+            [
+              "gabungan",
+              "Many people think harsh punishment stops crime.",
+              "It is widely believed that severe penalties deter offenders."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Soal: Crime is increasing in many cities. Parafrase: Many urban areas are experiencing a rise in criminal activity.",
+            "arti": "Soal: Kejahatan meningkat di banyak kota. Parafrase: Banyak wilayah perkotaan mengalami kenaikan aktivitas kriminal."
+          },
+          {
+            "en": "It is widely believed that longer prison sentences deter people from committing crimes.",
+            "arti": "Banyak orang meyakini bahwa hukuman penjara yang lebih lama membuat orang jera melakukan kejahatan."
+          },
+          {
+            "en": "There has been a significant decline in petty crime since cameras were installed.",
+            "arti": "Kejahatan ringan menurun secara signifikan sejak kamera dipasang."
+          },
+          {
+            "en": "Rehabilitation, rather than punishment, should be the main aim of the justice system.",
+            "arti": "Rehabilitasi, bukan hukuman, yang seharusnya menjadi tujuan utama sistem peradilan."
+          },
+          {
+            "en": "Offenders who receive education in prison are less likely to reoffend.",
+            "arti": "Pelaku kejahatan yang mendapat pendidikan di penjara lebih kecil kemungkinannya mengulangi kejahatan."
+          },
+          {
+            "en": "Parents should be held accountable for crimes committed by their children.",
+            "arti": "Orang tua seharusnya dimintai pertanggungjawaban atas kejahatan yang dilakukan anak mereka."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Many people think that crime is increasing in many cities.",
+            "right": "It is widely believed that urban crime is on the rise.",
+            "note": "Kalimat pertama hampir menyalin soal. Ganti kata kunci dan strukturnya."
+          },
+          {
+            "wrong": "Young people make crimes more often.",
+            "right": "Young people commit crimes more often.",
+            "note": "Kolokasinya commit a crime, bukan make atau do a crime."
+          },
+          {
+            "wrong": "There has been an increase of crime.",
+            "right": "There has been an increase in crime.",
+            "note": "An increase in / a rise in / a fall in + hal yang berubah. Increase of dipakai untuk jumlahnya: an increase of 10%."
+          },
+          {
+            "wrong": "The punishment for criminals should be more harsh and more heavy.",
+            "right": "Criminals should receive harsher penalties.",
+            "note": "Pakai bentuk perbandingan -er untuk kata pendek (harsher), dan heavy punishment kurang natural. Pilih satu kata yang tepat."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Which is the best paraphrase of: 'Crime has increased in recent years.'?",
+            "options": [
+              "Crime has increased in the recent years.",
+              "There has been a rise in criminal activity lately.",
+              "Crime has been increase recently."
+            ],
+            "answer": 1,
+            "explain": "Pilihan kedua mengganti verb menjadi noun (a rise) dan memakai sinonim (criminal activity, lately)."
+          },
+          {
+            "type": "choice",
+            "q": "Which is the best paraphrase of: 'Prisons should rehabilitate offenders.'?",
+            "options": [
+              "Rehabilitation should be the main aim of prisons.",
+              "Prisons should rehabilitation offenders.",
+              "Offenders should rehabilitate prisons."
+            ],
+            "answer": 0,
+            "explain": "Verb rehabilitate diubah menjadi noun rehabilitation, maknanya tetap sama."
+          },
+          {
+            "type": "choice",
+            "q": "Young people are more likely to ___ crimes than older adults.",
+            "options": [
+              "make",
+              "do",
+              "commit"
+            ],
+            "answer": 2,
+            "explain": "Kolokasi yang benar adalah commit a crime."
+          },
+          {
+            "type": "fill",
+            "q": "Harsh punishment does not always ___ people from committing crimes. (mencegah, membuat jera)",
+            "answer": [
+              "deter"
+            ],
+            "explain": "Deter someone from doing something: membuat seseorang jera melakukan sesuatu."
+          },
+          {
+            "type": "fill",
+            "q": "There has been a sharp ___ in online fraud. (verb asli: increase)",
+            "answer": [
+              "increase",
+              "rise"
+            ],
+            "explain": "Verb increase menjadi noun an increase in. A rise in juga tepat."
+          },
+          {
+            "type": "fill",
+            "q": "Offenders should ___ punished more severely. (ubah ke pasif)",
+            "answer": [
+              "be"
+            ],
+            "explain": "Pasif setelah modal: should + be + V3."
+          },
+          {
+            "type": "order",
+            "words": [
+              "that",
+              "It",
+              "penalties",
+              "harsh",
+              "is",
+              "crime.",
+              "deter",
+              "widely",
+              "believed"
+            ],
+            "answer": "It is widely believed that harsh penalties deter crime.",
+            "explain": "Pola It is widely believed that... untuk memparafrasekan many people think."
+          },
+          {
+            "type": "order",
+            "words": [
+              "been",
+              "crime.",
+              "There",
+              "has",
+              "in",
+              "significant",
+              "petty",
+              "decline",
+              "a"
+            ],
+            "answer": "There has been a significant decline in petty crime.",
+            "explain": "Pola There has been + a + adjective + noun + in + hal yang berubah."
+          },
+          {
+            "type": "fix",
+            "q": "There has been an increase of juvenile crime.",
+            "answer": [
+              "There has been an increase in juvenile crime."
+            ],
+            "explain": "An increase in + hal yang berubah."
+          },
+          {
+            "type": "fix",
+            "q": "People who do crimes should be punished.",
+            "answer": [
+              "People who commit crimes should be punished."
+            ],
+            "explain": "Kolokasinya commit crimes, bukan do crimes."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Banyak orang meyakini bahwa hukuman berat membuat pelaku jera.",
+            "en": "It is widely believed that harsh penalties deter offenders."
+          },
+          {
+            "arti": "Kejahatan ringan meningkat tajam dalam beberapa tahun terakhir.",
+            "en": "There has been a sharp rise in petty crime in recent years."
+          },
+          {
+            "arti": "Rehabilitasi seharusnya menjadi tujuan utama penjara.",
+            "en": "Rehabilitation should be the main aim of prisons."
+          },
+          {
+            "arti": "Narapidana yang belajar keterampilan lebih kecil kemungkinannya mengulangi kejahatan.",
+            "en": "Prisoners who learn a trade are less likely to reoffend."
+          },
+          {
+            "arti": "Kita harus mengatasi akar penyebab kejahatan, seperti kemiskinan.",
+            "en": "We must address the root causes of crime, such as poverty."
+          },
+          {
+            "arti": "Undang-undang tidak berguna kalau tidak ditegakkan.",
+            "en": "Laws are useless if they are not enforced."
+          },
+          {
+            "arti": "Sebagian orang berpendapat hukuman itu terlalu ringan.",
+            "en": "Some people argue that the sentence was too lenient."
+          },
+          {
+            "arti": "Dengan kata lain, hukuman saja tidak cukup.",
+            "en": "In other words, punishment alone is not enough."
+          }
+        ]
+      },
+      "tip": "Latihan cepat: ambil satu soal Writing Task 2, lalu tulis tiga versi parafrase kalimat pertamanya, masing-masing dengan teknik berbeda. Lakukan setiap hari selama seminggu, dan pendahuluan esaimu akan jauh lebih cepat ditulis saat ujian."
+    },
+    {
+      "id": "l5u08",
+      "title": "Pemerintah & Ekonomi",
+      "titleEn": "Government & Economy",
+      "goal": "Bisa menyusun esai IELTS Writing Task 2 yang rapi (pendahuluan, thesis, topic sentence, kesimpulan) dan membahas kebijakan pemerintah serta ekonomi.",
+      "vocab": [
+        {
+          "en": "public spending",
+          "arti": "belanja negara",
+          "ex": "Public spending on healthcare has risen sharply.",
+          "exArti": "Belanja negara untuk layanan kesehatan meningkat tajam.",
+          "pos": "n"
+        },
+        {
+          "en": "allocate funds",
+          "arti": "mengalokasikan dana",
+          "ex": "The government should allocate more funds to rural schools.",
+          "exArti": "Pemerintah seharusnya mengalokasikan lebih banyak dana untuk sekolah di pedesaan.",
+          "pos": "phr"
+        },
+        {
+          "en": "taxpayer",
+          "arti": "pembayar pajak",
+          "ex": "Taxpayers expect their money to be spent wisely.",
+          "exArti": "Pembayar pajak berharap uang mereka dibelanjakan dengan bijak.",
+          "pos": "n"
+        },
+        {
+          "en": "the welfare system",
+          "arti": "sistem kesejahteraan sosial",
+          "ex": "Australia's welfare system supports people who lose their jobs.",
+          "exArti": "Sistem kesejahteraan sosial Australia membantu orang yang kehilangan pekerjaan.",
+          "pos": "n"
+        },
+        {
+          "en": "income inequality",
+          "arti": "ketimpangan pendapatan",
+          "ex": "Income inequality has widened in many developed countries.",
+          "exArti": "Ketimpangan pendapatan semakin lebar di banyak negara maju.",
+          "pos": "n"
+        },
+        {
+          "en": "economic growth",
+          "arti": "pertumbuhan ekonomi",
+          "ex": "Tourism has contributed to strong economic growth in Bali.",
+          "exArti": "Pariwisata ikut mendorong pertumbuhan ekonomi yang kuat di Bali.",
+          "pos": "n"
+        },
+        {
+          "en": "recession",
+          "arti": "resesi",
+          "ex": "Many small businesses closed during the recession.",
+          "exArti": "Banyak usaha kecil tutup selama resesi.",
+          "pos": "n"
+        },
+        {
+          "en": "the cost of living",
+          "arti": "biaya hidup",
+          "ex": "The cost of living in Sydney is much higher than in Jakarta.",
+          "exArti": "Biaya hidup di Sydney jauh lebih tinggi daripada di Jakarta.",
+          "pos": "n"
+        },
+        {
+          "en": "inflation",
+          "arti": "inflasi",
+          "ex": "Inflation has made groceries noticeably more expensive.",
+          "exArti": "Inflasi membuat bahan makanan jelas lebih mahal.",
+          "pos": "n"
+        },
+        {
+          "en": "infrastructure",
+          "arti": "infrastruktur",
+          "ex": "Investing in infrastructure creates jobs in the short term.",
+          "exArti": "Berinvestasi di infrastruktur menciptakan lapangan kerja dalam jangka pendek.",
+          "pos": "n"
+        },
+        {
+          "en": "policy",
+          "arti": "kebijakan",
+          "ex": "The new housing policy aims to help first-home buyers.",
+          "exArti": "Kebijakan perumahan yang baru bertujuan membantu pembeli rumah pertama.",
+          "pos": "n"
+        },
+        {
+          "en": "implement",
+          "arti": "menerapkan",
+          "ex": "It will take years to implement the new tax system.",
+          "exArti": "Butuh bertahun-tahun untuk menerapkan sistem pajak yang baru.",
+          "pos": "v"
+        },
+        {
+          "en": "intervene",
+          "arti": "campur tangan",
+          "ex": "Should the government intervene to control house prices?",
+          "exArti": "Haruskah pemerintah campur tangan untuk mengendalikan harga rumah?",
+          "pos": "v"
+        },
+        {
+          "en": "the private sector",
+          "arti": "sektor swasta",
+          "ex": "The private sector employs most workers in Australia.",
+          "exArti": "Sektor swasta mempekerjakan sebagian besar pekerja di Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "bear the cost",
+          "arti": "menanggung biaya",
+          "ex": "Who should bear the cost of university education?",
+          "exArti": "Siapa yang seharusnya menanggung biaya pendidikan universitas?",
+          "pos": "phr"
+        },
+        {
+          "en": "a burden on",
+          "arti": "beban bagi",
+          "ex": "An ageing population places a heavy burden on the health system.",
+          "exArti": "Populasi yang menua menjadi beban berat bagi sistem kesehatan.",
+          "pos": "phr"
+        },
+        {
+          "en": "prioritise",
+          "arti": "memprioritaskan",
+          "ex": "Governments must prioritise education over military spending.",
+          "exArti": "Pemerintah harus memprioritaskan pendidikan di atas belanja militer.",
+          "pos": "v"
+        },
+        {
+          "en": "accountable",
+          "arti": "bertanggung jawab, akuntabel",
+          "ex": "Politicians must be accountable to the public.",
+          "exArti": "Politisi harus bertanggung jawab kepada publik.",
+          "pos": "adj"
+        },
+        {
+          "en": "long-term",
+          "arti": "jangka panjang",
+          "ex": "Education is a long-term investment in a country's future.",
+          "exArti": "Pendidikan adalah investasi jangka panjang untuk masa depan suatu negara.",
+          "pos": "adj"
+        },
+        {
+          "en": "outweigh",
+          "arti": "lebih besar daripada (manfaat/kerugian)",
+          "ex": "In my view, the benefits outweigh the drawbacks.",
+          "exArti": "Menurut saya, manfaatnya lebih besar daripada kekurangannya.",
+          "pos": "v"
+        },
+        {
+          "en": "viable",
+          "arti": "layak, bisa dijalankan",
+          "ex": "Free public transport is not financially viable for every city.",
+          "exArti": "Transportasi umum gratis tidak layak secara finansial untuk setiap kota.",
+          "pos": "adj"
+        },
+        {
+          "en": "boost the economy",
+          "arti": "mendongkrak ekonomi",
+          "ex": "Hosting international events can boost the local economy.",
+          "exArti": "Menjadi tuan rumah acara internasional bisa mendongkrak ekonomi lokal.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "This essay will argue that...",
+          "arti": "Esai ini akan berargumen bahwa...",
+          "note": "Thesis statement untuk soal agree/disagree. Langsung tunjukkan posisimu dengan jelas."
+        },
+        {
+          "en": "I completely agree that...",
+          "arti": "Saya sepenuhnya setuju bahwa...",
+          "note": "Thesis yang tegas. Pakai partly agree kalau posisimu di tengah, lalu pertahankan posisi itu sampai kesimpulan."
+        },
+        {
+          "en": "The main reason for this is that...",
+          "arti": "Alasan utamanya adalah...",
+          "note": "Kalimat kedua setelah topic sentence untuk mulai menjelaskan."
+        },
+        {
+          "en": "For example, ...",
+          "arti": "Sebagai contoh, ...",
+          "note": "Setiap paragraf isi butuh contoh konkret. For instance dan A case in point is... bisa jadi variasi."
+        },
+        {
+          "en": "As a result, ...",
+          "arti": "Akibatnya, ...",
+          "note": "Menyambungkan penjelasan ke dampaknya di dalam paragraf."
+        },
+        {
+          "en": "On the one hand, ... On the other hand, ...",
+          "arti": "Di satu sisi, ... Di sisi lain, ...",
+          "note": "Untuk soal discuss both views. Jangan pakai on the other hand tanpa on the one hand sebelumnya kalau kontrasnya antarparagraf."
+        },
+        {
+          "en": "Opponents of this view argue that...",
+          "arti": "Pihak yang menentang pandangan ini berpendapat bahwa...",
+          "note": "Memperkenalkan argumen lawan sebelum membantahnya."
+        },
+        {
+          "en": "In conclusion, ...",
+          "arti": "Kesimpulannya, ...",
+          "note": "Pembuka kesimpulan yang aman. To conclude juga boleh. Jangan memasukkan ide baru di kesimpulan."
+        },
+        {
+          "en": "Overall, I believe that the advantages outweigh the disadvantages.",
+          "arti": "Secara keseluruhan, saya yakin kelebihannya lebih besar daripada kekurangannya.",
+          "note": "Kesimpulan siap pakai untuk soal advantages and disadvantages."
+        },
+        {
+          "en": "It is the responsibility of the government to...",
+          "arti": "Sudah menjadi tanggung jawab pemerintah untuk...",
+          "note": "Pembuka argumen tentang peran pemerintah. Sangat sering muncul di topik ini."
+        },
+        {
+          "en": "Personally, I think the government should...",
+          "arti": "Secara pribadi, saya rasa pemerintah seharusnya...",
+          "note": "Versi Speaking yang lebih santai dari It is the responsibility of the government."
+        }
+      ],
+      "grammar": {
+        "title": "Struktur IELTS Writing Task 2: intro, thesis, topic sentence, kesimpulan",
+        "summary": "Esai band 7 punya 4 sampai 5 paragraf: pendahuluan (parafrase + thesis), 2 atau 3 paragraf isi (topic sentence + penjelasan + contoh), dan kesimpulan yang mengulang posisimu dengan kata berbeda.",
+        "explain": [
+          "**Pendahuluan (2 kalimat).** Kalimat 1 memparafrasekan soal. Kalimat 2 adalah **thesis statement**: jawaban langsung atas pertanyaan dan posisimu. Tidak perlu kalimat pembuka umum yang panjang seperti *Nowadays, in the modern world...* karena tidak menambah nilai.",
+          "**Paragraf isi.** Setiap paragraf membahas **satu ide utama**. Kalimat pertamanya adalah **topic sentence** yang merangkum ide itu. Lalu jelaskan (*This is because...*), beri contoh (*For example...*), dan tunjukkan dampaknya (*As a result...*). Pola ini sering disingkat **PEEL**: Point, Explain, Example, Link.",
+          "**Kesimpulan (1 sampai 2 kalimat).** Ulangi posisimu dan rangkum alasan utama dengan kata-kata berbeda. **Jangan** memasukkan ide atau contoh baru. Posisi di kesimpulan harus sama dengan thesis di pendahuluan; kalau berbeda, skor Task Response turun.",
+          "**Jawab semua bagian soal.** Kalau soal bertanya *Why is this happening? What can be done?*, kamu wajib menjawab keduanya. Tulis **minimal 250 kata**; idealnya 260 sampai 290 kata dalam 40 menit. Sisihkan sekitar 5 menit untuk merencanakan dan 5 menit untuk mengecek kesalahan.",
+          "Perhatikan jenis soal: **opinion** (agree/disagree), **discussion** (discuss both views and give your opinion), **advantages/disadvantages**, **problem/solution**, dan **two-part question**. Struktur isinya menyesuaikan jenis soal, tapi pola intro, thesis, topic sentence, dan kesimpulan tetap sama."
+        ],
+        "table": {
+          "head": [
+            "Bagian",
+            "Isi",
+            "Contoh kalimat"
+          ],
+          "rows": [
+            [
+              "Intro 1",
+              "parafrase soal",
+              "Some people believe that the state should fund university education."
+            ],
+            [
+              "Intro 2",
+              "thesis (posisi)",
+              "I completely agree, as education benefits the whole of society."
+            ],
+            [
+              "Isi 1",
+              "topic sentence + PEEL",
+              "The main argument for free tuition is that it promotes equal opportunity."
+            ],
+            [
+              "Isi 2",
+              "topic sentence + PEEL",
+              "Furthermore, a better-educated workforce boosts the economy."
+            ],
+            [
+              "Kesimpulan",
+              "ulang posisi, tanpa ide baru",
+              "In conclusion, I firmly believe that governments should bear this cost."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Some people argue that governments should spend more on public transport than on roads.",
+            "arti": "Sebagian orang berpendapat bahwa pemerintah seharusnya lebih banyak berbelanja untuk transportasi umum daripada jalan raya."
+          },
+          {
+            "en": "This essay will argue that investing in public transport is the better long-term option.",
+            "arti": "Esai ini akan berargumen bahwa berinvestasi di transportasi umum adalah pilihan jangka panjang yang lebih baik."
+          },
+          {
+            "en": "The main advantage of public transport is that it reduces traffic congestion.",
+            "arti": "Kelebihan utama transportasi umum adalah mengurangi kemacetan lalu lintas."
+          },
+          {
+            "en": "For example, since the MRT opened in Jakarta, many commuters have stopped driving to work.",
+            "arti": "Sebagai contoh, sejak MRT dibuka di Jakarta, banyak komuter berhenti menyetir ke kantor."
+          },
+          {
+            "en": "As a result, fewer cars are on the road during peak hours.",
+            "arti": "Akibatnya, lebih sedikit mobil di jalan pada jam sibuk."
+          },
+          {
+            "en": "In conclusion, I firmly believe that public transport deserves a larger share of funding.",
+            "arti": "Kesimpulannya, saya sangat yakin transportasi umum layak mendapat porsi dana yang lebih besar."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Nowadays, in this modern era, technology is developing very fast and many things change.",
+            "right": "Some people believe that the government should fund all university education.",
+            "note": "Pembuka umum yang panjang tidak menjawab soal. Langsung parafrasekan soalnya."
+          },
+          {
+            "wrong": "In conclusion, another reason is that taxes are too high.",
+            "right": "In conclusion, I believe that the benefits of free tuition outweigh the costs.",
+            "note": "Kesimpulan tidak boleh berisi alasan baru. Rangkum posisi dan alasan yang sudah dibahas."
+          },
+          {
+            "wrong": "Firstly, there are many advantages and disadvantages about this topic.",
+            "right": "The main advantage of free tuition is that it gives everyone an equal chance.",
+            "note": "Topic sentence harus menyatakan satu ide yang spesifik, bukan kalimat yang terlalu umum."
+          },
+          {
+            "wrong": "I agree and disagree with this statement.",
+            "right": "I partly agree with this statement.",
+            "note": "Posisi yang terdengar bingung merugikan Task Response. Pakai partly agree, lalu jelaskan batasnya."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Which sentence is the best thesis statement?",
+            "options": [
+              "Nowadays, the economy is a very important topic.",
+              "I completely agree that governments should invest more in public transport.",
+              "There are many opinions about public transport."
+            ],
+            "answer": 1,
+            "explain": "Thesis statement harus menjawab soal dan menunjukkan posisimu dengan jelas."
+          },
+          {
+            "type": "choice",
+            "q": "What should NOT appear in the conclusion?",
+            "options": [
+              "A summary of your main reasons",
+              "A restatement of your opinion",
+              "A new example that you have not mentioned"
+            ],
+            "answer": 2,
+            "explain": "Kesimpulan hanya merangkum. Contoh atau ide baru seharusnya ada di paragraf isi."
+          },
+          {
+            "type": "choice",
+            "q": "Which is the best topic sentence for a body paragraph?",
+            "options": [
+              "The main benefit of free healthcare is that it protects low-income families.",
+              "There are many things to say about healthcare.",
+              "Healthcare, for example, in Australia."
+            ],
+            "answer": 0,
+            "explain": "Topic sentence yang baik menyatakan satu ide yang spesifik dan bisa dikembangkan."
+          },
+          {
+            "type": "fill",
+            "q": "In my view, the benefits of the policy ___ the drawbacks. (lebih besar daripada)",
+            "answer": [
+              "outweigh"
+            ],
+            "explain": "The benefits outweigh the drawbacks: manfaatnya lebih besar daripada kekurangannya."
+          },
+          {
+            "type": "fill",
+            "q": "The government should ___ more funds to public hospitals. (mengalokasikan)",
+            "answer": [
+              "allocate"
+            ],
+            "explain": "Kolokasi allocate funds to: mengalokasikan dana untuk."
+          },
+          {
+            "type": "fill",
+            "q": "Who should ___ the cost of higher education? (menanggung)",
+            "answer": [
+              "bear"
+            ],
+            "explain": "Kolokasi bear the cost: menanggung biaya."
+          },
+          {
+            "type": "order",
+            "words": [
+              "education",
+              "essay",
+              "that",
+              "will",
+              "argue",
+              "This",
+              "be",
+              "free.",
+              "should"
+            ],
+            "answer": "This essay will argue that education should be free.",
+            "explain": "Pola thesis: This essay will argue that + posisi."
+          },
+          {
+            "type": "order",
+            "words": [
+              "public",
+              "fund",
+              "is",
+              "reason",
+              "for",
+              "services.",
+              "that",
+              "taxes",
+              "this",
+              "main",
+              "The"
+            ],
+            "answer": "The main reason for this is that taxes fund public services.",
+            "explain": "Kalimat penjelas setelah topic sentence: The main reason for this is that..."
+          },
+          {
+            "type": "fix",
+            "q": "In conclusion, I agree and disagree with this statement.",
+            "answer": [
+              "In conclusion, I partly agree with this statement."
+            ],
+            "explain": "Gunakan partly agree supaya posisimu jelas."
+          },
+          {
+            "type": "fix",
+            "q": "The government should invest more money for infrastructure.",
+            "answer": [
+              "The government should invest more money in infrastructure."
+            ],
+            "explain": "Invest something in something, bukan invest for."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Esai ini akan berargumen bahwa pemerintah seharusnya mendanai pendidikan universitas.",
+            "en": "This essay will argue that governments should fund university education."
+          },
+          {
+            "arti": "Kelebihan utama kebijakan ini adalah mengurangi ketimpangan pendapatan.",
+            "en": "The main advantage of this policy is that it reduces income inequality."
+          },
+          {
+            "arti": "Alasan utamanya adalah pajak membiayai layanan publik.",
+            "en": "The main reason for this is that taxes fund public services."
+          },
+          {
+            "arti": "Akibatnya, keluarga berpenghasilan rendah bisa mengakses layanan kesehatan yang lebih baik.",
+            "en": "As a result, low-income families can access better healthcare."
+          },
+          {
+            "arti": "Pemerintah harus memprioritaskan infrastruktur jangka panjang.",
+            "en": "The government must prioritise long-term infrastructure."
+          },
+          {
+            "arti": "Biaya hidup di Sydney menjadi beban berat bagi pelajar internasional.",
+            "en": "The cost of living in Sydney is a heavy burden on international students."
+          },
+          {
+            "arti": "Kesimpulannya, saya yakin manfaatnya lebih besar daripada kekurangannya.",
+            "en": "In conclusion, I believe that the benefits outweigh the drawbacks."
+          },
+          {
+            "arti": "Pihak yang menentang pandangan ini berpendapat bahwa pajak akan naik.",
+            "en": "Opponents of this view argue that taxes would rise."
+          }
+        ]
+      },
+      "tip": "Sebelum menulis, habiskan 5 menit untuk rencana: tulis thesis dan dua topic sentence dulu. Kalau ketiganya sudah jelas dan menjawab semua bagian soal, separuh skor Task Response dan Coherence sudah aman."
+    },
+    {
+      "id": "l5u09",
+      "title": "Urbanisasi & Transportasi",
+      "titleEn": "Urbanisation & Transport",
+      "goal": "Bisa menulis IELTS Writing Task 1 untuk diagram proses, peta, dan perbandingan data, serta membahas urbanisasi dan transportasi kota.",
+      "vocab": [
+        {
+          "en": "urbanisation",
+          "arti": "urbanisasi",
+          "ex": "Rapid urbanisation has put pressure on housing in Jakarta.",
+          "exArti": "Urbanisasi yang cepat menekan ketersediaan perumahan di Jakarta.",
+          "pos": "n"
+        },
+        {
+          "en": "urban sprawl",
+          "arti": "perluasan kota yang tidak terkendali",
+          "ex": "Urban sprawl means many people in Melbourne commute for over an hour.",
+          "exArti": "Perluasan kota yang tidak terkendali membuat banyak orang di Melbourne menempuh perjalanan lebih dari satu jam.",
+          "pos": "n"
+        },
+        {
+          "en": "traffic congestion",
+          "arti": "kemacetan lalu lintas",
+          "ex": "Traffic congestion costs the economy billions of dollars every year.",
+          "exArti": "Kemacetan lalu lintas merugikan ekonomi miliaran dolar setiap tahun.",
+          "pos": "n"
+        },
+        {
+          "en": "commuter",
+          "arti": "komuter, penglaju",
+          "ex": "Thousands of commuters travel into Sydney by train every morning.",
+          "exArti": "Ribuan komuter masuk ke Sydney dengan kereta setiap pagi.",
+          "pos": "n"
+        },
+        {
+          "en": "the outskirts",
+          "arti": "pinggiran kota",
+          "ex": "Housing is cheaper on the outskirts of Brisbane.",
+          "exArti": "Rumah lebih murah di pinggiran Brisbane.",
+          "pos": "n"
+        },
+        {
+          "en": "residential area",
+          "arti": "kawasan perumahan",
+          "ex": "The farmland was converted into a residential area.",
+          "exArti": "Lahan pertanian itu diubah menjadi kawasan perumahan.",
+          "pos": "n"
+        },
+        {
+          "en": "pedestrianised",
+          "arti": "dijadikan khusus pejalan kaki",
+          "ex": "The main street was pedestrianised in 2015.",
+          "exArti": "Jalan utama itu dijadikan khusus pejalan kaki pada 2015.",
+          "pos": "adj"
+        },
+        {
+          "en": "be replaced by",
+          "arti": "digantikan oleh",
+          "ex": "The old factory was replaced by a shopping centre.",
+          "exArti": "Pabrik lama itu digantikan oleh pusat perbelanjaan.",
+          "pos": "phr"
+        },
+        {
+          "en": "be demolished",
+          "arti": "dirobohkan",
+          "ex": "Several houses were demolished to make way for a new road.",
+          "exArti": "Beberapa rumah dirobohkan untuk memberi jalan bagi jalan raya baru.",
+          "pos": "phr"
+        },
+        {
+          "en": "be constructed",
+          "arti": "dibangun",
+          "ex": "A new bridge was constructed across the river.",
+          "exArti": "Sebuah jembatan baru dibangun melintasi sungai.",
+          "pos": "phr"
+        },
+        {
+          "en": "be converted into",
+          "arti": "diubah menjadi",
+          "ex": "The warehouse has been converted into apartments.",
+          "exArti": "Gudang itu telah diubah menjadi apartemen.",
+          "pos": "phr"
+        },
+        {
+          "en": "expand",
+          "arti": "meluas, memperluas",
+          "ex": "The town expanded significantly towards the east.",
+          "exArti": "Kota kecil itu meluas secara signifikan ke arah timur.",
+          "pos": "v"
+        },
+        {
+          "en": "stage",
+          "arti": "tahap",
+          "ex": "The process consists of six stages.",
+          "exArti": "Proses itu terdiri dari enam tahap.",
+          "pos": "n"
+        },
+        {
+          "en": "subsequently",
+          "arti": "selanjutnya, sesudahnya",
+          "ex": "The cans are cleaned and subsequently melted down.",
+          "exArti": "Kaleng-kaleng itu dibersihkan dan sesudahnya dilebur.",
+          "pos": "adv"
+        },
+        {
+          "en": "once",
+          "arti": "begitu, setelah",
+          "ex": "Once the bricks are dry, they are fired in a kiln.",
+          "exArti": "Begitu batu bata kering, batu bata itu dibakar di tungku.",
+          "pos": "conj"
+        },
+        {
+          "en": "the former / the latter",
+          "arti": "yang pertama / yang terakhir disebut",
+          "ex": "Trains and buses are popular, but the former are faster.",
+          "exArti": "Kereta dan bus sama-sama populer, tetapi yang pertama lebih cepat.",
+          "pos": "phr"
+        },
+        {
+          "en": "account for",
+          "arti": "mencakup, menyumbang (porsi)",
+          "ex": "Cars accounted for 70% of all journeys in 2020.",
+          "exArti": "Mobil menyumbang 70% dari seluruh perjalanan pada 2020.",
+          "pos": "v"
+        },
+        {
+          "en": "respectively",
+          "arti": "secara berurutan, masing-masing",
+          "ex": "Buses and trams carried 20% and 15% of passengers respectively.",
+          "exArti": "Bus dan trem masing-masing mengangkut 20% dan 15% penumpang.",
+          "pos": "adv"
+        },
+        {
+          "en": "in contrast",
+          "arti": "sebaliknya",
+          "ex": "In contrast, the number of cyclists doubled.",
+          "exArti": "Sebaliknya, jumlah pesepeda naik dua kali lipat.",
+          "pos": "phr"
+        },
+        {
+          "en": "twice as many",
+          "arti": "dua kali lebih banyak",
+          "ex": "Twice as many people used trains in Sydney as in Perth.",
+          "exArti": "Pengguna kereta di Sydney dua kali lebih banyak daripada di Perth.",
+          "pos": "phr"
+        },
+        {
+          "en": "infrastructure investment",
+          "arti": "investasi infrastruktur",
+          "ex": "Infrastructure investment is needed to support population growth.",
+          "exArti": "Investasi infrastruktur dibutuhkan untuk mendukung pertumbuhan penduduk.",
+          "pos": "n"
+        },
+        {
+          "en": "overcrowding",
+          "arti": "kepadatan berlebih",
+          "ex": "Overcrowding on trains is common during peak hour.",
+          "exArti": "Kepadatan berlebih di kereta sering terjadi pada jam sibuk.",
+          "pos": "n"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "The diagram illustrates how...",
+          "arti": "Diagram tersebut menggambarkan bagaimana...",
+          "note": "Kalimat pembuka standar untuk process diagram. Jangan menyalin judul soal; parafrasekan."
+        },
+        {
+          "en": "The maps show the changes that have taken place in... between... and...",
+          "arti": "Peta tersebut menunjukkan perubahan yang terjadi di... antara... dan...",
+          "note": "Kalimat pembuka untuk soal peta."
+        },
+        {
+          "en": "Overall, the process consists of... stages, beginning with... and ending with...",
+          "arti": "Secara keseluruhan, proses ini terdiri dari... tahap, dimulai dengan... dan diakhiri dengan...",
+          "note": "Overview untuk diagram proses. Overview wajib ada kalau ingin band 7."
+        },
+        {
+          "en": "Overall, the most noticeable change is...",
+          "arti": "Secara keseluruhan, perubahan paling mencolok adalah...",
+          "note": "Overview untuk soal peta. Sebutkan dua perubahan besar, tanpa angka detail."
+        },
+        {
+          "en": "At the first stage, ...",
+          "arti": "Pada tahap pertama, ...",
+          "note": "Penanda urutan. Variasikan dengan Next, After that, Following this, Finally."
+        },
+        {
+          "en": "Following this, ...",
+          "arti": "Setelah itu, ...",
+          "note": "Variasi penanda urutan yang terdengar lebih akademik daripada then."
+        },
+        {
+          "en": "To the north of..., there is...",
+          "arti": "Di sebelah utara..., ada...",
+          "note": "Penunjuk arah untuk soal peta. Ganti north dengan south, east, west sesuai peta."
+        },
+        {
+          "en": "By contrast, ...",
+          "arti": "Sebaliknya, ...",
+          "note": "Membandingkan dua data yang berlawanan arah."
+        },
+        {
+          "en": "...was considerably higher than...",
+          "arti": "...jauh lebih tinggi daripada...",
+          "note": "Perbandingan dengan penguat. Variasi: slightly, significantly, marginally."
+        },
+        {
+          "en": "Honestly, the traffic in Jakarta is a nightmare.",
+          "arti": "Jujur, lalu lintas di Jakarta itu mimpi buruk.",
+          "note": "Ungkapan natural untuk Speaking Part 1 tentang transportasi."
+        },
+        {
+          "en": "I'd rather take the train than drive.",
+          "arti": "Saya lebih memilih naik kereta daripada menyetir.",
+          "note": "Menyatakan preferensi di Speaking. Setelah would rather pakai verb dasar."
+        }
+      ],
+      "grammar": {
+        "title": "Writing Task 1: diagram proses, peta, dan membandingkan data",
+        "summary": "Diagram proses ditulis dengan pasif present simple dan penanda urutan; peta dengan pasif present perfect/past simple dan arah mata angin; perbandingan data dengan comparatives, while/whereas, dan respectively. Selalu sertakan overview.",
+        "explain": [
+          "**Struktur Task 1 (minimal 150 kata, sekitar 20 menit):** pendahuluan satu kalimat (parafrase soal), **overview** dua kalimat yang merangkum hal paling penting tanpa angka detail, lalu dua paragraf detail. Tanpa overview yang jelas, skor Task Achievement sulit naik ke 7.",
+          "**Diagram proses** hampir selalu memakai **pasif present simple** karena fokusnya pada apa yang terjadi, bukan siapa pelakunya: *The cans* **are collected** *and* **taken** *to a factory.* Pakai penanda urutan: *First, Next, After that, Following this, Once..., Finally*. Untuk proses alam (siklus air, siklus hidup), pakai aktif: *The larvae* **hatch** *after ten days.*",
+          "**Peta** membandingkan dua waktu. Pakai **past simple pasif** untuk perubahan di masa lalu (*A school* **was built** *in 1990*) dan **present perfect pasif** jika membandingkan dulu dengan sekarang (*The forest* **has been cleared**). Kata kunci: *was replaced by, was demolished, was converted into, was extended, to the north of, next to, opposite*.",
+          "**Membandingkan data:** pakai comparatives dan superlatives (*considerably higher than, the largest proportion*), kata kontras (*while, whereas, by contrast*), pola kelipatan (*twice as many... as*), dan **respectively** untuk menghemat kata: *Buses and trams accounted for 20% and 15%* **respectively**.",
+          "Jangan beri opini atau alasan (*because people prefer trains*) di Task 1. Tugasmu hanya melaporkan apa yang terlihat. Pilih data yang penting, jangan tulis semua angka satu per satu."
+        ],
+        "table": {
+          "head": [
+            "Jenis soal",
+            "Tense utama",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "proses buatan manusia",
+              "pasif present simple",
+              "The clay is shaped and then dried."
+            ],
+            [
+              "proses alam",
+              "aktif present simple",
+              "Water evaporates and forms clouds."
+            ],
+            [
+              "peta (dua tahun lalu)",
+              "pasif past simple",
+              "The park was replaced by a car park."
+            ],
+            [
+              "peta (dulu vs sekarang)",
+              "pasif present perfect",
+              "A new road has been constructed."
+            ],
+            [
+              "perbandingan data",
+              "past / present simple + comparatives",
+              "Rail use was twice as high as bus use."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "The diagram illustrates how recycled glass bottles are processed.",
+            "arti": "Diagram tersebut menggambarkan bagaimana botol kaca daur ulang diproses."
+          },
+          {
+            "en": "First, the bottles are collected and taken to a recycling plant.",
+            "arti": "Pertama, botol-botol dikumpulkan dan dibawa ke pabrik daur ulang."
+          },
+          {
+            "en": "Once the glass has been cleaned, it is crushed and melted down.",
+            "arti": "Setelah kaca dibersihkan, kaca itu dihancurkan dan dilebur."
+          },
+          {
+            "en": "Between 2000 and 2020, the fishing village was transformed into a tourist resort.",
+            "arti": "Antara tahun 2000 dan 2020, desa nelayan itu diubah menjadi kawasan wisata."
+          },
+          {
+            "en": "The farmland to the east of the river was replaced by housing.",
+            "arti": "Lahan pertanian di sebelah timur sungai digantikan oleh perumahan."
+          },
+          {
+            "en": "Trains and buses accounted for 45% and 30% of journeys respectively.",
+            "arti": "Kereta dan bus masing-masing menyumbang 45% dan 30% perjalanan."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "The bottles collect and take to a factory.",
+            "right": "The bottles are collected and taken to a factory.",
+            "note": "Botol tidak mengumpulkan dirinya sendiri. Proses buatan manusia memakai pasif: are + V3."
+          },
+          {
+            "wrong": "The park was replaced with a car park in 2010 because people needed parking.",
+            "right": "The park was replaced by a car park in 2010.",
+            "note": "Jangan menambahkan alasan atau opini di Task 1. Laporkan perubahannya saja."
+          },
+          {
+            "wrong": "A new hospital has been built in 1995.",
+            "right": "A new hospital was built in 1995.",
+            "note": "Kalau ada tahun spesifik di masa lalu, pakai past simple, bukan present perfect."
+          },
+          {
+            "wrong": "Trains accounted 45% of journeys.",
+            "right": "Trains accounted for 45% of journeys.",
+            "note": "Account for selalu dengan for."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "After the leaves ___, they are dried in the sun.",
+            "options": [
+              "picked",
+              "are picked",
+              "are picking"
+            ],
+            "answer": 1,
+            "explain": "Proses buatan manusia memakai pasif present simple: are picked."
+          },
+          {
+            "type": "choice",
+            "q": "Between 1990 and 2020, the forest ___ to make way for houses.",
+            "options": [
+              "has cleared",
+              "was cleared",
+              "clears"
+            ],
+            "answer": 1,
+            "explain": "Rentang waktu yang sudah selesai di masa lalu, dan hutan dibersihkan oleh orang (pasif): was cleared."
+          },
+          {
+            "type": "choice",
+            "q": "Cars and buses accounted for 60% and 25% of trips ___.",
+            "options": [
+              "respectively",
+              "respectfully",
+              "relatively"
+            ],
+            "answer": 0,
+            "explain": "Respectively berarti masing-masing secara berurutan."
+          },
+          {
+            "type": "fill",
+            "q": "Once the clay ___ been shaped, it is left to dry. (has/have)",
+            "answer": [
+              "has"
+            ],
+            "explain": "The clay tunggal, jadi has been + V3."
+          },
+          {
+            "type": "fill",
+            "q": "The old factory was converted ___ luxury apartments.",
+            "answer": [
+              "into"
+            ],
+            "explain": "Kolokasi be converted into: diubah menjadi."
+          },
+          {
+            "type": "fill",
+            "q": "Rail travel was twice as popular ___ air travel.",
+            "answer": [
+              "as"
+            ],
+            "explain": "Pola twice as + adjective + as."
+          },
+          {
+            "type": "order",
+            "words": [
+              "produced.",
+              "diagram",
+              "are",
+              "illustrates",
+              "The",
+              "bricks",
+              "how"
+            ],
+            "answer": "The diagram illustrates how bricks are produced.",
+            "explain": "Kalimat pembuka process diagram: The diagram illustrates how + pasif."
+          },
+          {
+            "type": "order",
+            "words": [
+              "was",
+              "by",
+              "farmland",
+              "The",
+              "centre.",
+              "replaced",
+              "shopping",
+              "a"
+            ],
+            "answer": "The farmland was replaced by a shopping centre.",
+            "explain": "Pola peta: X was replaced by Y."
+          },
+          {
+            "type": "fix",
+            "q": "The cans collect from homes every week.",
+            "answer": [
+              "The cans are collected from homes every week."
+            ],
+            "explain": "Pakai pasif: are collected."
+          },
+          {
+            "type": "fix",
+            "q": "A new train station has been opened in 2012.",
+            "answer": [
+              "A new train station was opened in 2012."
+            ],
+            "explain": "Ada tahun spesifik (2012), jadi past simple: was opened."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Diagram tersebut menggambarkan bagaimana botol plastik didaur ulang.",
+            "en": "The diagram illustrates how plastic bottles are recycled."
+          },
+          {
+            "arti": "Pertama, botol-botol dikumpulkan dan dibawa ke pabrik.",
+            "en": "First, the bottles are collected and taken to a factory."
+          },
+          {
+            "arti": "Secara keseluruhan, proses ini terdiri dari enam tahap.",
+            "en": "Overall, the process consists of six stages."
+          },
+          {
+            "arti": "Lahan pertanian di sebelah utara kota digantikan oleh perumahan.",
+            "en": "The farmland to the north of the town was replaced by housing."
+          },
+          {
+            "arti": "Sebuah jembatan baru telah dibangun melintasi sungai.",
+            "en": "A new bridge has been constructed across the river."
+          },
+          {
+            "arti": "Mobil menyumbang hampir dua pertiga dari seluruh perjalanan.",
+            "en": "Cars accounted for almost two thirds of all journeys."
+          },
+          {
+            "arti": "Bus dan trem masing-masing mengangkut 20% dan 15% penumpang.",
+            "en": "Buses and trams carried 20% and 15% of passengers respectively."
+          },
+          {
+            "arti": "Sebaliknya, jumlah pesepeda naik dua kali lipat.",
+            "en": "By contrast, the number of cyclists doubled."
+          }
+        ]
+      },
+      "tip": "Untuk soal peta, mulai dengan menandai tiga perubahan terbesar sebelum menulis. Overview yang baik cukup menyebut arah perubahan utamanya, misalnya kota menjadi lebih modern dan lahan hijau berkurang."
+    },
+    {
+      "id": "l5u10",
+      "title": "Pengalaman & Tokoh Berpengaruh",
+      "titleEn": "Experiences & Influential People",
+      "goal": "Bisa berbicara 2 menit penuh di Speaking Part 2, mengembangkan jawaban di Part 3, dan memakai idiom secara wajar saat menceritakan pengalaman atau tokoh yang berpengaruh.",
+      "vocab": [
+        {
+          "en": "role model",
+          "arti": "panutan",
+          "ex": "My older sister has always been my role model.",
+          "exArti": "Kakak perempuan saya selalu menjadi panutan saya.",
+          "pos": "n"
+        },
+        {
+          "en": "mentor",
+          "arti": "mentor, pembimbing",
+          "ex": "My first manager became a mentor to me.",
+          "exArti": "Manajer pertama saya menjadi mentor bagi saya.",
+          "pos": "n"
+        },
+        {
+          "en": "look up to",
+          "arti": "mengagumi, menghormati",
+          "ex": "I've always looked up to my grandfather.",
+          "exArti": "Saya selalu mengagumi kakek saya.",
+          "pos": "v"
+        },
+        {
+          "en": "have a profound influence on",
+          "arti": "berpengaruh besar pada",
+          "ex": "My art teacher had a profound influence on me.",
+          "exArti": "Guru seni saya sangat berpengaruh pada diri saya.",
+          "pos": "phr"
+        },
+        {
+          "en": "down-to-earth",
+          "arti": "rendah hati, membumi",
+          "ex": "Despite his success, he is very down-to-earth.",
+          "exArti": "Meskipun sukses, dia sangat rendah hati.",
+          "pos": "adj"
+        },
+        {
+          "en": "determined",
+          "arti": "gigih, bertekad kuat",
+          "ex": "She was determined to pass the exam on her first attempt.",
+          "exArti": "Dia bertekad kuat lulus ujian pada percobaan pertama.",
+          "pos": "adj"
+        },
+        {
+          "en": "resilient",
+          "arti": "tangguh, cepat bangkit",
+          "ex": "Living alone abroad has made me more resilient.",
+          "exArti": "Tinggal sendirian di luar negeri membuat saya lebih tangguh.",
+          "pos": "adj"
+        },
+        {
+          "en": "self-made",
+          "arti": "sukses dengan usaha sendiri",
+          "ex": "He is a self-made businessman who started with nothing.",
+          "exArti": "Dia pengusaha yang sukses dengan usahanya sendiri, yang memulai dari nol.",
+          "pos": "adj"
+        },
+        {
+          "en": "overcome obstacles",
+          "arti": "mengatasi rintangan",
+          "ex": "She had to overcome many obstacles to become a doctor.",
+          "exArti": "Dia harus mengatasi banyak rintangan untuk menjadi dokter.",
+          "pos": "phr"
+        },
+        {
+          "en": "a turning point",
+          "arti": "titik balik",
+          "ex": "Moving to Bandung was a turning point in my life.",
+          "exArti": "Pindah ke Bandung adalah titik balik dalam hidup saya.",
+          "pos": "phr"
+        },
+        {
+          "en": "memorable",
+          "arti": "berkesan",
+          "ex": "Our first trip together was truly memorable.",
+          "exArti": "Perjalanan pertama kami bersama benar-benar berkesan.",
+          "pos": "adj"
+        },
+        {
+          "en": "vividly",
+          "arti": "dengan jelas (mengingat)",
+          "ex": "I vividly remember the day I got my first job.",
+          "exArti": "Saya ingat dengan jelas hari saat saya mendapat pekerjaan pertama.",
+          "pos": "adv"
+        },
+        {
+          "en": "nerve-racking",
+          "arti": "menegangkan, bikin deg-degan",
+          "ex": "My first job interview in English was nerve-racking.",
+          "exArti": "Wawancara kerja pertama saya dalam bahasa Inggris sangat menegangkan.",
+          "pos": "adj"
+        },
+        {
+          "en": "rewarding",
+          "arti": "memuaskan, sepadan",
+          "ex": "Teaching children to draw is incredibly rewarding.",
+          "exArti": "Mengajari anak-anak menggambar sangat memuaskan.",
+          "pos": "adj"
+        },
+        {
+          "en": "step out of my comfort zone",
+          "arti": "keluar dari zona nyaman",
+          "ex": "Joining the speaking club forced me to step out of my comfort zone.",
+          "exArti": "Ikut klub berbicara memaksa saya keluar dari zona nyaman.",
+          "pos": "phr"
+        },
+        {
+          "en": "broaden my horizons",
+          "arti": "memperluas wawasan",
+          "ex": "Travelling alone really broadened my horizons.",
+          "exArti": "Bepergian sendirian benar-benar memperluas wawasan saya.",
+          "pos": "phr"
+        },
+        {
+          "en": "a once-in-a-lifetime opportunity",
+          "arti": "kesempatan langka seumur hidup",
+          "ex": "Working in Australia is a once-in-a-lifetime opportunity for me.",
+          "exArti": "Bekerja di Australia adalah kesempatan langka seumur hidup bagi saya.",
+          "pos": "phr"
+        },
+        {
+          "en": "learn the hard way",
+          "arti": "belajar dari pengalaman pahit",
+          "ex": "I learnt the hard way that you should always back up your files.",
+          "exArti": "Saya belajar dari pengalaman pahit bahwa file harus selalu dicadangkan.",
+          "pos": "phr"
+        },
+        {
+          "en": "in hindsight",
+          "arti": "kalau dipikir-pikir sekarang",
+          "ex": "In hindsight, failing that test was the best thing that happened to me.",
+          "exArti": "Kalau dipikir-pikir sekarang, gagal ujian itu adalah hal terbaik yang terjadi pada saya.",
+          "pos": "phr"
+        },
+        {
+          "en": "instil",
+          "arti": "menanamkan (nilai)",
+          "ex": "My parents instilled a strong work ethic in me.",
+          "exArti": "Orang tua saya menanamkan etos kerja yang kuat dalam diri saya.",
+          "pos": "v"
+        },
+        {
+          "en": "admire",
+          "arti": "mengagumi",
+          "ex": "What I admire most about her is her patience.",
+          "exArti": "Yang paling saya kagumi darinya adalah kesabarannya.",
+          "pos": "v"
+        },
+        {
+          "en": "achievement",
+          "arti": "pencapaian",
+          "ex": "Finishing my first marathon was a huge personal achievement.",
+          "exArti": "Menyelesaikan maraton pertama saya adalah pencapaian pribadi yang besar.",
+          "pos": "n"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "I'd like to talk about...",
+          "arti": "Saya ingin bercerita tentang...",
+          "note": "Pembuka Part 2 yang langsung dan aman. Setelah itu langsung ke detail, jangan mengulang bunyi kartu soal."
+        },
+        {
+          "en": "This happened about three years ago, when...",
+          "arti": "Ini terjadi sekitar tiga tahun lalu, ketika...",
+          "note": "Memberi latar waktu di awal cerita Part 2. Lanjutkan dengan past tenses yang konsisten."
+        },
+        {
+          "en": "What made it so special was...",
+          "arti": "Yang membuatnya begitu istimewa adalah...",
+          "note": "Cleft sentence untuk bagian explain why di kartu soal. Terdengar natural dan menunjukkan range."
+        },
+        {
+          "en": "Looking back, I realise that...",
+          "arti": "Kalau melihat ke belakang, saya sadar bahwa...",
+          "note": "Penutup Part 2 yang bagus: refleksi singkat sebelum waktu habis."
+        },
+        {
+          "en": "That's a really interesting question.",
+          "arti": "Itu pertanyaan yang sangat menarik.",
+          "note": "Memberi waktu berpikir di Part 3. Pakai sesekali saja, jangan di setiap pertanyaan."
+        },
+        {
+          "en": "I've never really thought about it, but I suppose...",
+          "arti": "Saya belum pernah benar-benar memikirkannya, tapi sepertinya...",
+          "note": "Jujur dan natural ketika pertanyaannya sulit. Langsung lanjutkan dengan jawaban."
+        },
+        {
+          "en": "Let me give you an example.",
+          "arti": "Saya beri contoh.",
+          "note": "Cara termudah memperpanjang jawaban Part 3 dengan isi yang relevan."
+        },
+        {
+          "en": "It depends on...",
+          "arti": "Itu tergantung pada...",
+          "note": "Jawaban Part 3 yang matang. Ingat: depend on, bukan depend of."
+        },
+        {
+          "en": "The thing is, ...",
+          "arti": "Masalahnya, ...",
+          "note": "Penanda informal untuk menjelaskan inti alasanmu. Cocok di Speaking, jangan di Writing."
+        },
+        {
+          "en": "Off the top of my head, ...",
+          "arti": "Yang terpikir langsung oleh saya, ...",
+          "note": "Idiom natural ketika menjawab spontan tanpa persiapan."
+        },
+        {
+          "en": "If I had to pick one, I'd say...",
+          "arti": "Kalau harus memilih satu, saya akan bilang...",
+          "note": "Menjawab pertanyaan pilihan dengan tegas sambil terdengar santai."
+        }
+      ],
+      "grammar": {
+        "title": "Speaking Part 2 & 3: mengembangkan jawaban dan memakai idiom secara wajar",
+        "summary": "Di Part 2, bicara 2 menit dengan alur cerita yang jelas (latar, kejadian, perasaan, refleksi). Di Part 3, kembangkan setiap jawaban dengan pola Jawab, Alasan, Contoh, Perbandingan. Pakai idiom hanya jika benar-benar cocok konteksnya.",
+        "explain": [
+          "**Part 2:** kamu mendapat kartu soal, 1 menit persiapan, lalu bicara **1 sampai 2 menit**. Saat persiapan, jangan menulis kalimat; tulis 4 sampai 6 kata kunci saja, satu untuk tiap poin di kartu. Target bicara sampai examiner menghentikanmu, karena berhenti di menit pertama menurunkan skor Fluency.",
+          "Alur Part 2 yang mudah diingat: **latar** (kapan, di mana, siapa), **kejadian** (apa yang terjadi, pakai narrative tenses), **perasaan** (bagaimana rasanya), dan **refleksi** (*Looking back...*). Kalau bercerita tentang orang, tambahkan **ciri-ciri** dan **contoh tindakan** yang menunjukkan ciri itu.",
+          "**Part 3:** pertanyaannya abstrak dan umum (masyarakat, generasi, masa depan). Jawaban ideal sekitar 3 sampai 5 kalimat. Pola **A-R-E-C**: **A**nswer langsung, **R**eason (*because..., the main reason is...*), **E**xample (*For instance, in Indonesia...*), **C**ompare atau **C**onsequence (*whereas in Australia...*, *which means...*).",
+          "**Idiom:** deskriptor band 7 menyebut *uses less common lexical items*, termasuk idiom, **dengan kesadaran gaya dan kolokasi**. Artinya, idiom harus tepat konteks dan tidak dipaksakan. *It was a piece of cake* untuk ujian yang mudah itu wajar; *It's raining cats and dogs* terdengar kuno dan dihafal. Lebih baik memakai kolokasi alami (*a turning point, broaden my horizons*) daripada idiom yang aneh.",
+          "Saat bercerita, jaga **tense tetap konsisten**: past simple untuk urutan kejadian, past continuous untuk latar, past perfect untuk kejadian yang lebih dulu, dan present untuk refleksi saat ini. Kesalahan tense paling sering menurunkan skor Grammar penutur Indonesia di Part 2."
+        ],
+        "table": {
+          "head": [
+            "Langkah",
+            "Fungsi",
+            "Contoh"
+          ],
+          "rows": [
+            [
+              "Answer",
+              "jawab langsung",
+              "I think young people today have more role models than before."
+            ],
+            [
+              "Reason",
+              "beri alasan",
+              "The main reason is that social media gives them access to anyone."
+            ],
+            [
+              "Example",
+              "beri contoh",
+              "For instance, my cousin follows a calisthenics coach from Brazil."
+            ],
+            [
+              "Compare / Consequence",
+              "bandingkan atau tunjukkan akibat",
+              "Whereas my parents only had teachers and family to look up to."
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "I'd like to talk about my old art teacher, who had a profound influence on me.",
+            "arti": "Saya ingin bercerita tentang guru seni saya dulu, yang sangat berpengaruh pada diri saya."
+          },
+          {
+            "en": "This happened about three years ago, when I was preparing for my first exhibition.",
+            "arti": "Ini terjadi sekitar tiga tahun lalu, ketika saya sedang mempersiapkan pameran pertama saya."
+          },
+          {
+            "en": "What made her so special was that she never gave up on any of her students.",
+            "arti": "Yang membuatnya begitu istimewa adalah dia tidak pernah menyerah pada satu pun muridnya."
+          },
+          {
+            "en": "Looking back, I realise that she taught me to be patient with myself.",
+            "arti": "Kalau melihat ke belakang, saya sadar bahwa dia mengajari saya untuk sabar terhadap diri sendiri."
+          },
+          {
+            "en": "It depends on the person, but generally I'd say celebrities are not good role models.",
+            "arti": "Tergantung orangnya, tapi secara umum saya rasa selebritas bukan panutan yang baik."
+          },
+          {
+            "en": "In hindsight, moving away from home was a turning point that made me more resilient.",
+            "arti": "Kalau dipikir-pikir sekarang, pindah dari rumah adalah titik balik yang membuat saya lebih tangguh."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Yes, I think so.",
+            "right": "Yes, I think so, mainly because... For example...",
+            "note": "Jawaban Part 3 yang terlalu pendek tidak memperlihatkan kemampuanmu. Selalu tambahkan alasan dan contoh."
+          },
+          {
+            "wrong": "It depends of the situation.",
+            "right": "It depends on the situation.",
+            "note": "Depend selalu dengan on. Ini kesalahan klasik penutur Indonesia."
+          },
+          {
+            "wrong": "When I arrive at the airport, I feel very nervous because I never fly before.",
+            "right": "When I arrived at the airport, I felt very nervous because I had never flown before.",
+            "note": "Cerita masa lalu memakai past simple, dan kejadian yang lebih dulu memakai past perfect."
+          },
+          {
+            "wrong": "My teacher was a piece of cake.",
+            "right": "My teacher's classes were a piece of cake.",
+            "note": "Idiom harus cocok maknanya. A piece of cake berarti mudah, jadi dipakai untuk tugas atau ujian, bukan orang."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "Which Part 3 answer is the best developed?",
+            "options": [
+              "Yes, definitely.",
+              "Yes, because they are famous.",
+              "Yes, mainly because they are visible every day online. For example, many teenagers copy influencers' lifestyles."
+            ],
+            "answer": 2,
+            "explain": "Jawaban ketiga punya jawaban, alasan, dan contoh (pola A-R-E-C)."
+          },
+          {
+            "type": "choice",
+            "q": "When I ___ to Sydney, I didn't know anyone.",
+            "options": [
+              "first move",
+              "first moved",
+              "have first moved"
+            ],
+            "answer": 1,
+            "explain": "Kejadian selesai di masa lalu dalam cerita, jadi past simple: first moved."
+          },
+          {
+            "type": "choice",
+            "q": "Which idiom fits best? 'Moving abroad really ___.'",
+            "options": [
+              "broadened my horizons",
+              "rained cats and dogs",
+              "was a piece of cake for my family"
+            ],
+            "answer": 0,
+            "explain": "Broaden my horizons cocok untuk pengalaman yang memperluas wawasan."
+          },
+          {
+            "type": "fill",
+            "q": "I had never ___ (speak) English in public before that day.",
+            "answer": [
+              "spoken"
+            ],
+            "explain": "Past perfect: had + V3 (spoken)."
+          },
+          {
+            "type": "fill",
+            "q": "It depends ___ how much support people get from their families.",
+            "answer": [
+              "on"
+            ],
+            "explain": "Depend on, bukan depend of."
+          },
+          {
+            "type": "fill",
+            "q": "I've always looked up ___ my grandmother because she raised six children alone.",
+            "answer": [
+              "to"
+            ],
+            "explain": "Phrasal verb look up to someone: mengagumi seseorang."
+          },
+          {
+            "type": "order",
+            "words": [
+              "changed",
+              "my",
+              "I",
+              "Looking",
+              "realise",
+              "life.",
+              "that",
+              "back,",
+              "she"
+            ],
+            "answer": "Looking back, I realise that she changed my life.",
+            "explain": "Penutup refleksi Part 2: Looking back, I realise that..."
+          },
+          {
+            "type": "order",
+            "words": [
+              "people",
+              "special",
+              "so",
+              "I",
+              "What",
+              "it",
+              "made",
+              "met.",
+              "was",
+              "the"
+            ],
+            "answer": "What made it so special was the people I met.",
+            "explain": "Cleft sentence: What made it so special was + fokus."
+          },
+          {
+            "type": "fix",
+            "q": "When I was a child, my father always tell me to work hard.",
+            "answer": [
+              "When I was a child, my father always told me to work hard.",
+              "When I was a child, my father always used to tell me to work hard.",
+              "When I was a child, my father would always tell me to work hard."
+            ],
+            "explain": "Kebiasaan di masa lalu memakai past simple (told), atau used to / would + verb dasar."
+          },
+          {
+            "type": "fix",
+            "q": "She had a profound influence to me.",
+            "answer": [
+              "She had a profound influence on me."
+            ],
+            "explain": "Have an influence on someone, bukan influence to."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Saya ingin bercerita tentang guru seni saya, yang sangat berpengaruh pada diri saya.",
+            "en": "I'd like to talk about my art teacher, who had a profound influence on me."
+          },
+          {
+            "arti": "Ini terjadi sekitar tiga tahun lalu, ketika saya baru mulai bekerja.",
+            "en": "This happened about three years ago, when I had just started working."
+          },
+          {
+            "arti": "Yang paling saya kagumi darinya adalah dia tidak pernah menyerah.",
+            "en": "What I admire most about her is that she never gives up."
+          },
+          {
+            "arti": "Pindah ke kota lain adalah titik balik dalam hidup saya.",
+            "en": "Moving to another city was a turning point in my life."
+          },
+          {
+            "arti": "Bepergian sendirian memaksa saya keluar dari zona nyaman.",
+            "en": "Travelling alone forced me to step out of my comfort zone."
+          },
+          {
+            "arti": "Tergantung orangnya, tapi secara umum saya rasa itu ide yang bagus.",
+            "en": "It depends on the person, but generally I think it's a good idea."
+          },
+          {
+            "arti": "Saya belajar dari pengalaman pahit bahwa persiapan itu penting.",
+            "en": "I learnt the hard way that preparation is important."
+          },
+          {
+            "arti": "Kalau melihat ke belakang, saya sadar bahwa pengalaman itu membuat saya lebih tangguh.",
+            "en": "Looking back, I realise that the experience made me more resilient."
+          }
+        ]
+      },
+      "tip": "Latih Part 2 dengan timer: 1 menit menulis kata kunci, lalu bicara dan rekam selama 2 menit. Dengarkan ulang dan catat setiap kesalahan tense. Minta Lila menyalakan timer dan memberi tanda saat 2 menit habis."
+    },
+    {
+      "id": "l5u11",
+      "title": "Pekerjaan & Migrasi",
+      "titleEn": "Work & Migration",
+      "goal": "Bisa memakai kolokasi yang presisi dan kosakata yang jarang dipakai (less common lexis) untuk membahas pekerjaan, migrasi, dan kehidupan sebagai pekerja asing.",
+      "vocab": [
+        {
+          "en": "skilled migrant",
+          "arti": "migran terampil",
+          "ex": "Australia relies on skilled migrants to fill labour shortages.",
+          "exArti": "Australia mengandalkan migran terampil untuk mengisi kekurangan tenaga kerja.",
+          "pos": "n"
+        },
+        {
+          "en": "a labour shortage",
+          "arti": "kekurangan tenaga kerja",
+          "ex": "There is a severe labour shortage in aged care.",
+          "exArti": "Ada kekurangan tenaga kerja yang parah di bidang perawatan lansia.",
+          "pos": "phr"
+        },
+        {
+          "en": "brain drain",
+          "arti": "hilangnya tenaga ahli ke luar negeri",
+          "ex": "Brain drain is a serious concern for developing countries.",
+          "exArti": "Hilangnya tenaga ahli ke luar negeri adalah kekhawatiran serius bagi negara berkembang.",
+          "pos": "n"
+        },
+        {
+          "en": "remittances",
+          "arti": "kiriman uang ke kampung halaman",
+          "ex": "Remittances from overseas workers support millions of Indonesian families.",
+          "exArti": "Kiriman uang dari pekerja di luar negeri menghidupi jutaan keluarga Indonesia.",
+          "pos": "n"
+        },
+        {
+          "en": "work permit",
+          "arti": "izin kerja",
+          "ex": "You need a valid work permit before you start the job.",
+          "exArti": "Kamu butuh izin kerja yang sah sebelum mulai bekerja.",
+          "pos": "n"
+        },
+        {
+          "en": "permanent residency",
+          "arti": "izin tinggal tetap",
+          "ex": "Many international students hope to gain permanent residency.",
+          "exArti": "Banyak pelajar internasional berharap mendapat izin tinggal tetap.",
+          "pos": "n"
+        },
+        {
+          "en": "integrate into",
+          "arti": "berbaur dengan, menyatu dengan",
+          "ex": "Learning the language helps migrants integrate into the community.",
+          "exArti": "Mempelajari bahasa membantu migran berbaur dengan masyarakat.",
+          "pos": "v"
+        },
+        {
+          "en": "culture shock",
+          "arti": "gegar budaya",
+          "ex": "I experienced mild culture shock during my first month in Perth.",
+          "exArti": "Saya mengalami gegar budaya ringan di bulan pertama di Perth.",
+          "pos": "n"
+        },
+        {
+          "en": "homesick",
+          "arti": "rindu kampung halaman",
+          "ex": "I always get homesick during Eid, when my family gets together.",
+          "exArti": "Saya selalu rindu kampung halaman saat Lebaran, ketika keluarga saya berkumpul.",
+          "pos": "adj"
+        },
+        {
+          "en": "pursue a career in",
+          "arti": "meniti karier di",
+          "ex": "Dimas wants to pursue a career in civil engineering.",
+          "exArti": "Dimas ingin meniti karier di bidang teknik sipil.",
+          "pos": "phr"
+        },
+        {
+          "en": "gain valuable experience",
+          "arti": "mendapat pengalaman berharga",
+          "ex": "Working abroad allows young people to gain valuable experience.",
+          "exArti": "Bekerja di luar negeri memungkinkan anak muda mendapat pengalaman berharga.",
+          "pos": "phr"
+        },
+        {
+          "en": "job security",
+          "arti": "jaminan kerja",
+          "ex": "Casual workers often have little job security.",
+          "exArti": "Pekerja lepas sering kali hampir tidak punya jaminan kerja.",
+          "pos": "n"
+        },
+        {
+          "en": "work-life balance",
+          "arti": "keseimbangan kerja dan hidup",
+          "ex": "Australians tend to value work-life balance highly.",
+          "exArti": "Orang Australia cenderung sangat menghargai keseimbangan kerja dan hidup.",
+          "pos": "n"
+        },
+        {
+          "en": "highly qualified",
+          "arti": "berkualifikasi tinggi",
+          "ex": "Some highly qualified migrants end up driving taxis.",
+          "exArti": "Sebagian migran berkualifikasi tinggi akhirnya menjadi sopir taksi.",
+          "pos": "adj"
+        },
+        {
+          "en": "overqualified",
+          "arti": "kualifikasinya terlalu tinggi",
+          "ex": "He was told he was overqualified for the position.",
+          "exArti": "Dia diberi tahu bahwa kualifikasinya terlalu tinggi untuk posisi itu.",
+          "pos": "adj"
+        },
+        {
+          "en": "exploitation",
+          "arti": "eksploitasi",
+          "ex": "Migrant workers are sometimes vulnerable to exploitation.",
+          "exArti": "Pekerja migran terkadang rentan terhadap eksploitasi.",
+          "pos": "n"
+        },
+        {
+          "en": "lucrative",
+          "arti": "menguntungkan, bergaji besar",
+          "ex": "Mining jobs in Western Australia can be very lucrative.",
+          "exArti": "Pekerjaan tambang di Australia Barat bisa sangat menguntungkan.",
+          "pos": "adj"
+        },
+        {
+          "en": "menial",
+          "arti": "kasar, rendahan (pekerjaan)",
+          "ex": "Many new arrivals have to start with menial jobs.",
+          "exArti": "Banyak pendatang baru harus memulai dengan pekerjaan kasar.",
+          "pos": "adj"
+        },
+        {
+          "en": "a steep learning curve",
+          "arti": "proses belajar yang berat dan cepat",
+          "ex": "My first month at the company was a steep learning curve.",
+          "exArti": "Bulan pertama saya di perusahaan itu penuh proses belajar yang berat.",
+          "pos": "phr"
+        },
+        {
+          "en": "widen the gap",
+          "arti": "memperlebar kesenjangan",
+          "ex": "Automation may widen the gap between skilled and unskilled workers.",
+          "exArti": "Otomasi bisa memperlebar kesenjangan antara pekerja terampil dan tidak terampil.",
+          "pos": "phr"
+        },
+        {
+          "en": "deeply rooted",
+          "arti": "mengakar kuat",
+          "ex": "Respect for elders is deeply rooted in Indonesian culture.",
+          "exArti": "Rasa hormat kepada orang tua mengakar kuat dalam budaya Indonesia.",
+          "pos": "adj"
+        },
+        {
+          "en": "acutely aware",
+          "arti": "sangat sadar",
+          "ex": "I am acutely aware that my accent sometimes causes confusion.",
+          "exArti": "Saya sangat sadar bahwa aksen saya terkadang membuat orang bingung.",
+          "pos": "phr"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "This is particularly evident in...",
+          "arti": "Hal ini terutama terlihat jelas di...",
+          "note": "Memperkenalkan contoh spesifik di esai dengan kolokasi yang presisi."
+        },
+        {
+          "en": "...plays a pivotal role in...",
+          "arti": "...memegang peran penting dalam...",
+          "note": "Variasi band 7 untuk plays an important role. Jangan dipakai berulang."
+        },
+        {
+          "en": "There is a growing tendency for...",
+          "arti": "Ada kecenderungan yang makin besar bagi...",
+          "note": "Menggambarkan tren sosial dengan nada akademik."
+        },
+        {
+          "en": "...has both merits and drawbacks.",
+          "arti": "...memiliki kelebihan dan kekurangan.",
+          "note": "Variasi akademik dari advantages and disadvantages."
+        },
+        {
+          "en": "...is a matter of considerable debate.",
+          "arti": "...masih menjadi bahan perdebatan besar.",
+          "note": "Pembuka esai untuk isu yang kontroversial."
+        },
+        {
+          "en": "From an economic standpoint, ...",
+          "arti": "Dari sudut pandang ekonomi, ...",
+          "note": "Menunjukkan kamu menganalisis dari beberapa sisi. Variasi: from a social perspective."
+        },
+        {
+          "en": "It is no exaggeration to say that...",
+          "arti": "Tidak berlebihan untuk mengatakan bahwa...",
+          "note": "Penekanan yang kuat. Pakai satu kali saja untuk poin terpenting."
+        },
+        {
+          "en": "I'm hoping to work in Australia for a few years.",
+          "arti": "Saya berharap bisa bekerja di Australia selama beberapa tahun.",
+          "note": "Jawaban Speaking Part 1 tentang rencana. Lanjutkan dengan alasan yang spesifik."
+        },
+        {
+          "en": "The biggest adjustment for me was...",
+          "arti": "Penyesuaian terbesar bagi saya adalah...",
+          "note": "Cerita pengalaman beradaptasi di Speaking Part 2."
+        },
+        {
+          "en": "It took me a while to get used to...",
+          "arti": "Butuh waktu bagi saya untuk terbiasa dengan...",
+          "note": "Ingat: get used to + -ing atau kata benda."
+        },
+        {
+          "en": "I miss home, but I don't regret it.",
+          "arti": "Saya rindu rumah, tapi saya tidak menyesal.",
+          "note": "Jawaban emosional yang jujur dan natural di Speaking."
+        }
+      ],
+      "grammar": {
+        "title": "Kolokasi presisi dan less common lexis untuk band 7",
+        "summary": "Kolokasi adalah pasangan kata yang lazim dipakai bersama (heavy rain, make a decision, highly qualified). Band 7 menuntut kolokasi yang tepat dan beberapa kata yang jarang dipakai, bukan sekadar kata panjang.",
+        "explain": [
+          "Deskriptor **Lexical Resource band 7** menyebut dua hal: *uses less common lexical items with some awareness of style and collocation*. Artinya, kamu perlu kata yang tidak umum, tapi **kata itu harus dipakai dengan pasangan yang benar**. Kata canggih dengan kolokasi salah justru terdengar aneh dan menurunkan skor.",
+          "Jenis kolokasi yang paling berguna: **verb + noun** (*pursue a career, gain experience, address a problem*), **adjective + noun** (*a severe shortage, a steep learning curve, a pivotal role*), **adverb + adjective** (*highly qualified, deeply rooted, acutely aware, widely accepted*), dan **noun + of** (*a lack of, a shortage of*).",
+          "Kesalahan umum penutur Indonesia terjadi karena **menerjemahkan langsung**: *make a crime* (dari 'membuat kejahatan') seharusnya *commit a crime*; *big rain* seharusnya *heavy rain*; *do a mistake* seharusnya *make a mistake*; *high salary* benar, tapi *expensive salary* salah.",
+          "Strategi belajar: **hafalkan kata bersama pasangannya**, bukan sendiri-sendiri. Saat menemukan kata baru di bacaan, catat satu kolokasinya. Cek kolokasi di kamus seperti Oxford Collocations Dictionary atau dengan mencari frasa dalam tanda kutip di mesin pencari.",
+          "Ganti kata yang terlalu umum dengan yang lebih presisi: *very important* → *crucial / vital*; *big problem* → *a serious / pressing problem*; *good job* → *a well-paid / rewarding job*; *get money* → *earn a living*. Tapi jangan ganti semua kata; tulisan yang terlalu dipaksakan juga dinilai negatif."
+        ],
+        "table": {
+          "head": [
+            "Umum / salah",
+            "Kolokasi presisi",
+            "Jenis"
+          ],
+          "rows": [
+            [
+              "very important role",
+              "a pivotal role",
+              "adjective + noun"
+            ],
+            [
+              "big lack of workers",
+              "a severe labour shortage",
+              "adjective + noun"
+            ],
+            [
+              "very qualified",
+              "highly qualified",
+              "adverb + adjective"
+            ],
+            [
+              "follow a career",
+              "pursue a career",
+              "verb + noun"
+            ],
+            [
+              "get experience",
+              "gain valuable experience",
+              "verb + noun"
+            ],
+            [
+              "make the gap bigger",
+              "widen the gap",
+              "verb + noun"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "Skilled migrants play a pivotal role in addressing labour shortages.",
+            "arti": "Migran terampil memegang peran penting dalam mengatasi kekurangan tenaga kerja."
+          },
+          {
+            "en": "Many highly qualified migrants struggle to find work in their field.",
+            "arti": "Banyak migran berkualifikasi tinggi kesulitan mendapat pekerjaan di bidangnya."
+          },
+          {
+            "en": "Respect for family is deeply rooted in Indonesian society.",
+            "arti": "Rasa hormat pada keluarga mengakar kuat dalam masyarakat Indonesia."
+          },
+          {
+            "en": "Working overseas allows young people to gain valuable experience.",
+            "arti": "Bekerja di luar negeri memungkinkan anak muda mendapat pengalaman berharga."
+          },
+          {
+            "en": "Brain drain can severely weaken a country's health system.",
+            "arti": "Hilangnya tenaga ahli ke luar negeri bisa sangat melemahkan sistem kesehatan suatu negara."
+          },
+          {
+            "en": "My first year in Melbourne was a steep learning curve.",
+            "arti": "Tahun pertama saya di Melbourne penuh proses belajar yang berat."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "He is very qualified for this job.",
+            "right": "He is highly qualified for this job.",
+            "note": "Kolokasi yang lazim adalah highly qualified. Very qualified terdengar kurang natural."
+          },
+          {
+            "wrong": "She wants to follow a career in nursing.",
+            "right": "She wants to pursue a career in nursing.",
+            "note": "Kolokasinya pursue a career, bukan follow a career."
+          },
+          {
+            "wrong": "There is a big lack of nurses in Australia.",
+            "right": "There is a severe shortage of nurses in Australia.",
+            "note": "Pakai a severe / an acute shortage of. Big lack terdengar seperti terjemahan langsung."
+          },
+          {
+            "wrong": "Working abroad can get a lot of experience.",
+            "right": "Working abroad can help you gain a lot of experience.",
+            "note": "Subjek yang mendapat pengalaman adalah orang, dan kolokasi yang lebih baik adalah gain experience."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "There is a ___ shortage of nurses in regional Australia.",
+            "options": [
+              "severe",
+              "strong",
+              "big"
+            ],
+            "answer": 0,
+            "explain": "Kolokasi yang tepat: a severe shortage."
+          },
+          {
+            "type": "choice",
+            "q": "Many migrants are ___ qualified but cannot find work in their field.",
+            "options": [
+              "strongly",
+              "highly",
+              "deeply"
+            ],
+            "answer": 1,
+            "explain": "Highly qualified adalah kolokasi adverb + adjective yang tepat."
+          },
+          {
+            "type": "choice",
+            "q": "Teachers play a ___ role in shaping young people's values.",
+            "options": [
+              "pivotal",
+              "heavy",
+              "large-scale"
+            ],
+            "answer": 0,
+            "explain": "A pivotal role: peran yang sangat penting."
+          },
+          {
+            "type": "fill",
+            "q": "Raka hopes to ___ a career in software engineering. (meniti)",
+            "answer": [
+              "pursue"
+            ],
+            "explain": "Kolokasi pursue a career."
+          },
+          {
+            "type": "fill",
+            "q": "Respect for elders is ___ rooted in Javanese culture. (kuat)",
+            "answer": [
+              "deeply"
+            ],
+            "explain": "Kolokasi deeply rooted: mengakar kuat."
+          },
+          {
+            "type": "fill",
+            "q": "Automation may ___ the gap between rich and poor. (memperlebar)",
+            "answer": [
+              "widen"
+            ],
+            "explain": "Kolokasi widen the gap."
+          },
+          {
+            "type": "order",
+            "words": [
+              "in",
+              "play",
+              "a",
+              "pivotal",
+              "the",
+              "Skilled",
+              "migrants",
+              "role",
+              "economy."
+            ],
+            "answer": "Skilled migrants play a pivotal role in the economy.",
+            "explain": "Kolokasi play a pivotal role in."
+          },
+          {
+            "type": "order",
+            "words": [
+              "helps",
+              "gain",
+              "experience.",
+              "abroad",
+              "people",
+              "valuable",
+              "Working"
+            ],
+            "answer": "Working abroad helps people gain valuable experience.",
+            "explain": "Kolokasi gain valuable experience."
+          },
+          {
+            "type": "fix",
+            "q": "She did a big mistake on her visa application.",
+            "answer": [
+              "She made a big mistake on her visa application.",
+              "She made a serious mistake on her visa application."
+            ],
+            "explain": "Kolokasinya make a mistake, bukan do a mistake."
+          },
+          {
+            "type": "fix",
+            "q": "He is very qualified, but he cannot find a job.",
+            "answer": [
+              "He is highly qualified, but he cannot find a job.",
+              "He is highly qualified, but he can't find a job."
+            ],
+            "explain": "Pakai highly qualified."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Migran terampil memegang peran penting dalam perekonomian Australia.",
+            "en": "Skilled migrants play a pivotal role in the Australian economy."
+          },
+          {
+            "arti": "Ada kekurangan perawat yang parah di daerah pedesaan.",
+            "en": "There is a severe shortage of nurses in rural areas."
+          },
+          {
+            "arti": "Banyak migran berkualifikasi tinggi kesulitan mendapat pekerjaan yang sesuai.",
+            "en": "Many highly qualified migrants struggle to find suitable jobs."
+          },
+          {
+            "arti": "Saya ingin meniti karier di bidang desain grafis.",
+            "en": "I want to pursue a career in graphic design."
+          },
+          {
+            "arti": "Bekerja di luar negeri memungkinkan saya mendapat pengalaman berharga.",
+            "en": "Working abroad allows me to gain valuable experience."
+          },
+          {
+            "arti": "Rasa hormat pada orang tua mengakar kuat dalam budaya Indonesia.",
+            "en": "Respect for elders is deeply rooted in Indonesian culture."
+          },
+          {
+            "arti": "Butuh waktu bagi saya untuk terbiasa dengan aksen Australia.",
+            "en": "It took me a while to get used to the Australian accent."
+          },
+          {
+            "arti": "Tahun pertama saya di Perth penuh proses belajar yang berat.",
+            "en": "My first year in Perth was a steep learning curve."
+          }
+        ]
+      },
+      "tip": "Buat buku kolokasi: setiap kata baru ditulis bersama dua pasangannya, misalnya shortage: a severe shortage, a shortage of staff. Di Writing, pilih tiga atau empat kolokasi presisi per esai dan pastikan semuanya tepat, itu lebih bernilai daripada sepuluh kata sulit yang dipaksakan."
+    },
+    {
+      "id": "l5u12",
+      "title": "Klinik Kesalahan",
+      "titleEn": "Error Clinic",
+      "goal": "Bisa mengenali dan memperbaiki kesalahan yang paling sering menahan skor penutur Indonesia di band 6, serta memakai subjunctive formal (It is essential that he be...).",
+      "vocab": [
+        {
+          "en": "affect",
+          "arti": "memengaruhi (verb)",
+          "ex": "Lack of sleep can affect your concentration.",
+          "exArti": "Kurang tidur bisa memengaruhi konsentrasimu.",
+          "pos": "v"
+        },
+        {
+          "en": "effect",
+          "arti": "efek, dampak (noun)",
+          "ex": "Social media has a strong effect on teenagers.",
+          "exArti": "Media sosial punya dampak kuat pada remaja.",
+          "pos": "n"
+        },
+        {
+          "en": "economic",
+          "arti": "ekonomi (berkaitan dengan ekonomi)",
+          "ex": "The country is facing serious economic problems.",
+          "exArti": "Negara itu menghadapi masalah ekonomi yang serius.",
+          "pos": "adj"
+        },
+        {
+          "en": "economical",
+          "arti": "hemat",
+          "ex": "Small cars are more economical to run.",
+          "exArti": "Mobil kecil lebih hemat biaya operasionalnya.",
+          "pos": "adj"
+        },
+        {
+          "en": "advice",
+          "arti": "nasihat (noun, tidak bisa dihitung)",
+          "ex": "My manager gave me some useful advice.",
+          "exArti": "Manajer saya memberi saya beberapa nasihat yang berguna.",
+          "pos": "n"
+        },
+        {
+          "en": "advise",
+          "arti": "menasihati (verb)",
+          "ex": "The doctor advised me to rest for a week.",
+          "exArti": "Dokter menasihati saya untuk beristirahat selama seminggu.",
+          "pos": "v"
+        },
+        {
+          "en": "rise",
+          "arti": "naik (tanpa objek)",
+          "ex": "House prices rose by 8% last year.",
+          "exArti": "Harga rumah naik 8% tahun lalu.",
+          "pos": "v"
+        },
+        {
+          "en": "raise",
+          "arti": "menaikkan (dengan objek)",
+          "ex": "The government plans to raise the minimum wage.",
+          "exArti": "Pemerintah berencana menaikkan upah minimum.",
+          "pos": "v"
+        },
+        {
+          "en": "lose",
+          "arti": "kehilangan, kalah",
+          "ex": "Many workers could lose their jobs to automation.",
+          "exArti": "Banyak pekerja bisa kehilangan pekerjaan karena otomasi.",
+          "pos": "v"
+        },
+        {
+          "en": "loose",
+          "arti": "longgar",
+          "ex": "These trousers are too loose for me now.",
+          "exArti": "Celana ini sekarang terlalu longgar untuk saya.",
+          "pos": "adj"
+        },
+        {
+          "en": "besides",
+          "arti": "selain itu, lagi pula",
+          "ex": "It's too expensive. Besides, we don't really need it.",
+          "exArti": "Itu terlalu mahal. Lagi pula, kita tidak benar-benar butuh.",
+          "pos": "adv"
+        },
+        {
+          "en": "accommodation",
+          "arti": "tempat tinggal, akomodasi (tidak bisa dihitung)",
+          "ex": "Finding affordable accommodation in Sydney is difficult.",
+          "exArti": "Mencari tempat tinggal yang terjangkau di Sydney itu sulit.",
+          "pos": "n"
+        },
+        {
+          "en": "equipment",
+          "arti": "peralatan (tidak bisa dihitung)",
+          "ex": "The gym has a lot of new equipment.",
+          "exArti": "Gym itu punya banyak peralatan baru.",
+          "pos": "n"
+        },
+        {
+          "en": "knowledge",
+          "arti": "pengetahuan (tidak bisa dihitung)",
+          "ex": "She has extensive knowledge of Australian law.",
+          "exArti": "Dia punya pengetahuan luas tentang hukum Australia.",
+          "pos": "n"
+        },
+        {
+          "en": "fewer",
+          "arti": "lebih sedikit (untuk benda yang bisa dihitung)",
+          "ex": "Fewer people smoke now than twenty years ago.",
+          "exArti": "Orang yang merokok sekarang lebih sedikit daripada dua puluh tahun lalu.",
+          "pos": "det"
+        },
+        {
+          "en": "the number of",
+          "arti": "jumlah (benda yang bisa dihitung)",
+          "ex": "The number of international students has increased.",
+          "exArti": "Jumlah pelajar internasional telah meningkat.",
+          "pos": "phr"
+        },
+        {
+          "en": "the amount of",
+          "arti": "jumlah (benda yang tidak bisa dihitung)",
+          "ex": "The amount of waste we produce is alarming.",
+          "exArti": "Jumlah sampah yang kita hasilkan sangat mengkhawatirkan.",
+          "pos": "phr"
+        },
+        {
+          "en": "insist",
+          "arti": "bersikeras, menuntut",
+          "ex": "The landlord insisted that the rent be paid on time.",
+          "exArti": "Pemilik rumah menuntut agar sewa dibayar tepat waktu.",
+          "pos": "v"
+        },
+        {
+          "en": "recommend",
+          "arti": "merekomendasikan, menyarankan",
+          "ex": "Experts recommend that children sleep at least nine hours.",
+          "exArti": "Para ahli menyarankan agar anak-anak tidur setidaknya sembilan jam.",
+          "pos": "v"
+        },
+        {
+          "en": "imperative",
+          "arti": "sangat penting, wajib",
+          "ex": "It is imperative that we act before it is too late.",
+          "exArti": "Sangat penting bagi kita untuk bertindak sebelum terlambat.",
+          "pos": "adj"
+        },
+        {
+          "en": "propose",
+          "arti": "mengusulkan",
+          "ex": "The council proposed that the park be closed at night.",
+          "exArti": "Dewan kota mengusulkan agar taman ditutup pada malam hari.",
+          "pos": "v"
+        },
+        {
+          "en": "proofread",
+          "arti": "memeriksa ulang tulisan",
+          "ex": "Always leave five minutes to proofread your essay.",
+          "exArti": "Selalu sisakan lima menit untuk memeriksa ulang esaimu.",
+          "pos": "v"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "It is essential that...",
+          "arti": "Sangat penting agar...",
+          "note": "Diikuti subjunctive: verb bentuk dasar untuk semua subjek (It is essential that he be on time)."
+        },
+        {
+          "en": "It is vital that every child have access to...",
+          "arti": "Sangat penting agar setiap anak punya akses ke...",
+          "note": "Contoh subjunctive: have, bukan has. Sangat formal, cocok untuk esai."
+        },
+        {
+          "en": "I would strongly recommend that...",
+          "arti": "Saya sangat menyarankan agar...",
+          "note": "Pembuka rekomendasi di kesimpulan esai atau surat formal (General Training)."
+        },
+        {
+          "en": "A number of studies have shown that...",
+          "arti": "Sejumlah penelitian menunjukkan bahwa...",
+          "note": "A number of + plural verb (have). Bandingkan: The number of... has increased."
+        },
+        {
+          "en": "This has had a significant effect on...",
+          "arti": "Ini berdampak signifikan pada...",
+          "note": "Effect sebagai noun. Kalau verb, pakai affect."
+        },
+        {
+          "en": "People are becoming increasingly aware of...",
+          "arti": "Orang semakin sadar akan...",
+          "note": "Pola yang aman dan akurat untuk tren sosial."
+        },
+        {
+          "en": "Sorry, I meant to say...",
+          "arti": "Maaf, maksud saya...",
+          "note": "Koreksi diri di Speaking. Memperbaiki kesalahan sendiri justru menunjukkan kontrol bahasa."
+        },
+        {
+          "en": "Let me rephrase that.",
+          "arti": "Biar saya ulangi dengan kata lain.",
+          "note": "Berguna di Speaking ketika kalimatmu mulai berantakan."
+        },
+        {
+          "en": "I'd like to raise a concern about...",
+          "arti": "Saya ingin menyampaikan kekhawatiran tentang...",
+          "note": "Raise (dengan objek) dipakai di rapat atau email kerja."
+        },
+        {
+          "en": "Could I ask for your advice on...?",
+          "arti": "Boleh saya minta saranmu tentang...?",
+          "note": "Advice adalah noun tak terhitung. Jangan pakai an advice atau advices."
+        },
+        {
+          "en": "That's a fair point.",
+          "arti": "Itu poin yang masuk akal.",
+          "note": "Menanggapi pendapat orang lain dengan sopan di diskusi atau di tempat kerja."
+        }
+      ],
+      "grammar": {
+        "title": "Kesalahan penahan band + subjunctive formal",
+        "summary": "Sebagian besar penutur Indonesia tertahan di band 6 karena kesalahan kecil yang berulang: -s, artikel, uncountable noun, tense, kata yang mirip, dan verb pattern. Perbaiki ini dulu. Tambahkan subjunctive formal (It is essential that he be...) untuk range.",
+        "explain": [
+          "Band 7 Grammar mensyaratkan **sebagian besar kalimat bebas kesalahan** (*frequent error-free sentences*). Kesalahan kecil yang berulang lebih merugikan daripada tidak memakai struktur sulit. Jadi sebelum mengejar struktur canggih, bereskan **kesalahan dasar yang sering muncul**.",
+          "**Lima penahan band terbesar:** (1) **-s yang hilang** pada verb orang ketiga dan kata benda jamak (*The government need* → *needs*; *many country* → *countries*). (2) **Artikel** (*Unemployment is serious problem* → *a serious problem*). (3) **Uncountable noun** (*informations, advices, equipments, researches, knowledges*). (4) **Kalimat tanpa verb atau dengan dua verb** (*People who live in cities they are busy*). (5) **Subject-verb agreement setelah frasa panjang** (*The number of cars are* → *is*).",
+          "**Pasangan kata yang mirip:** *affect* (verb) vs *effect* (noun); *economic* (ekonomi) vs *economical* (hemat); *rise* (naik sendiri) vs *raise* (menaikkan sesuatu); *advice* (noun) vs *advise* (verb); *lose* vs *loose*. Ini kesalahan ejaan dan makna yang langsung terlihat oleh examiner.",
+          "**Subjunctive formal:** setelah *it is essential / vital / imperative / important that* dan setelah verb *recommend, suggest, insist, propose, demand that*, pakai **verb bentuk dasar untuk semua subjek**: *It is essential that every student* **have** *access.* *They insisted that he* **be** *present.* Bentuk negatifnya: *that he* **not be** *late.* Versi dengan *should* juga benar dan umum di Inggris dan Australia: *that he should be present*.",
+          "Strategi praktis: buat **daftar kesalahan pribadi** dari koreksi esaimu. Di 5 menit terakhir ujian, cek esaimu **khusus untuk daftar itu** (-s, artikel, uncountable, tense), bukan membaca ulang secara umum."
+        ],
+        "table": {
+          "head": [
+            "Salah",
+            "Benar",
+            "Jenis kesalahan"
+          ],
+          "rows": [
+            [
+              "The government need to act.",
+              "The government needs to act.",
+              "-s orang ketiga"
+            ],
+            [
+              "It is serious problem.",
+              "It is a serious problem.",
+              "artikel"
+            ],
+            [
+              "She gave me many advices.",
+              "She gave me a lot of advice.",
+              "uncountable noun"
+            ],
+            [
+              "The number of cars are rising.",
+              "The number of cars is rising.",
+              "subject-verb agreement"
+            ],
+            [
+              "Prices have raised.",
+              "Prices have risen.",
+              "rise vs raise"
+            ],
+            [
+              "It is essential that he is there.",
+              "It is essential that he be there.",
+              "subjunctive formal"
+            ]
+          ]
+        },
+        "examples": [
+          {
+            "en": "The government needs to invest more in public housing.",
+            "arti": "Pemerintah perlu berinvestasi lebih banyak di perumahan rakyat."
+          },
+          {
+            "en": "Unemployment is a serious problem in many developing countries.",
+            "arti": "Pengangguran adalah masalah serius di banyak negara berkembang."
+          },
+          {
+            "en": "The number of people working from home has risen sharply.",
+            "arti": "Jumlah orang yang bekerja dari rumah meningkat tajam."
+          },
+          {
+            "en": "Air pollution can seriously affect children's health.",
+            "arti": "Polusi udara bisa sangat memengaruhi kesehatan anak-anak."
+          },
+          {
+            "en": "It is essential that every worker be paid fairly.",
+            "arti": "Sangat penting agar setiap pekerja dibayar dengan adil."
+          },
+          {
+            "en": "The doctor recommended that she not return to work for a week.",
+            "arti": "Dokter menyarankan agar dia tidak kembali bekerja selama seminggu."
+          }
+        ],
+        "mistakes": [
+          {
+            "wrong": "Nowadays, technology have changed the way people work.",
+            "right": "Nowadays, technology has changed the way people work.",
+            "note": "Technology tunggal, jadi has. Cek setiap subjek tunggal di esaimu."
+          },
+          {
+            "wrong": "I need some informations about the visa.",
+            "right": "I need some information about the visa.",
+            "note": "Information, advice, equipment, research, knowledge tidak pernah diberi -s."
+          },
+          {
+            "wrong": "Smartphones effect the way we communicate.",
+            "right": "Smartphones affect the way we communicate.",
+            "note": "Affect adalah verb, effect adalah noun (have an effect on)."
+          },
+          {
+            "wrong": "It is important that he is on time for every shift.",
+            "right": "It is important that he be on time for every shift.",
+            "note": "Dalam gaya formal, setelah It is important that pakai verb dasar (be). He should be on time juga benar."
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "q": "The number of international students ___ increased dramatically.",
+            "options": [
+              "have",
+              "has",
+              "are"
+            ],
+            "answer": 1,
+            "explain": "Subjeknya the number (tunggal), jadi has."
+          },
+          {
+            "type": "choice",
+            "q": "Stress can seriously ___ your health.",
+            "options": [
+              "affect",
+              "effect",
+              "effective"
+            ],
+            "answer": 0,
+            "explain": "Butuh verb di sini, jadi affect."
+          },
+          {
+            "type": "choice",
+            "q": "It is vital that every child ___ access to clean water.",
+            "options": [
+              "has",
+              "have",
+              "having"
+            ],
+            "answer": 1,
+            "explain": "Subjunctive formal: verb dasar (have) untuk semua subjek."
+          },
+          {
+            "type": "fill",
+            "q": "The cost of rent has ___ by 10% this year. (rise)",
+            "answer": [
+              "risen"
+            ],
+            "explain": "Rise, rose, risen. Harga naik sendiri tanpa objek."
+          },
+          {
+            "type": "fill",
+            "q": "My lecturer gave me some excellent ___ about my essay. (nasihat)",
+            "answer": [
+              "advice"
+            ],
+            "explain": "Advice adalah noun tak terhitung, tanpa -s."
+          },
+          {
+            "type": "fill",
+            "q": "The manager insisted that Raka ___ present at the meeting. (be)",
+            "answer": [
+              "be",
+              "should be"
+            ],
+            "explain": "Subjunctive: insist that + subjek + verb dasar (be), atau should be."
+          },
+          {
+            "type": "order",
+            "words": [
+              "is",
+              "It",
+              "be",
+              "that",
+              "essential",
+              "treated",
+              "equally.",
+              "everyone"
+            ],
+            "answer": "It is essential that everyone be treated equally.",
+            "explain": "It is essential that + subjek + be + V3 (subjunctive pasif)."
+          },
+          {
+            "type": "order",
+            "words": [
+              "this",
+              "address",
+              "The",
+              "to",
+              "urgently.",
+              "government",
+              "problem",
+              "needs"
+            ],
+            "answer": "The government needs to address this problem urgently.",
+            "explain": "Government tunggal, jadi needs."
+          },
+          {
+            "type": "fix",
+            "q": "Many country are facing a shortage of doctors.",
+            "answer": [
+              "Many countries are facing a shortage of doctors."
+            ],
+            "explain": "Many + noun jamak: countries."
+          },
+          {
+            "type": "fix",
+            "q": "The gym bought many new equipments.",
+            "answer": [
+              "The gym bought a lot of new equipment.",
+              "The gym bought lots of new equipment."
+            ],
+            "explain": "Equipment tidak bisa dihitung, jadi tanpa -s dan pakai a lot of, bukan many."
+          }
+        ],
+        "drill": [
+          {
+            "arti": "Pemerintah perlu berinvestasi lebih banyak di perumahan yang terjangkau.",
+            "en": "The government needs to invest more in affordable housing."
+          },
+          {
+            "arti": "Jumlah pelajar internasional meningkat tajam.",
+            "en": "The number of international students has risen sharply."
+          },
+          {
+            "arti": "Media sosial punya dampak kuat pada remaja.",
+            "en": "Social media has a strong effect on teenagers."
+          },
+          {
+            "arti": "Saya butuh beberapa informasi tentang tempat tinggal di Sydney.",
+            "en": "I need some information about accommodation in Sydney."
+          },
+          {
+            "arti": "Sangat penting agar setiap pekerja dibayar dengan adil.",
+            "en": "It is essential that every worker be paid fairly."
+          },
+          {
+            "arti": "Dokter menyarankan agar dia beristirahat selama seminggu.",
+            "en": "The doctor recommended that she rest for a week."
+          },
+          {
+            "arti": "Pemerintah berencana menaikkan upah minimum tahun depan.",
+            "en": "The government plans to raise the minimum wage next year."
+          },
+          {
+            "arti": "Pengangguran adalah masalah serius di banyak negara.",
+            "en": "Unemployment is a serious problem in many countries."
+          }
+        ]
+      },
+      "tip": "Simpan daftar kesalahan pribadimu di aplikasi ini sebagai kartu sendiri. Setiap kali kamu menemukan kesalahan yang berulang di esai atau rekaman Speaking, tambahkan kalimat yang benar sebagai kartu setoran supaya kebiasaannya benar-benar berubah."
     }
   ]
 }
