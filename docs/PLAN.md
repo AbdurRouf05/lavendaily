@@ -12,17 +12,19 @@
 - [x] Learn UI (`learn.js`, `learn.css`)
 - [x] Drawing gallery UI (`gallery.js`, `gallery.css`)
 - [x] Sync API (`api/_lib.js`, `api/sync.js`, `api/photo.js`, `package.json`) & Neon Postgres provisioned
-- [ ] Offline-first store (`store.js`)
-- [ ] Curriculum Level 1 — A1 Dasar (`content/level1.json`, 0/12 units)
-- [ ] Curriculum Level 2 — A2 Dasar Lanjut (`content/level2.json`, 0/12 units)
-- [ ] Curriculum Level 3 — B1 Menengah (`content/level3.json`, 0/12 units)
-- [ ] Curriculum Level 4 — B2 Menengah Atas (`content/level4.json`, 0/12 units)
-- [ ] Curriculum Level 5 — C1 / IELTS 7 (`content/level5.json`, 3/12 units)
-- [ ] Excel backup import/export (`xlsx.js`, `backup.js`)
+- [x] Local store (`store.js`, localStorage + IndexedDB, v1 migration). Sync engine (`/api/sync`) not wired yet: `Store.sync` is a stub
+- [x] Curriculum Level 1 — A1 Dasar (`content/level1.json`, 12/12 units)
+- [x] Curriculum Level 2 — A2 Dasar Lanjut (`content/level2.json`, 12/12 units)
+- [x] Curriculum Level 3 — B1 Menengah (`content/level3.json`, 12/12 units)
+- [x] Curriculum Level 4 — B2 Menengah Atas (`content/level4.json`, 12/12 units)
+- [x] Curriculum Level 5 — C1 / IELTS 7 (`content/level5.json`, 12/12 units)
+- [ ] Excel backup (`xlsx.js`). `backup.js` currently exports/imports JSON (v2 and v1 files)
 - [ ] Full end-to-end integration & sync verification
 
 ## Priority Order
-1. Implement `store.js` so the app boots cleanly and syncs with `/api/sync`.
-2. Complete all 5 curriculum levels (`content/level1.json` .. `content/level5.json`), starting with Level 5 and Level 1–2 so daily study and IELTS prep can be used immediately, then Level 3–4.
-3. Implement `xlsx.js` and `backup.js` for daily Excel backup/restore.
-4. Run full browser and sync verification, then deploy to `main`.
+1. Wire the sync engine into `store.js` (`Store.sync.*`, photo upload) against `/api/sync` and `/api/photo`.
+2. Implement `xlsx.js` and switch `backup.js` to Excel (keep JSON import working).
+3. Full browser and two-device sync verification.
+
+## Level to IELTS band
+A1 < 3, A2 3 - 3.5, B1 4 - 5, B2 5.5 - 6.5, C1 7 - 8 (shown in the Learn tab, `LEVELS` in `learn.js`).

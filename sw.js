@@ -7,7 +7,7 @@ const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './style.css', './learn.css', './gallery.css',
   './icons.js', './deco.js', './backup.js', './store.js', './gallery.js', './learn.js', './app.js',
-  './content/level1.json', './content/level2.json', './content/level4.json', './content/level5.json',
+  './content/level1.json', './content/level2.json', './content/level3.json', './content/level4.json', './content/level5.json',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
 ];
 
