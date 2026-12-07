@@ -1,13 +1,13 @@
 // Service worker: offline-first.
 // Semua file aplikasi + kurikulum disimpan saat pemasangan, lalu disajikan dari cache.
 // NAIKKAN VERSION setiap kali ada file yang berubah supaya HP mengunduh versi baru.
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE = `lavendaily-${VERSION}`;
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './style.css', './learn.css', './gallery.css',
-  './icons.js', './deco.js', './xlsx.js', './backup.js', './store.js', './gallery.js', './learn.js', './app.js',
-  './content/level1.json', './content/level2.json', './content/level3.json', './content/level4.json', './content/level5.json',
+  './icons.js', './deco.js', './backup.js', './store.js', './gallery.js', './learn.js', './app.js',
+  './content/level1.json', './content/level2.json', './content/level4.json', './content/level5.json',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
 ];
 
