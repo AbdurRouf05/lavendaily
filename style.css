@@ -539,3 +539,22 @@ textarea { resize: vertical; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- ajakan pasang aplikasi ---------- */
+.install-sheet { display: grid; gap: 12px; text-align: center; padding: 4px 4px 0; }
+.install-sheet .mascot.big { width: 110px; }
+.install-sheet h2 { font-size: 1.4rem; margin: 0; }
+.install-sheet .btn.ghost { box-shadow: none; border-color: transparent; background: none; }
+.ios-steps {
+  counter-reset: s; list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; text-align: left;
+}
+.ios-steps li {
+  counter-increment: s; display: flex; align-items: center; gap: 10px;
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px;
+}
+.ios-steps li::before {
+  content: counter(s); flex: none; width: 26px; height: 26px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--l6); color: #fff;
+  font-family: var(--font-display); font-weight: 700; font-size: .85rem;
+}
+.ios-steps .ic { color: var(--l6); }

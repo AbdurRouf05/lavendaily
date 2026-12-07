@@ -499,9 +499,48 @@ VIEWS.cali = () => {
   </section>`;
 };
 
-/* ---------- tab Lainnya ---------- */
+/* ---------- pasang sebagai aplikasi (PWA) ---------- */
 let installEvt = null;
-window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; if (UI.tab === 'more') render(); });
+const INSTALL_KEY = 'lavendaily:install-later';
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const installSnoozed = () => { const v = localStorage.getItem(INSTALL_KEY); return !!v && diffDays(v, today()) < 3; };
+function maybeOfferInstall() {
+  if (isStandalone() || installSnoozed() || !$('#overlay').hidden) return;
+  if (installEvt) installSheet('native');
+  else if (isIOS()) installSheet('ios');
+}
+function installSheet(kind) {
+  openSheet(`<div class="install-sheet">
+    <div class="mascot bob big">${mascot('happy')}</div>
+    <h2>Pasang ${APP_NAME} di HP</h2>
+    <p class="muted">Biar bisa dibuka langsung dari layar utama, tampil layar penuh, dan tetap jalan tanpa internet.</p>
+    ${kind === 'native'
+      ? `<button class="btn big" data-act="install">${I('download')} Pasang sekarang</button>`
+      : `<ol class="ios-steps">
+          <li><span>Ketuk tombol <b>Bagikan</b> ${I('upload', 'sm')} di bawah layar</span></li>
+          <li><span>Geser ke bawah, pilih <b>Tambah ke Layar Utama</b> ${I('plus', 'sm')}</span></li>
+          <li><span>Ketuk <b>Tambah</b> di pojok kanan atas</span></li>
+        </ol>
+        <p class="tiny">iPhone tidak mengizinkan pasang otomatis, jadi pakai 3 langkah ini. Buka lewat Safari, bukan dari dalam WhatsApp atau Instagram.</p>`}
+    <button class="btn ghost" data-act="installLater">Nanti saja</button>
+  </div>`);
+}
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  installEvt = e;
+  if (UI.tab === 'more') render();
+  setTimeout(maybeOfferInstall, 600);
+});
+window.addEventListener('appinstalled', () => {
+  installEvt = null;
+  localStorage.removeItem(INSTALL_KEY);
+  if ($('.install-sheet')) closeSheet();
+  render();
+  toast('Terpasang! Buka dari layar utama.');
+});
+
+/* ---------- tab Lainnya ---------- */
 VIEWS.more = () => {
   const s = S.settings;
   const sel = (v, l) => `<option value="${v}" ${s.direction === v ? 'selected' : ''}>${l}</option>`;
@@ -784,7 +823,17 @@ const ACTIONS = {
     if (e.photo) { await idb.del(e.photo).catch(() => {}); photoCache.delete(e.photo); }
     save(); closeSheet(); render();
   },
-  install: async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; render(); },
+  install: async () => {
+    if (!installEvt) return;
+    const e = installEvt;
+    installEvt = null; // prompt() hanya bisa dipanggil sekali per event
+    e.prompt();
+    const { outcome } = await e.userChoice;
+    if (outcome !== 'accepted') localStorage.setItem(INSTALL_KEY, today());
+    if ($('.install-sheet')) closeSheet();
+    render();
+  },
+  installLater: () => { localStorage.setItem(INSTALL_KEY, today()); closeSheet(); },
   export: async () => {
     const photos = await idb.all().catch(() => []);
     S.lastBackup = today(); save();
@@ -924,6 +973,7 @@ document.addEventListener('visibilitychange', () => {
 
 document.querySelectorAll('#tabs [data-ic]').forEach((s) => { s.outerHTML = I(s.dataset.ic); });
 render();
+setTimeout(maybeOfferInstall, 800); // iPhone: tidak ada event install, tampilkan panduan
 navigator.storage?.persist?.();
 if ('serviceWorker' in navigator && location.protocol !== 'file:' && location.hostname !== 'localhost') {
   addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
