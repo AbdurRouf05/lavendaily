@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lavendaily</title>
+  <meta name="description" content="Jurnal konsisten: setoran Inggris, gambar, dan kalistenik.">
+  <meta name="theme-color" content="#f7f3fb">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Lavendaily">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@500;600;700;800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..800,100,1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <main id="view"></main>
+    <nav id="tabs">
+      <button data-tab="home"><span data-ic="home"></span>Hari Ini</button>
+      <button data-tab="words"><span data-ic="book"></span>Kata</button>
+      <button data-tab="draw"><span data-ic="brush"></span>Gambar</button>
+      <button data-tab="cali"><span data-ic="body"></span>Latihan</button>
+      <button data-tab="more"><span data-ic="gear"></span>Lainnya</button>
+    </nav>
+  </div>
+  <div id="overlay" hidden></div>
+  <div id="toast"></div>
+  <script src="icons.js"></script>
+  <script src="starter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
