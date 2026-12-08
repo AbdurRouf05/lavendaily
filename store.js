@@ -21,6 +21,7 @@
     me: 'Aku', partner: 'Sayang', homeTitle: 'arve lilaaa', targetBand: 7, targetDate: addDays(today(), 90),
     newPerDay: 10, direction: 'mix', freeze: 1, rewardDays: 30, rewardText: 'Date ke tempat pilihan dia',
     started: today(), startUnit: 'l1u01', startStage: 'A', placement: null, autoBackup: true,
+    notify: false, notifyHour: 19,
   });
 
   /* ---------- data ---------- */

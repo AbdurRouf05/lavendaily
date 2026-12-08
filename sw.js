@@ -1,7 +1,7 @@
 // Service worker: offline-first.
 // Semua file aplikasi + kurikulum disimpan saat pemasangan, lalu disajikan dari cache.
 // NAIKKAN VERSION setiap kali ada file yang berubah supaya HP mengunduh versi baru.
-const VERSION = 'v8';
+const VERSION = 'v9';
 const CACHE = `sakuradaily-${VERSION}`;
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
@@ -52,4 +52,33 @@ self.addEventListener('fetch', (e) => {
       return Response.error();
     }
   })());
+});
+
+self.addEventListener('push', (e) => {
+  const data = (() => {
+    try { return e.data ? e.data.json() : {}; }
+    catch { return { body: e.data ? e.data.text() : '' }; }
+  })();
+  const title = data.title || 'Sakuradaily';
+  const body = data.body || 'Waktunya setoran Inggris dan catatan harianmu!';
+  e.waitUntil(self.registration.showNotification(title, {
+    body,
+    icon: './icons/icon-192.png',
+    badge: './icons/icon-192.png',
+    tag: data.tag || 'sakuradaily-reminder',
+    data: { url: data.url || './' },
+  }));
+});
+
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  const target = (e.notification.data && e.notification.data.url) || './';
+  e.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
+      for (const c of list) {
+        if ('focus' in c) return c.focus();
+      }
+      return self.clients.openWindow ? self.clients.openWindow(target) : null;
+    })
+  );
 });

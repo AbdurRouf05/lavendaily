@@ -696,6 +696,7 @@ VIEWS.more = () => {
   return `
   <header class="page-head"><h1>Pengaturan</h1></header>
   ${syncCard()}
+  ${notifyCard()}
   ${!isStandalone() ? `<section class="card install">
     <h2>${I('phone')} Pasang di HP</h2>
     ${installEvt ? `<button class="btn big" data-act="install">${I('download')} Pasang aplikasi</button>` : '<p class="muted"><b>Android (Chrome):</b> menu ⋮ lalu <i>Tambahkan ke layar utama</i>.<br><b>iPhone (Safari):</b> tombol Bagikan lalu <i>Tambah ke Layar Utama</i>.</p>'}
@@ -845,6 +846,60 @@ async function maybeAutoCreate() {
   try { await Store.sync.create(); syncedOnce = true; } catch (e) { /* dicoba lagi nanti */ }
   creating = false;
   updateSyncPill();
+}
+
+function notifyCard() {
+  const s = settings();
+  const supported = typeof Notification !== 'undefined';
+  const perm = supported ? Notification.permission : 'unsupported';
+  const hour = Number.isInteger(+s.notifyHour) ? +s.notifyHour : 19;
+  const hrs = Array.from({ length: 17 }, (_, i) => i + 6)
+    .map((h) => `<option value="${h}" ${h === hour ? 'selected' : ''}>${String(h).padStart(2, '0')}:00</option>`).join('');
+  const status = !supported
+    ? 'Browser ini belum mendukung notifikasi. Di iPhone, pasang dulu ke Layar Utama lewat Safari.'
+    : perm === 'denied'
+      ? 'Izin notifikasi diblokir browser. Aktifkan lagi dari pengaturan situs browser.'
+      : s.notify && perm === 'granted'
+        ? `Aktif — pengingat harian mulai jam ${String(hour).padStart(2, '0')}:00 jika belum setor.`
+        : 'Aktifkan supaya Sakuradaily bisa mengingatkan setoran Inggris & Jalur Kalimat.';
+  return `<section class="card">
+    <h2>${I('sparkle')} Notifikasi pengingat</h2>
+    <p class="tiny">${status}</p>
+    ${supported ? `
+      <label class="toggle"><input type="checkbox" data-change="notify" ${s.notify && perm === 'granted' ? 'checked' : ''} ${perm === 'denied' ? 'disabled' : ''}><span>Aktifkan pengingat harian</span></label>
+      <div class="row2" style="margin-top:10px;align-items:end">
+        <label class="tiny">Mulai jam<select data-change="notifyHour">${hrs}</select></label>
+        <button type="button" class="btn soft" data-act="testNotify">${I('sparkle')} Tes notif</button>
+      </div>` : ''}
+  </section>`;
+}
+
+async function sendNotification(title, body, tag = 'sakuradaily-reminder') {
+  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return false;
+  const opts = { body, icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag };
+  try {
+    if ('serviceWorker' in navigator) {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (reg && reg.showNotification) { await reg.showNotification(title, opts); return true; }
+    }
+  } catch (e) {}
+  try { new Notification(title, opts); return true; } catch (e) { return false; }
+}
+
+function checkDailyReminder() {
+  const s = settings(), t = today();
+  if (!s.notify || typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
+  if (Store.meta('lastNotify') === t) return;
+  const hour = Number.isInteger(+s.notifyHour) ? +s.notifyHour : 19;
+  if (new Date().getHours() < hour) return;
+  if (Store.get('eng', t)) return; // sudah setoran hari ini
+  const due = dueCards().length;
+  const body = due
+    ? `Ada ${due} kartu setoran & latihan Jalur Kalimat yang menunggumu hari ini!`
+    : `Yuk lanjutkan latihan Jalur Kalimat dan catatan harianmu bareng ${s.partner}!`;
+  sendNotification(`${APP_NAME} — waktunya setoran`, body, `sakuradaily-${t}`).then((ok) => {
+    if (ok) Store.meta('lastNotify', t);
+  });
 }
 
 /* ---------- backup Excel ---------- */
@@ -1136,6 +1191,15 @@ const ACTIONS = {
   },
   installLater: () => { localStorage.setItem(INSTALL_KEY, today()); closeSheet(); },
   exportXlsx: () => exportXlsx(false),
+  testNotify: async () => {
+    if (typeof Notification === 'undefined') return toast('Browser ini belum mendukung notifikasi.');
+    let perm = Notification.permission;
+    if (perm === 'default') perm = await Notification.requestPermission();
+    if (perm !== 'granted') return toast('Izin notifikasi belum diizinkan.');
+    const ok = await sendNotification(`${APP_NAME}`, 'Halo! Notifikasi pengingat harian sudah aktif.', 'sakuradaily-test');
+    toast(ok ? 'Notifikasi tes dikirim!' : 'Gagal menampilkan notifikasi.');
+    render();
+  },
   importDo: async (el) => {
     const res = pendingImport;
     if (!res) return;
@@ -1253,6 +1317,18 @@ const CHANGES = {
     if (f && p) p.innerHTML = `<img src="${URL.createObjectURL(f)}" alt="">`;
   },
   autoBackup: (el) => { setSettings({ autoBackup: el.checked }); toast(el.checked ? 'Backup harian aktif.' : 'Backup harian dimatikan.'); },
+  notify: async (el) => {
+    if (!el.checked) { setSettings({ notify: false }); toast('Pengingat harian dimatikan.'); return render(); }
+    if (typeof Notification === 'undefined') { el.checked = false; return toast('Browser belum mendukung notifikasi.'); }
+    let perm = Notification.permission;
+    if (perm === 'default') perm = await Notification.requestPermission();
+    if (perm !== 'granted') { el.checked = false; setSettings({ notify: false }); toast('Izin notifikasi belum diizinkan.'); return render(); }
+    setSettings({ notify: true });
+    toast('Pengingat harian aktif!');
+    await sendNotification(`${APP_NAME}`, 'Siap! Aku akan mengingatkanmu kalau setoran belum selesai.', 'sakuradaily-on');
+    render();
+  },
+  notifyHour: (el) => { setSettings({ notifyHour: +el.value || 19 }); toast(`Jam pengingat diubah ke ${String(+el.value || 19).padStart(2, '0')}:00.`); render(); },
   import: (el) => { const f = el.files[0]; el.value = ''; if (f) importFile(f); },
 };
 
@@ -1395,6 +1471,7 @@ async function boot() {
 // Ganti hari saat aplikasi masih terbuka (mis. lewat tengah malam)
 let lastDay = today();
 document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') checkDailyReminder();
   if (document.visibilityState === 'visible' && today() !== lastDay && !Q) { lastDay = today(); render(); setTimeout(dailyBackup, 1500); }
 });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
@@ -1410,3 +1487,5 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   }
 }
 boot();
+setTimeout(checkDailyReminder, 4000);
+setInterval(checkDailyReminder, 30 * 60 * 1000);
