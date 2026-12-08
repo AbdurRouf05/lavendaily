@@ -1,6 +1,6 @@
 'use strict';
 /* =========================================================
-   Lavendaily — jurnal konsisten berdua
+   Sakuradaily — jurnal konsisten berdua
    - Data & sinkron: store.js   - Kurikulum: content/*.json
    - Belajar: learn.js          - Galeri: gallery.js
    - Backup Excel: backup.js    - Ikon: icons.js, hiasan: deco.js
@@ -8,7 +8,7 @@
    dan name/short_name di manifest.webmanifest.
    ========================================================= */
 const T0 = performance.now();
-const APP_NAME = 'Lavendaily';
+const APP_NAME = 'Sakuradaily';
 // Jarak ulang (hari) per level kartu. Level 0 = baru/salah.
 const INTERVALS = [1, 1, 3, 7, 14, 30, 60];
 const MAX_BOX = 6;
@@ -102,14 +102,35 @@ function freezeLeft(k) {
 let CONTENT = null;
 const UNITS = new Map();
 let ORDER = [];
+const GRAMMAR_LESSONS = new Map();
+let GRAMMAR_ORDER = [];
+const STAGE_KEYS = ['a', 'b', 'c', 'd', 'e'];
+const fetchJSON = (url) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 async function loadContent() {
-  const got = await Promise.all([1, 2, 3, 4, 5].map((n) =>
-    fetch(`content/level${n}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null)));
-  const levels = got.filter((x) => x && Array.isArray(x.units));
+  const [lvRaw, grRaw, placementRaw] = await Promise.all([
+    Promise.all([1, 2, 3, 4, 5].map((n) => fetchJSON(`content/level${n}.json`))),
+    Promise.all(STAGE_KEYS.map((k) => fetchJSON(`content/grammar-${k}.json`))),
+    fetchJSON('content/placement.json'),
+  ]);
+  const levels = lvRaw.filter((x) => x && Array.isArray(x.units));
   UNITS.clear();
   ORDER = [];
   for (const L of levels) for (const u of L.units) { u.level = L.level; u.levelCode = L.code; UNITS.set(u.id, u); ORDER.push(u.id); }
-  CONTENT = { levels };
+  const stages = grRaw.filter((x) => x && typeof x.stage === 'string' && Array.isArray(x.lessons));
+  GRAMMAR_LESSONS.clear();
+  GRAMMAR_ORDER = [];
+  for (const st of stages) {
+    for (const les of st.lessons) {
+      if (!les || !les.id) continue;
+      les.stage = st.stage;
+      les.stageTitle = st.title || '';
+      les.cefr = st.cefr || '';
+      GRAMMAR_LESSONS.set(les.id, les);
+      GRAMMAR_ORDER.push(les.id);
+    }
+  }
+  const placement = placementRaw && Array.isArray(placementRaw.questions) && Array.isArray(placementRaw.bands) ? placementRaw : null;
+  CONTENT = { levels, grammar: { stages }, placement };
 }
 const courseCardId = (unitId, en) => `c_${unitId}_${slug(en)}`;
 function unitItems(u) {
@@ -125,15 +146,81 @@ function unitItems(u) {
 function unitStats(unitId) {
   const items = unitItems(UNITS.get(unitId));
   const t = today();
-  let introduced = 0, mastered = 0, due = 0;
+  let introduced = 0, mastered = 0, due = 0, skipped = 0;
   for (const it of items) {
     const c = Store.get('cards', it.id);
-    if (!c?.intro) continue;
+    if (!c?.intro && !c?.mastered) continue;
     introduced++;
-    if (c.box >= MASTERED) mastered++;
-    if (c.due && c.due <= t) due++;
+    if (c.mastered || c.box >= MASTERED) mastered++;
+    if (c.mastered) skipped++;
+    if (!c.mastered && c.due && c.due <= t) due++;
   }
-  return { total: items.length, introduced, mastered, due };
+  return { total: items.length, introduced, mastered, due, skipped };
+}
+function isUnitMastered(unitId) {
+  const items = unitItems(UNITS.get(unitId));
+  return items.length > 0 && items.every((it) => !!Store.get('cards', it.id)?.mastered);
+}
+function markUnitMastered(unitId) {
+  const u = UNITS.get(unitId);
+  if (!u) return;
+  const t = today();
+  for (const it of unitItems(u)) {
+    const c = Store.get('cards', it.id);
+    if (c?.mastered) continue;
+    if (c) {
+      Store.patch('cards', it.id, {
+        mastered: true, box: MAX_BOX, due: null, intro: c.intro || t,
+        prevBox: c.box || 0, prevDue: c.due || null, prevIntro: c.intro || null,
+      });
+    } else {
+      Store.put('cards', it.id, {
+        src: 'course', unit: it.unit, kind: it.kind, en: it.en, arti: it.arti, ex: it.ex, exArti: it.exArti, type: it.type,
+        box: MAX_BOX, intro: t, due: null, right: 0, wrong: 0, added: t, mastered: true,
+        prevBox: 0, prevDue: null, prevIntro: null,
+      });
+    }
+  }
+}
+function unmarkUnitMastered(unitId) {
+  const u = UNITS.get(unitId);
+  if (!u) return;
+  const t = today();
+  for (const it of unitItems(u)) {
+    const c = Store.get('cards', it.id);
+    if (!c || !c.mastered) continue;
+    if (c.prevIntro || c.right || c.wrong) {
+      Store.patch('cards', it.id, {
+        mastered: false, box: c.prevBox || 0, due: c.prevDue || t, intro: c.prevIntro || t,
+        prevBox: null, prevDue: null, prevIntro: null,
+      });
+    } else {
+      Store.del('cards', it.id);
+    }
+  }
+}
+function levelUnits(levelNum) {
+  return (CONTENT?.levels || []).find((L) => +L.level === +levelNum)?.units || [];
+}
+function isLevelMastered(levelNum) {
+  const us = levelUnits(levelNum);
+  return us.length > 0 && us.every((u) => isUnitMastered(u.id));
+}
+function markLevelMastered(levelNum) {
+  for (const u of levelUnits(levelNum)) markUnitMastered(u.id);
+}
+function unmarkLevelMastered(levelNum) {
+  for (const u of levelUnits(levelNum)) unmarkUnitMastered(u.id);
+}
+function saveCustomSentence({ en, arti, lessonId }) {
+  const e = String(en || '').trim(), a = String(arti || '').trim();
+  if (!e || !a) return null;
+  const t = today();
+  return Store.put('cards', 'k_' + uid(), {
+    src: 'kalimat', unit: null, lesson: lessonId || null, kind: 'kalimat',
+    en: e, arti: a, ex: '', exArti: '', type: 'kalimat',
+    box: 0, intro: t, due: t, right: 0, wrong: 0, added: t,
+  });
 }
 function currentUnitId() {
   if (!ORDER.length) return null;
@@ -157,22 +244,23 @@ function ensureTodayNew() {
   if (!queueReady()) return;
   const t = today(), s = settings();
   const all = Store.all('cards');
-  let need = s.newPerDay - all.filter((c) => c.intro === t).length;
+  let need = s.newPerDay - all.filter((c) => c.intro === t && !c.mastered && c.src !== 'kalimat').length;
   if (need <= 0) return;
   // kartu buatan sendiri didahulukan
-  const fresh = all.filter((c) => !c.intro && c.src !== 'course').sort((a, b) => String(a.added).localeCompare(String(b.added)) || a._t - b._t);
+  const fresh = all.filter((c) => !c.intro && !c.mastered && c.src !== 'course').sort((a, b) => String(a.added).localeCompare(String(b.added)) || a._t - b._t);
   for (const c of fresh) { if (need <= 0) break; Store.patch('cards', c.id, { intro: t, due: t, box: 0 }); need--; }
   if (need <= 0 || !ORDER.length) return;
   for (let i = Math.max(0, ORDER.indexOf(s.startUnit)); i < ORDER.length && need > 0; i++) {
     for (const it of unitItems(UNITS.get(ORDER[i]))) {
       if (need <= 0) break;
-      if (Store.get('cards', it.id)?.intro) continue;
+      const cur = Store.get('cards', it.id);
+      if (cur?.intro || cur?.mastered) continue;
       Store.put('cards', it.id, { src: 'course', unit: it.unit, kind: it.kind, en: it.en, arti: it.arti, ex: it.ex, exArti: it.exArti, type: it.type, box: 0, intro: t, due: t, right: 0, wrong: 0, added: t });
       need--;
     }
   }
 }
-const dueCards = () => { const t = today(); return Store.all('cards').filter((c) => c.intro && c.due && c.due <= t); };
+const dueCards = () => { const t = today(); return Store.all('cards').filter((c) => c.intro && !c.mastered && c.due && c.due <= t); };
 const guessType = (en) => { const n = wordCount(en); return n >= 4 ? 'kalimat' : n >= 2 ? 'frasa' : 'kata'; };
 function applyGrade(c, g) {
   const t = today();
@@ -217,7 +305,7 @@ function toast(msg) {
 function confetti() {
   const box = document.createElement('div');
   box.className = 'confetti';
-  const colors = ['#b49cf0', '#8a6fd6', '#cdb8f6', '#f6b5cf', '#f8e08e', '#a8d8bf'];
+  const colors = ['#f7a8c4', '#e8779f', '#fcd3e1', '#ffc2d4', '#f8e08e', '#a8d8bf'];
   for (let i = 0; i < 46; i++) {
     const s = document.createElement('i');
     s.style.left = Math.random() * 100 + 'vw';
@@ -231,20 +319,20 @@ function confetti() {
 }
 function mascotLocal(mood = 'happy') {
   const eyes = {
-    happy: '<path d="M37 66q7-8 14 0M69 66q7-8 14 0" stroke="#3b2a5a" stroke-width="4.5" fill="none" stroke-linecap="round"/>',
-    normal: '<circle cx="44" cy="65" r="6" fill="#3b2a5a"/><circle cx="76" cy="65" r="6" fill="#3b2a5a"/><circle cx="46" cy="63" r="2" fill="#fff"/><circle cx="78" cy="63" r="2" fill="#fff"/>',
+    happy: '<path d="M37 66q7-8 14 0M69 66q7-8 14 0" stroke="#4a2a3d" stroke-width="4.5" fill="none" stroke-linecap="round"/>',
+    normal: '<circle cx="44" cy="65" r="6" fill="#4a2a3d"/><circle cx="76" cy="65" r="6" fill="#4a2a3d"/><circle cx="46" cy="63" r="2" fill="#fff"/><circle cx="78" cy="63" r="2" fill="#fff"/>',
     love: '<path d="M44 72l-7-7a4.5 4.5 0 0 1 7-5.5a4.5 4.5 0 0 1 7 5.5z" fill="#e0679d"/><path d="M76 72l-7-7a4.5 4.5 0 0 1 7-5.5a4.5 4.5 0 0 1 7 5.5z" fill="#e0679d"/>',
-    sleepy: '<path d="M37 66h14M69 66h14" stroke="#3b2a5a" stroke-width="4.5" stroke-linecap="round"/>',
+    sleepy: '<path d="M37 66h14M69 66h14" stroke="#4a2a3d" stroke-width="4.5" stroke-linecap="round"/>',
   }[mood] || '';
-  const mouth = mood === 'sleepy' ? '<ellipse cx="60" cy="82" rx="4" ry="3" fill="#3b2a5a"/>' : '<path d="M53 79q7 8 14 0" stroke="#3b2a5a" stroke-width="4" fill="none" stroke-linecap="round"/>';
+  const mouth = mood === 'sleepy' ? '<ellipse cx="60" cy="82" rx="4" ry="3" fill="#4a2a3d"/>' : '<path d="M53 79q7 8 14 0" stroke="#4a2a3d" stroke-width="4" fill="none" stroke-linecap="round"/>';
   return `<svg viewBox="0 0 120 120" class="mascot-svg" aria-hidden="true">
-    <g stroke="#3b2a5a" stroke-width="2.5">
-      <ellipse cx="40" cy="30" rx="11" ry="25" transform="rotate(-14 40 30)" fill="#cbb9f5"/>
-      <ellipse cx="80" cy="30" rx="11" ry="25" transform="rotate(14 80 30)" fill="#cbb9f5"/>
-      <ellipse cx="60" cy="74" rx="46" ry="40" fill="#d9ccfa"/>
+    <g stroke="#4a2a3d" stroke-width="2.5">
+      <ellipse cx="40" cy="30" rx="11" ry="25" transform="rotate(-14 40 30)" fill="#f7bfd2"/>
+      <ellipse cx="80" cy="30" rx="11" ry="25" transform="rotate(14 80 30)" fill="#f7bfd2"/>
+      <ellipse cx="60" cy="74" rx="46" ry="40" fill="#fff0f4"/>
     </g>
-    <ellipse cx="40" cy="33" rx="4.5" ry="15" transform="rotate(-14 40 33)" fill="#f6c3da"/>
-    <ellipse cx="80" cy="33" rx="4.5" ry="15" transform="rotate(14 80 33)" fill="#f6c3da"/>
+    <ellipse cx="40" cy="33" rx="4.5" ry="15" transform="rotate(-14 40 33)" fill="#fbd3e0"/>
+    <ellipse cx="80" cy="33" rx="4.5" ry="15" transform="rotate(14 80 33)" fill="#fbd3e0"/>
     ${eyes}
     <ellipse cx="32" cy="80" rx="8" ry="4.5" fill="#f3a9c9" opacity=".9"/>
     <ellipse cx="88" cy="80" rx="8" ry="4.5" fill="#f3a9c9" opacity=".9"/>
@@ -253,8 +341,8 @@ function mascotLocal(mood = 'happy') {
 }
 const mascot = (mood = 'happy') => (window.Deco?.mascot ? window.Deco.mascot(mood) : mascotLocal(mood));
 const ring = (pct) => `<div class="ring" style="--p:${pct}"><svg viewBox="0 0 36 36" aria-hidden="true">
-  <circle class="ring-bg" cx="18" cy="18" r="15.9" fill="none" stroke="#e5daf6" stroke-width="3.4"/>
-  <circle class="ring-fg" cx="18" cy="18" r="15.9" fill="none" stroke="#8c6fd2" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="${pct} 100" transform="rotate(-90 18 18)"/>
+  <circle class="ring-bg" cx="18" cy="18" r="15.9" fill="none" stroke="#fbdfea" stroke-width="3.4"/>
+  <circle class="ring-fg" cx="18" cy="18" r="15.9" fill="none" stroke="#e27aa5" stroke-width="3.4" stroke-linecap="round" pathLength="100" stroke-dasharray="${pct} 100" transform="rotate(-90 18 18)"/>
   </svg><b>${pct}%</b></div>`;
 
 /* ---------- overlay ---------- */
@@ -297,7 +385,7 @@ VIEWS.home = () => {
   const rewardPct = clamp(Math.round((st / s.rewardDays) * 100), 0, 100);
   const cards = Store.all('cards');
   const learned = cards.filter((c) => c.intro).length;
-  const mastered = cards.filter((c) => c.box >= MASTERED).length;
+  const mastered = cards.filter((c) => c.mastered || c.box >= MASTERED).length;
   const tot = cards.reduce((a, c) => [a[0] + (c.right || 0), a[1] + (c.right || 0) + (c.wrong || 0)], [0, 0]);
   const acc = tot[1] ? Math.round((tot[0] / tot[1]) * 100) : 0;
 
@@ -336,6 +424,7 @@ VIEWS.home = () => {
       </section>
 
       ${learnCard()}
+      ${grammarTodayCard()}
 
       ${note ? `<section class="card note-card"><span class="stamp-big">${STAMP(note.stamp, 'DITERIMA')}</span><div><p class="tiny">Pesan dari ${esc(s.partner)} · ${fmtDate(note.id)}</p><p class="note hand">${esc(note.note)}</p></div></section>` : ''}
     </div>
@@ -397,6 +486,44 @@ function learnCard() {
     </div>
   </section>`;
 }
+function grammarTodayCard() {
+  const stages = CONTENT?.grammar?.stages || [];
+  if (!stages.length || !GRAMMAR_ORDER.length) return '';
+  const t = today();
+  const startStage = settings().startStage || 'A';
+  const stageOrder = ['A', 'B', 'C', 'D', 'E'];
+  const startIdx = Math.max(0, stageOrder.indexOf(startStage));
+  const doneRecs = Store.all('lessons').filter((l) => GRAMMAR_LESSONS.has(l.id) && l.done);
+  const doneSet = new Set(doneRecs.map((l) => l.id));
+  const lastDone = doneRecs.slice().sort((a, b) => String(b.at || '').localeCompare(String(a.at || '')) || (b._t || 0) - (a._t || 0))[0] || null;
+  const nextId = GRAMMAR_ORDER.find((id) => !doneSet.has(id) && stageOrder.indexOf(GRAMMAR_LESSONS.get(id).stage) >= startIdx)
+    || GRAMMAR_ORDER.find((id) => !doneSet.has(id))
+    || null;
+  const daysSince = lastDone?.at ? diffDays(lastDone.at, t) : 99;
+  const isReview = !!lastDone && (daysSince < 2 || !nextId);
+  let targetId = nextId;
+  if (isReview) {
+    const pick = doneRecs.slice().sort((a, b) => (+a.best || 0) - (+b.best || 0) || String(a.at || '').localeCompare(String(b.at || '')))[0];
+    targetId = pick?.id || lastDone.id;
+  }
+  const g = targetId && GRAMMAR_LESSONS.get(targetId);
+  if (!g) return '';
+  const num = Number(g.id.slice(1)) || 0;
+  const rec = Store.get('lessons', g.id);
+  const gtab = isReview ? 'practice' : 'lesson';
+  return `<section class="card learn-card">
+    <div class="between"><h2>${I('pencil')} Grammar hari ini</h2><span class="pill">Tahap ${esc(g.stage)}${g.cefr ? ` · ${esc(g.cefr)}` : ''}</span></div>
+    <button class="learn-unit" data-act="openGrammar" data-g="${esc(g.id)}" data-gtab="${gtab}">
+      ${ring(Math.round((doneSet.size / Math.max(1, GRAMMAR_ORDER.length)) * 100))}
+      <span><b>${num}. ${esc(g.title)}</b><small>${esc(g.titleEn)}</small>
+      <em class="tiny">${isReview ? `Ulangi latihan pelajaran sebelumnya${rec?.best ? ` (skor ${rec.best}%)` : ''}` : `Jalur Kalimat · ${doneSet.size}/${GRAMMAR_ORDER.length} selesai`}</em></span>
+    </button>
+    <div class="row2">
+      <button class="btn soft" data-act="openGrammar" data-g="${esc(g.id)}" data-gtab="lesson">${I('bookOpen')} Baca konsep</button>
+      <button class="btn soft" data-act="openGrammar" data-g="${esc(g.id)}" data-gtab="practice">${I('target')} ${isReview ? 'Ulangi latihan' : 'Latihan'}</button>
+    </div>
+  </section>`;
+}
 function weekDots(k) {
   const t = today(), m = mondayOf(t), start = idx().first;
   let h = '';
@@ -431,9 +558,9 @@ VIEWS.cards = () => {
   const t = today(), all = Store.all('cards');
   const n = {
     all: all.filter((c) => c.intro || c.src !== 'course').length,
-    today: all.filter((c) => c.intro === t).length,
-    learn: all.filter((c) => c.intro && (c.box || 0) < MASTERED).length,
-    mastered: all.filter((c) => c.box >= MASTERED).length,
+    today: all.filter((c) => c.intro === t && !c.mastered).length,
+    learn: all.filter((c) => c.intro && !c.mastered && (c.box || 0) < MASTERED).length,
+    mastered: all.filter((c) => c.mastered || c.box >= MASTERED).length,
     custom: all.filter((c) => c.src !== 'course').length,
   };
   const chip = (f, label) => `<button class="chip ${UI.filter === f ? 'sel' : ''}" data-act="filter" data-f="${f}">${label}</button>`;
@@ -453,14 +580,14 @@ function cardListHTML() {
   const t = today(), q = UI.q.trim().toLowerCase();
   let list = Store.all('cards').filter((c) => c.intro || c.src !== 'course');
   if (q) list = list.filter((c) => String(c.en).toLowerCase().includes(q) || String(c.arti).toLowerCase().includes(q));
-  if (UI.filter === 'today') list = list.filter((c) => c.intro === t);
-  if (UI.filter === 'learn') list = list.filter((c) => c.intro && (c.box || 0) < MASTERED);
-  if (UI.filter === 'mastered') list = list.filter((c) => c.box >= MASTERED);
+  if (UI.filter === 'today') list = list.filter((c) => c.intro === t && !c.mastered);
+  if (UI.filter === 'learn') list = list.filter((c) => c.intro && !c.mastered && (c.box || 0) < MASTERED);
+  if (UI.filter === 'mastered') list = list.filter((c) => c.mastered || c.box >= MASTERED);
   if (UI.filter === 'custom') list = list.filter((c) => c.src !== 'course');
   list.sort((a, b) => String(b.intro || '9').localeCompare(String(a.intro || '9')) || (b._t || 0) - (a._t || 0));
   if (!list.length) return `<li class="empty">${q ? 'Tidak ada yang cocok.' : 'Belum ada kartu di sini. Kartu dari kurikulum muncul otomatis tiap hari.'}</li>`;
   return list.slice(0, 400).map((c) => {
-    const due = !c.intro ? 'antre' : c.due <= t ? 'hari ini' : `${diffDays(t, c.due)} hr lagi`;
+    const due = c.mastered ? 'dikuasai' : !c.intro ? 'antre' : !c.due ? 'selesai' : c.due <= t ? 'hari ini' : `${diffDays(t, c.due)} hr lagi`;
     const lvl = Array.from({ length: MAX_BOX }, (_, i) => `<i class="${i < (c.box || 0) ? 'on' : ''}"></i>`).join('');
     return `<li class="word" data-act="editWord" data-id="${esc(c.id)}">
       <div class="w-main"><b>${esc(c.en)}</b> <span class="badge ${esc(c.type)}">${esc(c.type)}</span><br><span class="muted">${esc(c.arti)}</span></div>
@@ -591,6 +718,7 @@ VIEWS.more = () => {
       </div>
       <label>Mulai kurikulum dari<select name="startLevel">${lvOpts}</select></label>
       <p class="tiny">Unit tertentu bisa dipilih langsung di tab Belajar.</p>
+      ${CONTENT?.placement ? `<button type="button" class="btn soft" data-act="openPlacement">${I('target')} ${s.placement ? 'Ulangi tes penempatan' : 'Ikuti tes penempatan'}</button>` : ''}
       <label>Arah kuis<select name="direction">${sel('mix', 'Campur')}${sel('id2en', 'Arti → Inggris')}${sel('en2id', 'Inggris → arti')}</select></label>
       <div class="row2">
         <label>Hadiah setelah (hari)<input type="number" name="rewardDays" min="1" max="365" value="${esc(s.rewardDays)}"></label>
@@ -812,7 +940,7 @@ function startQuiz(mode, ids) {
   } else {
     pool = dueCards();
     if (!pool.length) {
-      const known = Store.all('cards').filter((c) => c.intro);
+      const known = Store.all('cards').filter((c) => c.intro && !c.mastered);
       if (!known.length) { toast('Belum ada kartu. Buka tab Belajar dulu ya.'); go('learn'); return; }
       pool = shuffle(known).slice(0, 15);
       practice = true;
@@ -955,6 +1083,8 @@ const ACTIONS = {
   practiceIds: (el) => { closeSheet(); startQuiz('mandiri', el.dataset.ids.split(',').filter(Boolean)); },
   study: () => studySheet(),
   openUnit: (el) => { closeSheet(); go('learn', { unit: el.dataset.unit, tab: el.dataset.utab }); },
+  openGrammar: (el) => { closeSheet(); go('learn', { grammar: el.dataset.g, tab: el.dataset.gtab }); },
+  openPlacement: () => { closeSheet(); go('learn', { placement: true }); },
   reveal: () => {
     Q.revealed = true;
     renderQuiz();
@@ -982,7 +1112,7 @@ const ACTIONS = {
   resetWord: (el) => {
     const c = Store.get('cards', el.dataset.id);
     if (!c) return;
-    Store.patch('cards', c.id, { box: 0, due: today(), intro: c.intro || today(), right: 0, wrong: 0 });
+    Store.patch('cards', c.id, { box: 0, due: today(), intro: c.intro || today(), right: 0, wrong: 0, mastered: false });
     closeSheet(); render(); toast('Kartu diulang dari nol.');
   },
   bulk: () => openSheet(`
@@ -1178,6 +1308,8 @@ const isTyping = () => { const a = document.activeElement; return !!a && /^(INPU
 function go(tab, params) {
   UI.tab = tab;
   if (tab === 'learn' && params?.unit && window.Learn?.openUnit) window.Learn.openUnit(params.unit, params.tab);
+  else if (tab === 'learn' && params?.grammar && window.Learn?.openGrammar) window.Learn.openGrammar(params.grammar, params.tab);
+  else if (tab === 'learn' && params?.placement && window.Learn?.openPlacement) window.Learn.openPlacement();
   else render();
   scrollTo(0, 0);
 }
@@ -1221,10 +1353,15 @@ window.App = {
   get content() { return CONTENT; },
   unit: (id) => UNITS.get(id) || null,
   unitItems: (id) => unitItems(UNITS.get(id)),
+  grammarLesson: (id) => GRAMMAR_LESSONS.get(id) || null,
+  grammarOrder: () => GRAMMAR_ORDER.slice(),
   courseCardId, unitStats, startUnitNow, currentUnitId,
+  isUnitMastered, isLevelMastered, markUnitMastered, unmarkUnitMastered, markLevelMastered, unmarkLevelMastered,
+  saveCustomSentence,
   studyCards: (ids) => studySheet(ids),
   cardState: (id) => Store.get('cards', id),
   settings: () => Store.settings(),
+  setSettings,
 };
 
 /* ---------- boot ---------- */
@@ -1260,11 +1397,16 @@ let lastDay = today();
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && today() !== lastDay && !Q) { lastDay = today(); render(); setTimeout(dailyBackup, 1500); }
 });
-if ('serviceWorker' in navigator && location.protocol !== 'file:' && location.hostname !== 'localhost') {
-  const hadController = !!navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (hadController) toast('Versi baru terpasang. Tutup lalu buka lagi aplikasinya.');
-  });
-  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  if (isLocal) {
+    navigator.serviceWorker.getRegistrations().then((regs) => regs.forEach((r) => r.unregister())).catch(() => {});
+  } else {
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadController) toast('Versi baru terpasang. Tutup lalu buka lagi aplikasinya.');
+    });
+    addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  }
 }
 boot();

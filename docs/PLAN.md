@@ -18,6 +18,13 @@
 - [x] Curriculum Level 3 — B1 Menengah (`content/level3.json`, 12/12 units)
 - [x] Curriculum Level 4 — B2 Menengah Atas (`content/level4.json`, 12/12 units)
 - [x] Curriculum Level 5 — C1 / IELTS 7 (`content/level5.json`, 12/12 units)
+- [x] Jalur Kalimat — engineering & UI (`tools/validate-content.mjs`, `app.js`, `store.js`, `sw.js` v7, `learn.js`, `learn.css`):
+  - [x] Content loader (`content/grammar-a.json`..`grammar-e.json`, `content/placement.json`) + validator for grammar & placement schemas
+  - [x] Jalur Kalimat path (stages A–E), lesson page (konsep, rumus, tabel, contoh, jebakan, tautan unit), & new exercise checkers (`transform`, `build`, `write`)
+  - [x] Placement test (~25 soal) setting `startUnit` & `startStage` (earlier stages optional, not locked)
+  - [x] "Sudah kuasai" / "Batal kuasai" per unit & per level (skips mastered cards from setoran)
+  - [x] "Kalimat buatanku" saved from `write` exercises into `cards` collection for normal spaced-repetition setoran
+  - [x] Home card "Grammar hari ini" (next lesson every 2–3 days, otherwise review prompt)
 - [ ] Excel backup (`xlsx.js`). `backup.js` currently exports/imports JSON (v2 and v1 files)
 - [ ] Full end-to-end integration & sync verification
 

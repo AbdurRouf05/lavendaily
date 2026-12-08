@@ -1,4 +1,4 @@
-/* Lavendaily: hiasan lavender + maskot, semuanya string SVG (window.Deco).
+/* Sakuradaily: hiasan bunga sakura + maskot, semuanya string SVG (window.Deco).
    Warna lewat CSS variable (dengan cadangan hex) supaya ikut tema.
    Deco.sprig(cls)  Deco.bunch(cls)  Deco.divider(cls)  Deco.petals(n)  Deco.mascot(mood, cls) */
 (function () {
@@ -6,12 +6,12 @@
 
   var v = function (name, hex) { return 'var(--' + name + ',' + hex + ')'; };
   var K = {
-    ink: v('ink', '#3b2a5a'),
-    bud: v('l5', '#8c6fd2'), bud2: v('l4', '#ac94e2'),
-    stem: v('sage', '#86b392'), leaf: v('sage-l', '#b3d4ba'),
-    rib: v('pink2', '#e07aa6'), rib2: v('berry', '#a23e78'),
-    fur: v('fur', '#ddd1fb'), ear: v('fur2', '#cbb9f5'), blush: v('blush', '#f5b3cf'),
-    nose: v('pink2', '#e07aa6'), heart: v('heart', '#e0679d'), star: v('butter', '#fdeb9a'),
+    ink: v('ink', '#4a2538'),
+    petal: v('l3', '#f4bdd1'), petal2: v('l4', '#eb93b4'), petal3: v('l5', '#dd6b96'),
+    branch: v('branch', '#9c6d63'), stem: v('sage', '#7ea884'), leaf: v('sage-l', '#b2d3b7'),
+    rib: v('pink2', '#e66a98'), rib2: v('berry', '#9e3361'),
+    fur: v('fur', '#ffe4ed'), ear: v('fur2', '#fad0df'), blush: v('blush', '#ff9ec2'),
+    nose: v('pink2', '#e66a98'), heart: v('heart', '#e8568a'), star: v('butter', '#fdeca6'),
   };
   var r1 = function (x) { return Math.round(x * 10) / 10; };
   var fill = function (c) { return ' style="fill:' + c + '"'; };
@@ -21,50 +21,67 @@
   function svg(vb, cls, body) {
     return '<svg class="deco ' + (cls || '') + '" viewBox="' + vb + '" aria-hidden="true" focusable="false">' + body + '</svg>';
   }
-  function at(x, y, rot, inner) { return '<g transform="translate(' + x + ' ' + y + ') rotate(' + rot + ')">' + inner + '</g>'; }
-  function ell(x, y, rx, ry, rot) {
-    return '<ellipse cx="' + r1(x) + '" cy="' + r1(y) + '" rx="' + r1(rx) + '" ry="' + r1(ry) + '" transform="rotate(' + r1(rot) + ' ' + r1(x) + ' ' + r1(y) + ')"/>';
+  function at(x, y, rot, inner) { return '<g transform="translate(' + r1(x) + ' ' + r1(y) + ') rotate(' + r1(rot) + ')">' + inner + '</g>'; }
+
+  // Satu kelopak sakura berlekuk di ujung, menghadap atas dari (0,0)
+  function petalPath(r) {
+    var w = r1(r * 0.54), y1 = r1(-r * 0.34), y2 = r1(-r * 0.88), n = r1(r * 0.16), yn = r1(-r * 0.8);
+    return 'M0 0C-' + w + ' ' + y1 + ' -' + w + ' ' + y2 + ' -' + n + ' ' + r1(-r) +
+      'L0 ' + yn + 'L' + n + ' ' + r1(-r) +
+      'C' + w + ' ' + y2 + ' ' + w + ' ' + y1 + ' 0 0Z';
   }
 
-  /* Satu tangkai lavender, pangkal di (0,0), tumbuh ke atas sepanjang len.
-     o: { seed, bud (ukuran kuncup), n (jumlah ruas), leaves (bool), bend } */
-  function stalk(len, o) {
+  // Bunga sakura 5 kelopak di (x, y) berjari-jari r
+  function blossom(x, y, r, rot, col) {
+    var p = petalPath(r), g = '';
+    for (var i = 0; i < 5; i++) {
+      g += '<path d="' + p + '" transform="rotate(' + (i * 72) + ')"/>';
+    }
+    var c1 = col || K.petal, c2 = col === K.petal2 ? K.petal3 : K.petal2;
+    var sr = r1(r * 0.24), sd = r1(r * 0.36);
+    var st = '<circle r="' + sr + '"' + fill(K.star) + '/>';
+    for (var j = 0; j < 5; j++) {
+      var a = (j * 72 + 36) * Math.PI / 180;
+      st += '<circle cx="' + r1(Math.cos(a) * sd) + '" cy="' + r1(Math.sin(a) * sd) + '" r="' + r1(r * 0.08) + '"' + fill(K.petal3) + '/>';
+    }
+    return at(x, y, rot || 0, '<g' + both(c1, c2, r1(Math.max(0.6, r * 0.09))) + '>' + g + '</g>' + st);
+  }
+
+  // Kuncup sakura kecil
+  function bud(x, y, r, rot) {
+    return at(x, y, rot || 0,
+      '<path d="M0 0Q' + r1(r * 0.65) + ' ' + r1(-r * 0.55) + ' 0 ' + r1(-r * 1.4) + 'Q' + r1(-r * 0.65) + ' ' + r1(-r * 0.55) + ' 0 0Z"' + both(K.petal2, K.petal3, 0.7) + '/>' +
+      '<path d="M-' + r1(r * 0.3) + ' ' + r1(-r * 0.2) + 'Q0 ' + r1(r * 0.2) + ' ' + r1(r * 0.3) + ' ' + r1(-r * 0.2) + '"' + line(K.stem, 1) + '/>');
+  }
+
+  // Daun kecil sakura
+  function leaf(x, y, L, rot) {
+    var w = r1(L * 0.36);
+    return at(x, y, rot, '<path d="M0 0Q' + w + ' ' + r1(-L / 2) + ' 0 ' + r1(-L) + 'Q-' + w + ' ' + r1(-L / 2) + ' 0 0Z"' + both(K.leaf, K.stem, 0.7) + '/>');
+  }
+
+  /* Satu ranting sakura, pangkal di (0,0), tumbuh ke atas sepanjang len.
+     o: { seed, scale, leaves (bool), bend } */
+  function branch(len, o) {
     o = o || {};
-    var R = rng(o.seed || 3), k = o.bend == null ? len * 0.06 : o.bend;
-    var P = [0, 0, k, -len * 0.35, -k * 0.6, -len * 0.7, k * 0.25, -len];
+    var k = o.bend == null ? len * 0.08 : o.bend;
+    var s = o.scale || (len / 92);
+    var P = [0, 0, k, -len * 0.35, -k * 0.7, -len * 0.7, k * 0.3, -len];
     var pt = function (t) {
       var u = 1 - t, a = u * u * u, b = 3 * u * u * t, c = 3 * u * t * t, d = t * t * t;
       return [a * P[0] + b * P[2] + c * P[4] + d * P[6], a * P[1] + b * P[3] + c * P[5] + d * P[7]];
     };
-    var ang = function (t) {
-      var u = 1 - t;
-      var dx = 3 * u * u * (P[2] - P[0]) + 6 * u * t * (P[4] - P[2]) + 3 * t * t * (P[6] - P[4]);
-      var dy = 3 * u * u * (P[3] - P[1]) + 6 * u * t * (P[5] - P[3]) + 3 * t * t * (P[7] - P[5]);
-      return Math.atan2(dy, dx);
-    };
-    var b = o.bud || len / 30, n = o.n || 9, t0 = 0.4;
-    var out = '<path d="M0 0C' + P.slice(2).map(r1).join(' ') + '"' + line(K.stem, r1(b * 0.7)) + '/>';
+    var out = '<path d="M0 0C' + P.slice(2).map(r1).join(' ') + '"' + line(K.branch, r1(2.1 * s)) + '/>';
     if (o.leaves !== false) {
-      var lv = '';
-      [[0.1, -1], [0.2, 1]].forEach(function (q) {
-        var p = pt(q[0]), L = b * 5.4, w = b * 1.25;
-        lv += '<path d="M0 0Q' + r1(w) + ' ' + r1(-L / 2) + ' 0 ' + r1(-L) + 'Q' + r1(-w) + ' ' + r1(-L / 2) + ' 0 0Z" transform="translate(' +
-          r1(p[0]) + ' ' + r1(p[1]) + ') rotate(' + r1(ang(q[0]) * 57.3 + 90 + q[1] * 34) + ')"/>';
-      });
-      out += '<g' + fill(K.leaf) + '>' + lv + '</g>';
+      var p1 = pt(0.22), p2 = pt(0.56);
+      out += leaf(p1[0], p1[1], 14 * s, -42) + leaf(p2[0], p2[1], 12 * s, 48);
     }
-    var back = '', front = '';
-    for (var i = 0; i < n; i++) {
-      var u = i / (n - 1), t = t0 + (0.99 - t0) * (1 - Math.pow(1 - u, 1.3));
-      var p = pt(t), a = ang(t), s = b * (1 - 0.5 * Math.pow(u, 1.4)) * (0.9 + R() * 0.2);
-      var dx = Math.cos(a), dy = Math.sin(a), deg = a * 57.3 + 90, j = (R() - 0.5) * 14;
-      if (i < n - 1) {
-        back += ell(p[0] + dy * s * 1.05 + dx * s * 0.25, p[1] - dx * s * 1.05 + dy * s * 0.25, s * 0.8, s * 1.35, deg - 40 + j);
-        back += ell(p[0] - dy * s * 1.05 + dx * s * 0.25, p[1] + dx * s * 1.05 + dy * s * 0.25, s * 0.8, s * 1.35, deg + 40 + j);
-      }
-      front += ell(p[0] + dx * s * 0.55, p[1] + dy * s * 0.55, s * 0.72, s * 1.2, deg + j * 0.4);
-    }
-    return out + '<g' + fill(K.bud) + '>' + back + '</g><g' + fill(K.bud2) + '>' + front + '</g>';
+    var b1 = pt(0.45), b2 = pt(0.7), b3 = pt(0.92), b4 = pt(0.82);
+    out += bud(b4[0] + 4 * s, b4[1], 4.2 * s, 32);
+    out += blossom(b1[0] - 4 * s, b1[1], 7.4 * s, -15, K.petal);
+    out += blossom(b2[0] + 4.5 * s, b2[1], 8.2 * s, 22, K.petal2);
+    out += blossom(b3[0] - 1 * s, b3[1], 6.4 * s, 8, K.petal);
+    return out;
   }
 
   // pita kupu-kupu kecil, simpul di (0,0)
@@ -79,7 +96,7 @@
   var once = function (key, make) { return cache[key] || (cache[key] = make()); };
   var withCls = function (s, cls) { return s.replace('class="deco ', 'class="deco ' + (cls ? cls + ' ' : '')); };
 
-  /* ---------- maskot: kelinci-bulat, versi lebih imut ---------- */
+  /* ---------- maskot: kelinci-bulat strawberry milk + bunga sakura di telinga ---------- */
   var HEART = 'M0 4.6C-1.5 3.5-5.8.9-5.8-2C-5.8-4-4.3-5.3-2.7-5.3-1.5-5.3-.5-4.6 0-3.7.5-4.6 1.5-5.3 2.7-5.3 4.3-5.3 5.8-4 5.8-2 5.8.9 1.5 3.5 0 4.6Z';
   var MOOD = {
     normal: {
@@ -90,7 +107,7 @@
     happy: {
       eyes: '<path d="M37 72.5q7-9.5 14 0M69 72.5q7-9.5 14 0"' + line(K.ink, 4.4) + '/>',
       mouth: '<path d="M53.6 81.2q6.4 9.6 12.8 0z"' + both(K.ink, K.ink, 1.8) + '/>' +
-        '<path d="M56.4 85.6q3.6 2.8 7.2 0q-3.6-2.4-7.2 0z" fill="#f59bc0"/>',
+        '<path d="M56.4 85.6q3.6 2.8 7.2 0q-3.6-2.4-7.2 0z" fill="#ff9ec2"/>',
       extra: '<path class="mascot-float" d="M15 27c.7 4.4 1.8 5.5 6.2 6.2-4.4.7-5.5 1.8-6.2 6.2-.7-4.4-1.8-5.5-6.2-6.2 4.4-.7 5.5-1.8 6.2-6.2z"' +
         both(K.star, K.ink, 1.3) + '/>',
     },
@@ -110,13 +127,13 @@
   function mascot(mood, cls) {
     var m = MOOD[mood] ? mood : 'happy', M = MOOD[m];
     var body = once('mbody', function () {
-      return '<g class="mascot-sprig">' + at(85, 53, 28, stalk(51, { seed: 9, n: 8, bud: 2.5, leaves: false, bend: 2 })) + '</g>' +
-        '<g style="stroke:' + K.ink + '" stroke-width="2.5" stroke-linejoin="round">' +
+      return '<g style="stroke:' + K.ink + '" stroke-width="2.5" stroke-linejoin="round">' +
         '<g' + fill(K.ear) + '><ellipse cx="40" cy="31" rx="12" ry="24" transform="rotate(-13 40 31)"/><ellipse cx="80" cy="31" rx="12" ry="24" transform="rotate(15 80 31)"/></g>' +
         '<path' + fill(K.fur) + ' d="M60 36C86 36 107 54 107 80C107 103 88 113 60 113C32 113 13 103 13 80C13 54 34 36 60 36Z"/>' +
         '<g' + fill(K.fur) + '><ellipse cx="44" cy="110.5" rx="8.5" ry="5.6"/><ellipse cx="76" cy="110.5" rx="8.5" ry="5.6"/></g></g>' +
         '<g' + fill(K.blush) + '><ellipse cx="40.6" cy="34" rx="5" ry="15" transform="rotate(-13 40 31)"/><ellipse cx="79.4" cy="34" rx="5" ry="15" transform="rotate(15 80 31)"/></g>' +
-        '<path d="M27 61q5-12.5 17.5-15.5"' + line('#fff', 3.6) + ' opacity=".75"/><circle cx="50" cy="44" r="1.9" fill="#fff" opacity=".75"/>' +
+        '<path d="M27 61q5-12.5 17.5-15.5"' + line('#fff', 3.6) + ' opacity=".8"/><circle cx="50" cy="44" r="1.9" fill="#fff" opacity=".8"/>' +
+        '<g class="mascot-sprig">' + leaf(91, 46, 13, 52) + blossom(88, 43, 10.5, 16, K.petal2) + '</g>' +
         '<g class="mascot-blush"' + fill(K.blush) + ' opacity=".9"><ellipse cx="30" cy="81.5" rx="8.6" ry="5.2"/><ellipse cx="90" cy="81.5" rx="8.6" ry="5.2"/></g>' +
         '<path d="M57.4 76.2h5.2l-2.6 3z"' + both(K.nose, K.nose, 1.6) + '/>';
     });
@@ -127,30 +144,33 @@
   window.Deco = {
     sprig: function (cls) {
       return withCls(once('sprig', function () {
-        return svg('0 0 30 100', '', at(15, 97, 3, stalk(92, { seed: 5 })));
+        return svg('0 0 34 100', '', at(17, 97, 2, branch(88, { seed: 5, scale: 0.96 })));
       }), cls);
     },
     bunch: function (cls) {
       return withCls(once('bunch', function () {
-        var s = function (rot, len, seed) { return at(40, 76, rot, '<g transform="translate(0 24)">' + stalk(len, { seed: seed, bend: 3 }) + '</g>'); };
-        return svg('0 0 80 104', '', s(-21, 88, 7) + s(20, 86, 13) + s(-1, 98, 5) + at(40, 77, -4, BOW));
+        var s = function (rot, len, bend) { return at(40, 76, rot, '<g transform="translate(0 24)">' + branch(len, { bend: bend, scale: len / 96 }) + '</g>'); };
+        return svg('0 0 80 104', '', s(-24, 82, -5) + s(23, 80, 5) + s(-1, 92, 3) + at(40, 77, -4, BOW));
       }), cls);
     },
     divider: function (cls) {
       return withCls(once('divider', function () {
-        var sp = function (rot, seed) { return at(100, 12, rot, '<g transform="translate(0 -6)">' + stalk(52, { seed: seed, n: 8, bud: 1.9, leaves: false, bend: 1.5 }) + '</g>'); };
         var wave = function (x) { return 'M' + x + ' 12.5q4-3 8 0t8 0 8 0 8 0'; };
-        return svg('0 0 200 24', '', '<path d="' + wave(10) + wave(158) + '"' + line(K.bud2, 1.6) + ' opacity=".7"/>' +
-          sp(-90, 4) + sp(90, 8) + '<circle cx="100" cy="12" r="3.2"' + both(K.rib, K.rib2, 0.9) + '/>');
+        return svg('0 0 200 24', '',
+          '<path d="' + wave(10) + wave(158) + '"' + line(K.petal2, 1.6) + ' opacity=".7"/>' +
+          '<path d="M52 12.5Q76 10 100 12Q124 14 148 12.5"' + line(K.branch, 1.6) + '/>' +
+          leaf(74, 12, 10, -55) + leaf(126, 12, 10, 55) +
+          blossom(64, 12, 5.2, -12, K.petal) + blossom(136, 12, 5.2, 18, K.petal) +
+          blossom(100, 12, 7.6, 0, K.petal2));
       }), cls);
     },
-    // kelopak yang melayang pelan; posisinya tetap (seed), bukan acak tiap render
+    // kelopak sakura yang melayang pelan; posisinya tetap (seed), bukan acak tiap render
     petals: function (n) {
       n = n == null ? 10 : n;
       var R = rng(11), h = '';
       for (var i = 0; i < n; i++) {
         h += '<i style="--x:' + r1(((i + 0.15 + R() * 0.7) * 100) / n) + '%;--d:' + r1(18 + R() * 14) + 's;--w:-' + r1(R() * 30) +
-          's;--s:' + r1(0.7 + R() * 0.6) + ';--sw:' + Math.round((18 + R() * 36) * (i % 2 ? -1 : 1)) + 'px;--o:' + r1(0.35 + R() * 0.3) + '"></i>';
+          's;--s:' + r1(0.7 + R() * 0.6) + ';--sw:' + Math.round((18 + R() * 36) * (i % 2 ? -1 : 1)) + 'px;--o:' + r1(0.42 + R() * 0.3) + '"></i>';
       }
       return '<div class="petals" aria-hidden="true">' + h + '</div>';
     },

@@ -1,0 +1,1924 @@
+{
+  "stage": "A",
+  "title": "Anatomi kalimat",
+  "subtitle": "Pondasi: subjek, kata kerja, frasa benda, auxiliary",
+  "cefr": "A1-A2",
+  "lessons": [
+    {
+      "id": "g01",
+      "title": "Subjek + kata kerja + objek",
+      "titleEn": "Sentence basics: S + V + O",
+      "goal": "Bisa membangun kalimat bahasa Inggris yang lengkap dengan subjek, kata kerja, dan urutan kata yang tepat.",
+      "summary": "Setiap kalimat bahasa Inggris wajib punya subjek dan kata kerja, dengan urutan dasar Subjek + Kata Kerja + Objek, diikuti tempat lalu waktu.",
+      "explain": [
+        "Dalam bahasa Indonesia, kita sering berbicara tanpa subjek atau tanpa kata kerja: 'Hujan lagi', 'Sudah makan?', atau 'Dia capek banget.' Dalam bahasa Inggris, kalimat lengkap **wajib** punya dua tulang punggung: **subjek** (pelaku atau topik) dan **kata kerja** (aksi atau keadaan). Tanpa salah satunya, kalimat terasa patah di telinga penutur asli.",
+        "Kalau tidak ada pelaku nyata — misalnya saat membicarakan cuaca, jam, hari, atau jarak — bahasa Inggris tetap memasang subjek kosong **It**: `It is raining.`, `It is seven o'clock.`, `It is far from here.` Untuk menyatakan keberadaan ('ada'), pakai **There** di depan to be: `There is a café near my flat.` Jangan langsung mulai dengan `Is raining` atau `Have a café`.",
+        "Urutan kata bahasa Inggris juga jauh lebih ketat daripada bahasa Indonesia. Pola standarnya adalah **Subjek + Kata Kerja + Objek (S + V + O)**: `Raka drinks tea.` Objek menempel langsung setelah kata kerja — jangan selipkan kata keterangan di tengahnya. Kita bilang `I like coffee very much`, bukan `I like very much coffee`.",
+        "Kalau ada keterangan **tempat** dan **waktu**, keduanya diletakkan di belakang dengan urutan **Tempat dulu, baru Waktu**: `Lila studies English at the library every evening.` Keterangan waktu boleh pindah ke awal kalimat untuk penekanan (`Every evening, Lila studies English at the library.`), tapi jangan taruh di antara subjek dan kata kerja seperti pola Indonesia 'Saya kemarin pergi ke pasar'."
+      ],
+      "formula": [
+        {
+          "label": "Dengan objek",
+          "pattern": "S + V + O (+ tempat + waktu)",
+          "example": "Raka reads the news at home every morning."
+        },
+        {
+          "label": "Tanpa objek",
+          "pattern": "S + V (+ tempat + waktu)",
+          "example": "The train arrives at the station at eight."
+        },
+        {
+          "label": "Cuaca / jam / jarak",
+          "pattern": "It + is + keterangan",
+          "example": "It is quite cold in Melbourne today."
+        }
+      ],
+      "table": {
+        "head": [
+          "Bagian",
+          "Bahasa Indonesia",
+          "Bahasa Inggris",
+          "Catatan"
+        ],
+        "rows": [
+          [
+            "Subjek wajib",
+            "Sudah sampai di kantor.",
+            "I arrived at the office.",
+            "Subjek tidak boleh dihilangkan."
+          ],
+          [
+            "Kata kerja wajib",
+            "Kamarnya bersih.",
+            "The room is clean.",
+            "Pakai to be jika tidak ada aksi."
+          ],
+          [
+            "Subjek kosong It",
+            "Sekarang jam sembilan.",
+            "It is nine o'clock now.",
+            "It mengisi slot subjek."
+          ],
+          [
+            "Tempat lalu waktu",
+            "Kami kemarin makan di kafe.",
+            "We ate at a café yesterday.",
+            "Waktu di akhir, bukan setelah subjek."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Lila makes breakfast in the kitchen every morning.",
+          "arti": "Lila membuat sarapan di dapur setiap pagi."
+        },
+        {
+          "en": "It is very humid in Jakarta this week.",
+          "arti": "Minggu ini di Jakarta sangat lembap."
+        },
+        {
+          "en": "Dimas plays football at the park on Sundays.",
+          "arti": "Dimas bermain sepak bola di taman setiap hari Minggu."
+        },
+        {
+          "en": "There is a quiet bookshop near the university.",
+          "arti": "Ada toko buku yang tenang dekat kampus."
+        },
+        {
+          "en": "Sari watches British dramas on her laptop at night.",
+          "arti": "Sari menonton drama Inggris di laptopnya pada malam hari."
+        },
+        {
+          "en": "My parents live in Yogyakarta.",
+          "arti": "Orang tua saya tinggal di Yogyakarta."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Is very hot today.",
+          "right": "It is very hot today.",
+          "note": "Cuaca dan suhu butuh subjek kosong It di awal kalimat."
+        },
+        {
+          "wrong": "I like very much Indonesian food.",
+          "right": "I like Indonesian food very much.",
+          "note": "Objek (Indonesian food) harus menempel langsung setelah kata kerja (like)."
+        },
+        {
+          "wrong": "Budi every day goes to the gym.",
+          "right": "Budi goes to the gym every day.",
+          "note": "Frasa waktu seperti every day diletakkan di akhir kalimat (atau di awal), bukan di antara subjek dan kata kerja."
+        },
+        {
+          "wrong": "Have many students in this class.",
+          "right": "There are many students in this class.",
+          "note": "Untuk menyatakan 'ada', pakai There is / There are, bukan Have."
+        }
+      ],
+      "links": [
+        "l1u01",
+        "l1u04"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "___ very windy near the beach today.",
+          "options": [
+            "Is",
+            "It is",
+            "There is"
+          ],
+          "answer": 1,
+          "explain": "Untuk cuaca (windy), bahasa Inggris memakai subjek kosong It: It is very windy."
+        },
+        {
+          "type": "fill",
+          "q": "___ is a small pharmacy next to the station. (kata untuk 'ada')",
+          "answer": [
+            "There"
+          ],
+          "explain": "Untuk menyatakan keberadaan sesuatu ('ada'), pakai There is / There are."
+        },
+        {
+          "type": "order",
+          "words": [
+            "coffee",
+            "at",
+            "Raka",
+            "morning.",
+            "drinks",
+            "home",
+            "every"
+          ],
+          "answer": "Raka drinks coffee at home every morning.",
+          "explain": "Urutan standar: Subjek (Raka) + Kata kerja (drinks) + Objek (coffee) + Tempat (at home) + Waktu (every morning)."
+        },
+        {
+          "type": "fix",
+          "q": "Lila speaks very well English.",
+          "answer": [
+            "Lila speaks English very well."
+          ],
+          "explain": "Objek (English) harus langsung mengikuti kata kerja (speaks), baru diikuti cara (very well)."
+        },
+        {
+          "type": "transform",
+          "q": "Raka plays badminton.",
+          "task": "Tambahkan keterangan tempat 'at the sports hall' dan waktu 'every Friday' di posisi yang tepat",
+          "answer": [
+            "Raka plays badminton at the sports hall every Friday.",
+            "Every Friday, Raka plays badminton at the sports hall.",
+            "Every Friday Raka plays badminton at the sports hall."
+          ],
+          "explain": "Urutan alami di akhir kalimat adalah tempat dulu (at the sports hall), baru waktu (every Friday). Waktu juga boleh diletakkan di awal kalimat."
+        },
+        {
+          "type": "transform",
+          "q": "Sari listens to podcasts.",
+          "task": "Tambahkan 'on the train' dan 'every morning' ke kalimat ini",
+          "answer": [
+            "Sari listens to podcasts on the train every morning.",
+            "Every morning, Sari listens to podcasts on the train.",
+            "Every morning Sari listens to podcasts on the train."
+          ],
+          "explain": "Letakkan tempat (on the train) sebelum waktu (every morning), atau pindahkan every morning ke awal kalimat."
+        },
+        {
+          "type": "transform",
+          "q": "Very quiet in the library today.",
+          "task": "Lengkapi dengan subjek dan kata kerja yang hilang agar menjadi kalimat benar",
+          "answer": [
+            "It is very quiet in the library today.",
+            "It's very quiet in the library today."
+          ],
+          "explain": "Kalimat suasana/keadaan tempat seperti ini butuh subjek kosong It dan to be is."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas met his tutor yesterday at the café.",
+          "task": "Perbaiki urutan tempat dan waktunya agar lebih natural",
+          "answer": [
+            "Dimas met his tutor at the café yesterday.",
+            "Yesterday, Dimas met his tutor at the café.",
+            "Yesterday Dimas met his tutor at the café."
+          ],
+          "explain": "Di akhir kalimat, tempat (at the café) mendahului waktu (yesterday)."
+        },
+        {
+          "type": "build",
+          "q": "Hari ini hujan di Bandung.",
+          "hint": [
+            "it",
+            "raining",
+            "in Bandung",
+            "today"
+          ],
+          "answer": [
+            "It is raining in Bandung today.",
+            "It's raining in Bandung today.",
+            "Today it is raining in Bandung.",
+            "Today, it is raining in Bandung.",
+            "Today it's raining in Bandung.",
+            "Today, it's raining in Bandung."
+          ],
+          "explain": "Cuaca memakai subjek It + is raining, diikuti tempat (in Bandung) lalu waktu (today)."
+        },
+        {
+          "type": "build",
+          "q": "Saya sangat suka makanan pedas.",
+          "hint": [
+            "I",
+            "like",
+            "spicy food",
+            "very much"
+          ],
+          "answer": [
+            "I like spicy food very much.",
+            "I really like spicy food."
+          ],
+          "explain": "Objek (spicy food) langsung setelah like; very much diletakkan di akhir kalimat."
+        },
+        {
+          "type": "build",
+          "q": "Budi belajar bahasa Inggris di rumah setiap malam.",
+          "hint": [
+            "Budi",
+            "study",
+            "English",
+            "at home",
+            "every evening"
+          ],
+          "answer": [
+            "Budi studies English at home every evening.",
+            "Every evening, Budi studies English at home.",
+            "Every evening Budi studies English at home.",
+            "Budi studies English at home every night.",
+            "Every night, Budi studies English at home.",
+            "Every night Budi studies English at home."
+          ],
+          "explain": "Subjek tunggal Budi memakai studies, lalu objek (English), tempat (at home), dan waktu (every evening/night)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang rutinitas harianmu atau pasanganmu dengan pola S + V + O + Tempat + Waktu.",
+          "count": 3,
+          "pattern": "S + V(s/es) + O + tempat + waktu",
+          "checklist": [
+            "Setiap kalimat punya subjek dan kata kerja yang jelas.",
+            "Objek langsung menempel setelah kata kerja.",
+            "Keterangan tempat ditulis sebelum keterangan waktu di akhir kalimat."
+          ],
+          "samples": [
+            {
+              "en": "I drink black coffee at my desk every morning.",
+              "arti": "Saya minum kopi hitam di meja kerja setiap pagi."
+            },
+            {
+              "en": "Lila cooks dinner in the kitchen at seven o'clock.",
+              "arti": "Lila memasak makan malam di dapur pukul tujuh."
+            },
+            {
+              "en": "We practise English in the living room every evening.",
+              "arti": "Kami berlatih bahasa Inggris di ruang tamu setiap malam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "title": "To be vs kata kerja biasa",
+      "titleEn": "To be vs action verbs",
+      "goal": "Bisa membedakan kapan kalimat memakai am/is/are dan kapan langsung memakai kata kerja biasa tanpa to be.",
+      "summary": "Pakai to be (am/is/are) untuk identitas, sifat, dan lokasi; pakai kata kerja biasa langsung untuk aksi dan kebiasaan, tanpa pernah menggabungkan am/is/are + V1.",
+      "explain": [
+        "Salah satu kesalahan paling sering dari penutur Indonesia adalah menyelipkan `am/is/are` di depan kata kerja biasa: `I am work in Jakarta` atau `She is like tea.` Ini sering terjadi karena di sekolah kita terbiasa merasa `I am` itu satu paket yang artinya 'saya'. Padahal `am` adalah kata kerja sendiri.",
+        "Bayangkan kalimat present simple punya **dua jalur terpisah**. **Jalur 1: To be (am/is/are)** dipakai ketika kalimat **tidak** punya kata kerja aksi — yaitu saat menyebut identitas/profesi (`Raka is an engineer`), sifat/perasaan (`I am tired`), atau lokasi (`They are in Perth`). Di sini `am/is/are` adalah satu-satunya kata kerja.",
+        "**Jalur 2: Kata kerja biasa** dipakai untuk aksi, kebiasaan, atau keadaan batin (`work, live, eat, like, know, agree, want`). Karena sudah ada kata kerja, **jangan tambahkan am/is/are**: `I work in Jakarta`, `She likes tea`, `I agree with you.` (Kombinasi `am/is/are + V-ing` memang ada, tapi itu khusus untuk aksi yang sedang berlangsung saat ini, yang akan dibahas di Tahap B.)",
+        "Dua jalur ini juga berbeda saat membuat kalimat negatif dan pertanyaan. Jalur **to be** cukup menambah `not` atau memindah `am/is/are` ke depan: `She isn't busy.`, `Are you ready?` Sebaliknya, jalur **kata kerja biasa** butuh bantuan `do/does`: `She doesn't work here.`, `Do you like coffee?` Jangan pernah bilang `I'm not agree` atau `Are you live here?`."
+      ],
+      "formula": [
+        {
+          "label": "To be (+)",
+          "pattern": "S + am/is/are + sifat / benda / tempat",
+          "example": "Lila is tired today."
+        },
+        {
+          "label": "To be (- / ?)",
+          "pattern": "S + am/is/are not... / Am/Is/Are + S...?",
+          "example": "Is Lila at the hospital?"
+        },
+        {
+          "label": "Kata kerja (+)",
+          "pattern": "S + V1 / V-s + O",
+          "example": "Lila works at a hospital."
+        },
+        {
+          "label": "Kata kerja (- / ?)",
+          "pattern": "S + don't/doesn't + V1 / Do/Does + S + V1?",
+          "example": "Does Lila work at a hospital?"
+        }
+      ],
+      "table": {
+        "head": [
+          "Yang dijelaskan",
+          "Jalur",
+          "Benar",
+          "Salah"
+        ],
+        "rows": [
+          [
+            "Profesi / identitas",
+            "To be",
+            "Dimas is a designer.",
+            "Dimas a designer."
+          ],
+          [
+            "Sifat / perasaan",
+            "To be",
+            "We are ready.",
+            "We ready."
+          ],
+          [
+            "Lokasi",
+            "To be",
+            "The keys are on the desk.",
+            "The keys on the desk."
+          ],
+          [
+            "Aksi / kebiasaan",
+            "Kata kerja",
+            "I wake up at six.",
+            "I am wake up at six."
+          ],
+          [
+            "Pendapat / rasa",
+            "Kata kerja",
+            "I agree with you.",
+            "I am agree with you."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka is a software developer, and he works from home.",
+          "arti": "Raka seorang pengembang perangkat lunak, dan dia bekerja dari rumah."
+        },
+        {
+          "en": "I agree with your plan completely.",
+          "arti": "Saya sepenuhnya setuju dengan rencanamu."
+        },
+        {
+          "en": "Sari isn't hungry, so she doesn't want dinner yet.",
+          "arti": "Sari tidak lapar, jadi dia belum mau makan malam."
+        },
+        {
+          "en": "Are you from Surabaya, or do you just live there?",
+          "arti": "Kamu asli Surabaya, atau cuma tinggal di sana?"
+        },
+        {
+          "en": "The flat is small, but it has a lot of natural light.",
+          "arti": "Apartemennya kecil, tapi punya banyak cahaya alami."
+        },
+        {
+          "en": "They don't know the address, and they are a bit lost.",
+          "arti": "Mereka tidak tahu alamatnya, dan mereka agak tersesat."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I am work in a bank.",
+          "right": "I work in a bank.",
+          "note": "Work sudah kata kerja. Untuk rutinitas/fakta, langsung pakai S + V1 tanpa am."
+        },
+        {
+          "wrong": "I am not agree with that.",
+          "right": "I don't agree with that.",
+          "note": "Agree adalah kata kerja biasa (bukan kata sifat), jadi negatifnya memakai don't, bukan am not."
+        },
+        {
+          "wrong": "Are you like spicy food?",
+          "right": "Do you like spicy food?",
+          "note": "Like adalah kata kerja biasa, jadi pertanyaannya memakai Do, bukan Are."
+        },
+        {
+          "wrong": "Lila very busy this week.",
+          "right": "Lila is very busy this week.",
+          "note": "Busy adalah kata sifat, bukan kata kerja. Wajib pakai to be is."
+        }
+      ],
+      "links": [
+        "l1u01",
+        "l1u04",
+        "l2u01"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "___ you understand this question?",
+          "options": [
+            "Are",
+            "Do",
+            "Is"
+          ],
+          "answer": 1,
+          "explain": "Understand adalah kata kerja biasa, jadi pertanyaannya memakai Do, bukan Are."
+        },
+        {
+          "type": "fill",
+          "q": "Budi ___ a morning person, so he hates waking up early. (be, negatif)",
+          "answer": [
+            "isn't",
+            "is not"
+          ],
+          "explain": "A morning person adalah frasa benda (identitas), jadi pakai jalur to be: isn't / is not."
+        },
+        {
+          "type": "order",
+          "words": [
+            "agree",
+            "with",
+            "I",
+            "don't",
+            "point.",
+            "that"
+          ],
+          "answer": "I don't agree with that point.",
+          "explain": "Agree adalah kata kerja biasa, jadi bentuk negatifnya I don't agree."
+        },
+        {
+          "type": "fix",
+          "q": "She is live near the train station.",
+          "answer": [
+            "She lives near the train station."
+          ],
+          "explain": "Live sudah kata kerja; hapus is dan tambahkan -s karena subjeknya she."
+        },
+        {
+          "type": "transform",
+          "q": "Raka is free tonight.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Raka isn't free tonight.",
+            "Raka is not free tonight."
+          ],
+          "explain": "Free adalah kata sifat (jalur to be), jadi cukup tambahkan not setelah is."
+        },
+        {
+          "type": "transform",
+          "q": "Lila likes bitter coffee.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Lila doesn't like bitter coffee.",
+            "Lila does not like bitter coffee."
+          ],
+          "explain": "Likes adalah kata kerja biasa (jalur kata kerja), jadi negatifnya memakai doesn't + like (tanpa -s)."
+        },
+        {
+          "type": "transform",
+          "q": "They live in Sydney.",
+          "task": "Jadikan pertanyaan Ya/Tidak",
+          "answer": [
+            "Do they live in Sydney?"
+          ],
+          "explain": "Live adalah kata kerja biasa, jadi pertanyaan dibuka dengan Do."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas is from Bandung.",
+          "task": "Jadikan pertanyaan Ya/Tidak",
+          "answer": [
+            "Is Dimas from Bandung?"
+          ],
+          "explain": "Kalimat ini memakai to be is, jadi cukup pindahkan Is ke depan subjek."
+        },
+        {
+          "type": "build",
+          "q": "Saya setuju denganmu.",
+          "hint": [
+            "I",
+            "agree",
+            "with you"
+          ],
+          "answer": [
+            "I agree with you."
+          ],
+          "explain": "Agree adalah kata kerja biasa, jadi langsung I agree with you (tanpa am)."
+        },
+        {
+          "type": "build",
+          "q": "Sari tidak bekerja di akhir pekan.",
+          "hint": [
+            "Sari",
+            "work",
+            "at the weekend"
+          ],
+          "answer": [
+            "Sari doesn't work at the weekend.",
+            "Sari does not work at the weekend.",
+            "Sari doesn't work on weekends.",
+            "Sari does not work on weekends.",
+            "Sari doesn't work at weekends.",
+            "Sari does not work at weekends."
+          ],
+          "explain": "Work adalah kata kerja biasa, jadi pakai doesn't work (bukan isn't work)."
+        },
+        {
+          "type": "build",
+          "q": "Apakah kamu capek hari ini?",
+          "hint": [
+            "you",
+            "tired",
+            "today"
+          ],
+          "answer": [
+            "Are you tired today?"
+          ],
+          "explain": "Tired adalah kata sifat, jadi pakai jalur to be: Are you tired today?"
+        },
+        {
+          "type": "write",
+          "q": "Tulis 4 kalimat tentang dirimu: 2 kalimat memakai to be (profesi/sifat/lokasi) dan 2 kalimat memakai kata kerja biasa (kebiasaan/kesukaan).",
+          "count": 4,
+          "pattern": "S + am/is/are + ...  |  S + V1 / don't + V1 ...",
+          "checklist": [
+            "Dua kalimat memakai am/is/are diikuti kata sifat, benda, atau tempat.",
+            "Dua kalimat memakai kata kerja biasa tanpa am/is/are.",
+            "Tidak ada kombinasi am/is/are + V1."
+          ],
+          "samples": [
+            {
+              "en": "I'm a graphic designer from Bandung.",
+              "arti": "Saya seorang desainer grafis dari Bandung."
+            },
+            {
+              "en": "My flat is quiet and comfortable.",
+              "arti": "Apartemen saya tenang dan nyaman."
+            },
+            {
+              "en": "I drink green tea every afternoon.",
+              "arti": "Saya minum teh hijau setiap sore."
+            },
+            {
+              "en": "I don't watch television on weekdays.",
+              "arti": "Saya tidak menonton televisi pada hari kerja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "title": "Frasa benda: a/an/the + kata sifat + benda",
+      "titleEn": "Noun phrases: articles & adjectives",
+      "goal": "Bisa menyusun frasa benda bahasa Inggris dengan urutan kata sifat dan pilihan a/an/the yang tepat.",
+      "summary": "Dalam bahasa Inggris, kata sifat selalu mendahului kata benda (terbalik dari bahasa Indonesia), dan benda tunggal yang bisa dihitung wajib punya penentu seperti a, an, the, atau my.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata benda disebut dulu baru sifatnya: 'kopi panas', 'sepatu baru', 'rumah tua yang besar'. Bahasa Inggris membalik urutan ini: **penentu + kata sifat + kata benda**. Jadi kita bilang `hot coffee`, `new shoes`, dan `a big old house`. Jangan pernah menaruh kata sifat setelah benda seperti `coffee hot`.",
+        "Bedanya lagi: di bahasa Inggris, **kata sifat tidak pernah berubah bentuk** meski bendanya jamak. Kita bilang `two small bags`, bukan `two smalls bags`. Yang mendapat akhiran jamak `-s` hanyalah kata bendanya.",
+        "Setiap kata benda tunggal yang bisa dihitung **tidak boleh telanjang** — ia wajib punya penentu di depannya (`a`, `an`, `the`, `my`, `this`, dll.). Pakai **a** sebelum bunyi konsonan (`a book`, `a university` karena bunyinya /juː/) dan **an** sebelum bunyi vokal (`an apple`, `an hour` karena huruf h tidak dibunyikan).",
+        "Kapan pakai **a/an**, **the**, atau tanpa article? Pakai **a/an** saat menyebut benda untuk pertama kali atau salah satu dari banyak (`I bought a flat.`). Pakai **the** saat lawan bicara sudah tahu benda mana yang dimaksud — karena sudah disebut sebelumnya, jelas dari situasi, atau hanya ada satu (`The flat is near the station.`, `Close the door, please.`, `the sun`). Untuk hal yang **umum** (benda jamak atau uncountable), jangan pakai article: `Coffee is popular here.`, `Cats love sleeping.`"
+      ],
+      "formula": [
+        {
+          "label": "Tunggal baru",
+          "pattern": "a / an + (kata sifat) + benda tunggal",
+          "example": "Raka bought a cheap second-hand bike."
+        },
+        {
+          "label": "Spesifik / sudah jelas",
+          "pattern": "the + (kata sifat) + benda",
+          "example": "The black jacket is on the chair."
+        },
+        {
+          "label": "Umum (jamak / tak terhitung)",
+          "pattern": "(kata sifat) + benda jamak / uncountable",
+          "example": "Fresh vegetables are cheap at the market."
+        }
+      ],
+      "table": {
+        "head": [
+          "Penentu",
+          "Dipakai saat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "a",
+            "Tunggal, belum spesifik, bunyi awal konsonan",
+            "a quiet café, a university"
+          ],
+          [
+            "an",
+            "Tunggal, belum spesifik, bunyi awal vokal",
+            "an honest friend, an umbrella"
+          ],
+          [
+            "the",
+            "Spesifik, sudah disebut, atau unik",
+            "the kitchen, the moon, the café we visited"
+          ],
+          [
+            "(tanpa article)",
+            "Jamak atau uncountable secara umum",
+            "Indonesian coffee, good books"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Lila lives in a bright modern flat near the city centre.",
+          "arti": "Lila tinggal di apartemen modern yang terang dekat pusat kota."
+        },
+        {
+          "en": "It takes an hour to reach the airport by train.",
+          "arti": "Butuh satu jam untuk sampai ke bandara naik kereta."
+        },
+        {
+          "en": "Raka is looking for a new job in Melbourne.",
+          "arti": "Raka sedang mencari pekerjaan baru di Melbourne."
+        },
+        {
+          "en": "I ordered a sandwich and a tea. The sandwich was delicious.",
+          "arti": "Saya memesan roti lapis dan teh. Roti lapisnya enak sekali."
+        },
+        {
+          "en": "Good communication skills are important for IELTS.",
+          "arti": "Keterampilan komunikasi yang baik penting untuk IELTS."
+        },
+        {
+          "en": "Could you pass me the blue notebook on the table?",
+          "arti": "Boleh tolong ambilkan buku catatan biru di atas meja itu?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I want to buy a bag new.",
+          "right": "I want to buy a new bag.",
+          "note": "Kata sifat (new) selalu berada di depan kata benda (bag)."
+        },
+        {
+          "wrong": "She is an university student.",
+          "right": "She is a university student.",
+          "note": "Pilihan a/an ikut bunyi, bukan huruf. University diawali bunyi konsonan /j/ ('yu'), jadi pakai a."
+        },
+        {
+          "wrong": "Dimas has very good idea.",
+          "right": "Dimas has a very good idea.",
+          "note": "Idea adalah benda tunggal countable, jadi wajib ada penentu (a)."
+        },
+        {
+          "wrong": "The music helps me relax.",
+          "right": "Music helps me relax.",
+          "note": "Saat membicarakan musik secara umum (uncountable), jangan pakai the."
+        }
+      ],
+      "links": [
+        "l1u06",
+        "l4u09"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "We waited for ___ hour outside the embassy.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": 1,
+          "explain": "Huruf h pada hour tidak dibunyikan (/aʊə/), jadi diawali bunyi vokal dan memakai an."
+        },
+        {
+          "type": "fill",
+          "q": "I saw a stray cat in our street. ___ cat looked very hungry. (a/an/the)",
+          "answer": [
+            "The"
+          ],
+          "explain": "Kucing itu sudah disebut di kalimat pertama, jadi sekarang spesifik: The cat."
+        },
+        {
+          "type": "order",
+          "words": [
+            "a",
+            "bought",
+            "jacket.",
+            "Sari",
+            "warm",
+            "winter"
+          ],
+          "answer": "Sari bought a warm winter jacket.",
+          "explain": "Urutan frasa benda: penentu (a) + kata sifat (warm) + kata benda penjelas (winter) + benda utama (jacket)."
+        },
+        {
+          "type": "fix",
+          "q": "Budi has two bigs suitcases for his trip.",
+          "answer": [
+            "Budi has two big suitcases for his trip."
+          ],
+          "explain": "Kata sifat (big) tidak pernah mendapat akhiran -s, walaupun bendanya jamak (suitcases)."
+        },
+        {
+          "type": "transform",
+          "q": "Raka has a flat.",
+          "task": "Tambahkan kata sifat 'small' dan 'cosy' ke frasa bendanya",
+          "answer": [
+            "Raka has a small, cosy flat.",
+            "Raka has a small cosy flat.",
+            "Raka has a cosy, small flat.",
+            "Raka has a cosy small flat."
+          ],
+          "explain": "Kata sifat diletakkan di antara a dan benda (flat)."
+        },
+        {
+          "type": "transform",
+          "q": "Lila found a café. It is quiet.",
+          "task": "Gabungkan menjadi satu kalimat dengan kata sifat di depan kata benda",
+          "answer": [
+            "Lila found a quiet café.",
+            "Lila found a quiet cafe."
+          ],
+          "explain": "Pindahkan kata sifat quiet ke depan café: a quiet café."
+        },
+        {
+          "type": "transform",
+          "q": "That is an interesting book.",
+          "task": "Ubah menjadi bentuk jamak (Those are...)",
+          "answer": [
+            "Those are interesting books."
+          ],
+          "explain": "Saat menjadi jamak, an hilang, book menjadi books, dan kata sifat interesting tetap tanpa -s."
+        },
+        {
+          "type": "transform",
+          "q": "I like the hot tea.",
+          "task": "Ubah menjadi pernyataan umum tentang teh panas (bukan secangkir tertentu)",
+          "answer": [
+            "I like hot tea."
+          ],
+          "explain": "Untuk benda uncountable secara umum, hapus the: I like hot tea."
+        },
+        {
+          "type": "build",
+          "q": "Dia punya mobil tua berwarna merah.",
+          "hint": [
+            "he",
+            "have",
+            "old",
+            "red",
+            "car"
+          ],
+          "answer": [
+            "He has an old red car.",
+            "He has an old, red car.",
+            "He's got an old red car.",
+            "He has got an old red car."
+          ],
+          "explain": "Urutan: an + old (usia) + red (warna) + car. Pakai an karena old diawali bunyi vokal."
+        },
+        {
+          "type": "build",
+          "q": "Dapur di apartemen kami sangat bersih.",
+          "hint": [
+            "kitchen",
+            "in our flat",
+            "very clean"
+          ],
+          "answer": [
+            "The kitchen in our flat is very clean.",
+            "Our flat's kitchen is very clean."
+          ],
+          "explain": "Dapurnya spesifik (di apartemen kami), jadi pakai The kitchen."
+        },
+        {
+          "type": "build",
+          "q": "Buah segar bagus untuk kesehatanmu.",
+          "hint": [
+            "fresh fruit",
+            "good for",
+            "your health"
+          ],
+          "answer": [
+            "Fresh fruit is good for your health."
+          ],
+          "explain": "Fruit secara umum bersifat uncountable dan tidak memakai the, diikuti kata kerja tunggal is."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat yang mendeskripsikan barang di kamarmu atau tempat favoritmu menggunakan pola penentu + kata sifat + benda.",
+          "count": 3,
+          "pattern": "a/an/the/my + kata sifat + benda",
+          "checklist": [
+            "Semua kata sifat berada di depan kata benda.",
+            "Setiap benda tunggal countable memakai penentu (a, an, the, my, dll.).",
+            "Pemilihan a vs an mengikuti bunyi awal kata setelahnya."
+          ],
+          "samples": [
+            {
+              "en": "There is a wooden desk near the window.",
+              "arti": "Ada meja kayu di dekat jendela."
+            },
+            {
+              "en": "I have an old blue mug for my morning tea.",
+              "arti": "Saya punya mug biru tua untuk teh pagi saya."
+            },
+            {
+              "en": "The local library is a peaceful place to study.",
+              "arti": "Perpustakaan lokal itu tempat yang tenang untuk belajar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "title": "Jamak, countable vs uncountable",
+      "titleEn": "Plurals, countable & uncountable nouns",
+      "goal": "Bisa membentuk kata benda jamak dengan benar dan membedakan benda countable dengan uncountable yang sering menjebak penutur Indonesia.",
+      "summary": "Kata benda countable bisa dihitung dan punya bentuk jamak (-s/-es/tak beraturan); benda uncountable tidak memakai a/an atau -s dan selalu diikuti kata kerja tunggal.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata benda tidak berubah saat jumlahnya lebih dari satu: 'satu apel', 'lima apel', 'banyak informasi'. Dalam bahasa Inggris, kamu harus membedakan dua kelompok besar: **countable** (bisa dihitung satuan: `apple, chair, email`) dan **uncountable** (dianggap satu kesatuan/zat/konsep: `water, rice, music, information`).",
+        "Untuk benda **countable**, jumlah lebih dari satu **wajib** memakai bentuk jamak. Umumnya tambah `-s` (`books`), tambah `-es` setelah bunyi desis `-s, -sh, -ch, -x, -o` (`buses, dishes, tomatoes`), ubah konsonan + `-y` menjadi `-ies` (`cities, stories`), atau hafalkan bentuk tak beraturan yang sering muncul: `person -> people`, `child -> children`, `man -> men`, `woman -> women`, `foot -> feet`, `tooth -> teeth`.",
+        "Untuk benda **uncountable**, ada tiga aturan keras: (1) **jangan** pakai `a/an`, (2) **jangan** tambah `-s`, dan (3) **selalu** pakai kata kerja tunggal (`is`, bukan `are`). Di sinilah penutur Indonesia paling sering terjebak, karena beberapa kata yang terasa bisa dihitung di bahasa Indonesia ternyata **uncountable** di bahasa Inggris: `information`, `advice`, `furniture`, `luggage`, `equipment`, `homework`, `news`, `traffic`, `money`, `bread`, `rice`.",
+        "Bagaimana kalau mau menghitung benda uncountable? Pakai wadah atau satuan di depannya: `a piece of advice` (satu saran), `two pieces of luggage` (dua koper), `a loaf of bread`, `three glasses of water`. Untuk jumlah tak pasti, pakai **some** di kalimat positif dan **any** di kalimat negatif/tanya; pakai **many** untuk countable jamak dan **much** untuk uncountable."
+      ],
+      "formula": [
+        {
+          "label": "Countable tunggal",
+          "pattern": "a/an/one + benda + is",
+          "example": "An email is waiting in your inbox."
+        },
+        {
+          "label": "Countable jamak",
+          "pattern": "angka / some / many + benda(-s/-es) + are",
+          "example": "Many students are preparing for IELTS."
+        },
+        {
+          "label": "Uncountable",
+          "pattern": "some / much / a lot of + benda (tanpa -s) + is",
+          "example": "The traffic is very heavy this morning."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kategori",
+          "Contoh",
+          "Bentuk salah yang umum"
+        ],
+        "rows": [
+          [
+            "Jamak reguler (-s / -es / -ies)",
+            "cups, watches, countries",
+            "three cup, two countrys"
+          ],
+          [
+            "Jamak tak beraturan",
+            "people, children, women, feet",
+            "peoples, childs, womans"
+          ],
+          [
+            "Uncountable jebakan",
+            "advice, information, furniture, luggage, news",
+            "an advice, informations, furnitures"
+          ],
+          [
+            "Menghitung uncountable",
+            "a piece of advice, two cups of tea",
+            "one advice, two teas (di konteks formal)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Lila gave me some very useful advice before my interview.",
+          "arti": "Lila memberi saya beberapa saran yang sangat berguna sebelum wawancara saya."
+        },
+        {
+          "en": "There are many people waiting at the bus stop.",
+          "arti": "Ada banyak orang yang menunggu di halte bus."
+        },
+        {
+          "en": "The news about the visa changes is quite encouraging.",
+          "arti": "Berita tentang perubahan visa itu cukup menggembirakan."
+        },
+        {
+          "en": "We don't have much furniture in our new flat yet.",
+          "arti": "Kami belum punya banyak perabotan di apartemen baru kami."
+        },
+        {
+          "en": "Raka packed two pieces of luggage for his trip to London.",
+          "arti": "Raka mengemas dua bagasi untuk perjalanannya ke London."
+        },
+        {
+          "en": "How many cities have you visited in Australia?",
+          "arti": "Berapa banyak kota yang sudah kamu kunjungi di Australia?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Thank you for the informations.",
+          "right": "Thank you for the information.",
+          "note": "Information adalah uncountable, jadi tidak pernah ditambah -s."
+        },
+        {
+          "wrong": "Can you give me an advice?",
+          "right": "Can you give me some advice?",
+          "note": "Advice tidak memakai a/an. Pakai some advice atau a piece of advice."
+        },
+        {
+          "wrong": "There are many childs in the park.",
+          "right": "There are many children in the park.",
+          "note": "Bentuk jamak dari child adalah children (tak beraturan)."
+        },
+        {
+          "wrong": "The traffic in Jakarta are terrible.",
+          "right": "The traffic in Jakarta is terrible.",
+          "note": "Traffic bersifat uncountable, jadi selalu memakai kata kerja tunggal is."
+        }
+      ],
+      "links": [
+        "l1u06",
+        "l1u08",
+        "l2u10"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The furniture in this flat ___ very modern.",
+          "options": [
+            "are",
+            "is",
+            "were"
+          ],
+          "answer": 1,
+          "explain": "Furniture adalah uncountable, jadi selalu memakai kata kerja tunggal is."
+        },
+        {
+          "type": "fill",
+          "q": "How ___ luggage can I take on this flight? (much/many)",
+          "answer": [
+            "much"
+          ],
+          "explain": "Luggage bersifat uncountable, jadi dipasangkan dengan much, bukan many."
+        },
+        {
+          "type": "order",
+          "words": [
+            "need",
+            "more",
+            "about",
+            "We",
+            "information",
+            "course.",
+            "the"
+          ],
+          "answer": "We need more information about the course.",
+          "explain": "Information uncountable, jadi tidak memakai an atau -s."
+        },
+        {
+          "type": "fix",
+          "q": "Dimas bought three new furnitures for his room.",
+          "answer": [
+            "Dimas bought three new pieces of furniture for his room.",
+            "Dimas bought some new furniture for his room."
+          ],
+          "explain": "Furniture uncountable; untuk menghitungnya pakai pieces of furniture, atau pakai some new furniture."
+        },
+        {
+          "type": "transform",
+          "q": "There is a child in the garden.",
+          "task": "Ubah menjadi bentuk jamak dengan jumlah 'three'",
+          "answer": [
+            "There are three children in the garden."
+          ],
+          "explain": "Is berubah menjadi are, dan jamak dari child adalah children."
+        },
+        {
+          "type": "transform",
+          "q": "I have a lot of homework today.",
+          "task": "Jadikan kalimat negatif menggunakan 'much'",
+          "answer": [
+            "I don't have much homework today.",
+            "I do not have much homework today.",
+            "I haven't got much homework today.",
+            "I have not got much homework today."
+          ],
+          "explain": "Homework uncountable, jadi dalam kalimat negatif memakai much (tanpa -s)."
+        },
+        {
+          "type": "transform",
+          "q": "There is a person at the door.",
+          "task": "Ubah menjadi bentuk jamak dengan jumlah 'two'",
+          "answer": [
+            "There are two people at the door."
+          ],
+          "explain": "Jamak umum dari person adalah people, diikuti to be are."
+        },
+        {
+          "type": "transform",
+          "q": "Sari gave me a good piece of advice.",
+          "task": "Ubah menjadi bentuk jamak dengan 'some' (tanpa kata 'piece')",
+          "answer": [
+            "Sari gave me some good advice."
+          ],
+          "explain": "Advice tetap tanpa -s saat dipakai bersama some."
+        },
+        {
+          "type": "build",
+          "q": "Beritanya sangat bagus.",
+          "hint": [
+            "the news",
+            "very good"
+          ],
+          "answer": [
+            "The news is very good."
+          ],
+          "explain": "Meski berakhiran -s, news bersifat uncountable dan selalu memakai is."
+        },
+        {
+          "type": "build",
+          "q": "Kami tidak punya banyak uang bulan ini.",
+          "hint": [
+            "we",
+            "much",
+            "money",
+            "this month"
+          ],
+          "answer": [
+            "We don't have much money this month.",
+            "We do not have much money this month.",
+            "We haven't got much money this month.",
+            "We have not got much money this month."
+          ],
+          "explain": "Money adalah uncountable, jadi memakai much, bukan many."
+        },
+        {
+          "type": "build",
+          "q": "Boleh saya minta dua gelas air?",
+          "hint": [
+            "can I have",
+            "two glasses",
+            "water"
+          ],
+          "answer": [
+            "Can I have two glasses of water?",
+            "Can I have two glasses of water, please?",
+            "Could I have two glasses of water?",
+            "Could I have two glasses of water, please?"
+          ],
+          "explain": "Water uncountable; hitung dengan wadahnya (two glasses of water)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat menggunakan kata uncountable yang sering menjebak (pilih dari: advice, information, furniture, traffic, luggage, news, homework).",
+          "count": 3,
+          "pattern": "S + V + some/much/the + uncountable (tanpa -s, verb tunggal)",
+          "checklist": [
+            "Tidak ada a/an atau akhiran -s pada kata uncountable.",
+            "Kata kerja yang mengikuti subjek uncountable berbentuk tunggal (is/was/helps).",
+            "Jika menghitung satuan, memakai a piece of / two pieces of."
+          ],
+          "samples": [
+            {
+              "en": "The traffic in Jakarta is usually busy on Monday mornings.",
+              "arti": "Lalu lintas di Jakarta biasanya padat pada Senin pagi."
+            },
+            {
+              "en": "My tutor gave me a useful piece of advice about essay structure.",
+              "arti": "Tutor saya memberi satu saran berguna tentang struktur esai."
+            },
+            {
+              "en": "We need more information before we book the tickets.",
+              "arti": "Kami butuh lebih banyak informasi sebelum memesan tiket."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "title": "Kata ganti: I/me/my/mine, he/him/his",
+      "titleEn": "Pronouns & possessives",
+      "goal": "Bisa memilih bentuk kata ganti yang tepat sesuai posisinya sebagai subjek, objek, kepemilikan dengan benda, atau kepemilikan mandiri.",
+      "summary": "Kata ganti bahasa Inggris berubah bentuk sesuai perannya di kalimat: subjek di depan kata kerja, objek setelah kata kerja atau preposisi, possessive adjective sebelum benda, dan possessive pronoun berdiri sendiri.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata 'saya' atau 'dia' bentuknya sama saja di mana pun letaknya: '**Saya** kenal **dia**', '**Dia** kenal **saya**', 'buku **saya**', 'buku itu milik **saya**'. Dalam bahasa Inggris, setiap posisi itu punya **bentuk kata ganti sendiri**. Kalau salah posisi, kalimat langsung terasa janggal.",
+        "Aturan dasarnya: pakai **kata ganti subjek** (`I, you, he, she, it, we, they`) sebelum kata kerja (`She called me.`). Pakai **kata ganti objek** (`me, you, him, her, it, us, them`) setelah kata kerja atau setelah preposisi seperti `to, for, with, about, between`: `Come with us.`, `This gift is for her.`, `Between you and me.` Jangan bilang `with I` atau `for she`.",
+        "Untuk kepemilikan, bedakan dua kolom. **Possessive adjective** (`my, your, his, her, its, our, their`) **wajib diikuti kata benda**: `This is my passport.` Sebaliknya, **possessive pronoun** (`mine, yours, his, hers, ours, theirs`) **berdiri sendiri tanpa kata benda** karena bendanya sudah jelas: `This passport is mine.` Jangan pernah menggabungkan keduanya (`mine passport` salah).",
+        "Dua jebakan khusus penutur Indonesia: pertama, bahasa Indonesia memakai 'dia' untuk laki-laki dan perempuan, sehingga kita sering tidak sengaja menukar `he/him/his` dan `she/her/hers` saat berbicara cepat. Kedua, bedakan **its** (miliknya, tanpa apostrof: `The cat cleaned its paws.`) dengan **it's** (singkatan dari `it is` atau `it has`: `It's raining.`)."
+      ],
+      "formula": [
+        {
+          "label": "Subjek",
+          "pattern": "I / he / she / we / they + V",
+          "example": "She sent the email this morning."
+        },
+        {
+          "label": "Objek",
+          "pattern": "S + V / preposisi + me / him / her / us / them",
+          "example": "Please send it to them today."
+        },
+        {
+          "label": "Milik + benda",
+          "pattern": "my / his / her / our / their + benda",
+          "example": "That is her umbrella."
+        },
+        {
+          "label": "Milik mandiri",
+          "pattern": "... + mine / his / hers / ours / theirs",
+          "example": "That umbrella is hers."
+        }
+      ],
+      "table": {
+        "head": [
+          "Subjek",
+          "Objek",
+          "Milik + benda",
+          "Milik mandiri"
+        ],
+        "rows": [
+          [
+            "I",
+            "me",
+            "my",
+            "mine"
+          ],
+          [
+            "you",
+            "you",
+            "your",
+            "yours"
+          ],
+          [
+            "he",
+            "him",
+            "his",
+            "his"
+          ],
+          [
+            "she",
+            "her",
+            "her",
+            "hers"
+          ],
+          [
+            "it",
+            "it",
+            "its",
+            "-"
+          ],
+          [
+            "we",
+            "us",
+            "our",
+            "ours"
+          ],
+          [
+            "they",
+            "them",
+            "their",
+            "theirs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka forgot his keys, so Lila lent him hers.",
+          "arti": "Raka lupa kuncinya, jadi Lila meminjamkan miliknya kepada dia."
+        },
+        {
+          "en": "Could you tell us when the train arrives?",
+          "arti": "Boleh beri tahu kami kapan keretanya tiba?"
+        },
+        {
+          "en": "This seat is mine, and that one by the window is yours.",
+          "arti": "Kursi ini milik saya, dan yang dekat jendela itu milikmu."
+        },
+        {
+          "en": "The café changed its opening hours last month.",
+          "arti": "Kafe itu mengubah jam bukanya bulan lalu."
+        },
+        {
+          "en": "Dimas and Sari invited me to their flat in Edinburgh.",
+          "arti": "Dimas dan Sari mengundang saya ke apartemen mereka di Edinburgh."
+        },
+        {
+          "en": "Is that notebook Budi's? Yes, it's his.",
+          "arti": "Apakah buku catatan itu milik Budi? Iya, itu miliknya."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Please come with I to the market.",
+          "right": "Please come with me to the market.",
+          "note": "Setelah preposisi (with), pakai kata ganti objek (me), bukan subjek (I)."
+        },
+        {
+          "wrong": "That blue jacket is my.",
+          "right": "That blue jacket is mine.",
+          "note": "Tanpa kata benda di belakangnya, pakai possessive pronoun (mine), bukan my."
+        },
+        {
+          "wrong": "The company moved it's office to Sydney.",
+          "right": "The company moved its office to Sydney.",
+          "note": "Its (tanpa apostrof) berarti 'miliknya'. It's adalah singkatan dari it is / it has."
+        },
+        {
+          "wrong": "Me and Raka study together.",
+          "right": "Raka and I study together.",
+          "note": "Di posisi subjek, pakai I (bukan me), dan secara sopan sebut nama orang lain dulu."
+        }
+      ],
+      "links": [
+        "l1u02"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The dog hurt ___ leg in the park.",
+          "options": [
+            "it's",
+            "its",
+            "his's"
+          ],
+          "answer": 1,
+          "explain": "Untuk kepemilikan benda/hewan, pakai its (tanpa apostrof)."
+        },
+        {
+          "type": "fill",
+          "q": "Lila is waiting for ___ at the station. (we)",
+          "answer": [
+            "us"
+          ],
+          "explain": "Setelah preposisi for, pakai bentuk objek dari we, yaitu us."
+        },
+        {
+          "type": "order",
+          "words": [
+            "is",
+            "bigger",
+            "flat",
+            "than",
+            "Their",
+            "ours."
+          ],
+          "answer": "Their flat is bigger than ours.",
+          "explain": "Their diikuti benda (flat), sedangkan ours berdiri sendiri menggantikan our flat."
+        },
+        {
+          "type": "fix",
+          "q": "This suitcase is not your; it is my.",
+          "answer": [
+            "This suitcase is not yours; it is mine.",
+            "This suitcase isn't yours; it's mine.",
+            "This suitcase isn't yours; it is mine.",
+            "This suitcase is not yours; it's mine."
+          ],
+          "explain": "Karena tidak ada kata benda setelahnya, pakai possessive pronoun: yours dan mine."
+        },
+        {
+          "type": "transform",
+          "q": "That is my laptop.",
+          "task": "Ubah memakai possessive pronoun (mulai dengan 'That laptop...')",
+          "answer": [
+            "That laptop is mine."
+          ],
+          "explain": "Saat tidak diikuti kata benda, my berubah menjadi mine."
+        },
+        {
+          "type": "transform",
+          "q": "These are her glasses.",
+          "task": "Ubah memakai possessive pronoun (mulai dengan 'These glasses...')",
+          "answer": [
+            "These glasses are hers."
+          ],
+          "explain": "Possessive pronoun untuk she adalah hers."
+        },
+        {
+          "type": "transform",
+          "q": "Raka called Lila yesterday.",
+          "task": "Ganti kedua nama orang dengan kata ganti yang tepat",
+          "answer": [
+            "He called her yesterday."
+          ],
+          "explain": "Raka sebagai subjek -> He; Lila sebagai objek -> her."
+        },
+        {
+          "type": "transform",
+          "q": "Sari and Budi met Dimas and me at the café.",
+          "task": "Ganti 'Sari and Budi' serta 'Dimas and me' dengan kata ganti",
+          "answer": [
+            "They met us at the café.",
+            "They met us at the cafe."
+          ],
+          "explain": "Sari and Budi (subjek) -> They; Dimas and me (objek) -> us."
+        },
+        {
+          "type": "build",
+          "q": "Buku ini milik mereka, bukan milik kita.",
+          "hint": [
+            "this book",
+            "theirs",
+            "not",
+            "ours"
+          ],
+          "answer": [
+            "This book is theirs, not ours.",
+            "This book is theirs and not ours."
+          ],
+          "explain": "Keduanya berdiri sendiri tanpa benda di belakangnya, jadi pakai theirs dan ours."
+        },
+        {
+          "type": "build",
+          "q": "Apakah kamu kenal dia (laki-laki)?",
+          "hint": [
+            "you",
+            "know",
+            "him"
+          ],
+          "answer": [
+            "Do you know him?"
+          ],
+          "explain": "Setelah kata kerja know, pakai bentuk objek untuk laki-laki: him."
+        },
+        {
+          "type": "build",
+          "q": "Dia (perempuan) meminjamkan kamusnya kepada saya.",
+          "hint": [
+            "she",
+            "lent",
+            "her dictionary",
+            "to me"
+          ],
+          "answer": [
+            "She lent her dictionary to me.",
+            "She lent me her dictionary."
+          ],
+          "explain": "Subjek: She; milik + benda: her dictionary; objek: me."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang barang-barang milikmu, pasanganmu, atau temanmu dengan memakai setidaknya 1 kata ganti objek dan 1 possessive pronoun (mine/yours/his/hers/ours/theirs).",
+          "count": 3,
+          "pattern": "S + V + objek  |  ... + mine/yours/his/hers/ours/theirs",
+          "checklist": [
+            "Kata ganti setelah kata kerja/preposisi memakai bentuk objek (me/him/her/us/them).",
+            "Possessive adjective (my/his/her/our/their) diikuti kata benda.",
+            "Possessive pronoun (mine/yours/his/hers/ours/theirs) berdiri sendiri tanpa kata benda."
+          ],
+          "samples": [
+            {
+              "en": "Raka gave me his spare umbrella because I forgot mine.",
+              "arti": "Raka memberi saya payung cadangannya karena saya lupa membawa milik saya."
+            },
+            {
+              "en": "Our flat is smaller than theirs, but it is closer to the station.",
+              "arti": "Apartemen kami lebih kecil daripada milik mereka, tapi lebih dekat ke stasiun."
+            },
+            {
+              "en": "Lila called us from the airport as soon as her flight landed.",
+              "arti": "Lila menelepon kami dari bandara begitu penerbangannya mendarat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "title": "Preposisi dasar tempat dan waktu",
+      "titleEn": "Basic prepositions of place & time",
+      "goal": "Bisa memilih at, on, in, to, atau tanpa preposisi secara akurat untuk waktu dan tempat.",
+      "summary": "Bahasa Indonesia memakai 'di' untuk hampir semua tempat dan waktu, sedangkan bahasa Inggris memecahnya menjadi at (titik tepat), on (hari/permukaan), dan in (ruang/rentang panjang).",
+      "explain": [
+        "Dalam bahasa Indonesia, satu kata **di** sanggup menangani hampir semuanya: 'di rumah', 'di meja', 'di Jakarta', 'di pagi hari'. Bahasa Inggris memecah 'di' berdasarkan **ukuran dan bentuk** ruang atau waktunya menjadi tiga lapisan: **at**, **on**, dan **in**.",
+        "Bayangkan sebuah piramida dari sempit ke luas. **AT** untuk titik paling sempit dan tepat: jam (`at 7.30`, `at midnight`), momen tertentu (`at night`, `at the weekend` dalam British English), dan titik lokasi atau fungsi tempat (`at the bus stop`, `at home`, `at work`, `at university`). **ON** untuk satu tingkat lebih luas: hari dan tanggal (`on Monday`, `on 15 August`, `on Friday evening`), permukaan (`on the table`, `on the wall`), serta transportasi besar (`on the bus`, `on the train`).",
+        "**IN** untuk wadah tertutup atau area/rentang waktu yang luas: bulan, musim, tahun, bagian hari (`in July`, `in autumn`, `in 2026`, `in the morning`), ruangan tertutup (`in the kitchen`, `in a box`), serta kota dan negara (`in Bandung`, `in Australia`, `in the UK`). Perhatikan pengecualian klasik: `in the morning / afternoon / evening`, tapi **`at night`**.",
+        "Dua aturan penting lain yang sering salah: pertama, untuk **arah atau perpindahan** ('ke'), pakai **to**, bukan `in` atau `at` (`go to work`, `walk to the station`). Kedua, ada kata-kata yang **tidak memakai preposisi sama sekali**: `go home` (bukan `go to home`), serta sebelum `this, next, last, every, today, tomorrow, yesterday` (`See you next Monday`, bukan `on next Monday`)."
+      ],
+      "formula": [
+        {
+          "label": "AT (titik)",
+          "pattern": "at + jam / night / titik lokasi",
+          "example": "The class starts at 9.00 at the main hall."
+        },
+        {
+          "label": "ON (hari / permukaan)",
+          "pattern": "on + hari / tanggal / permukaan",
+          "example": "We have a test on Thursday on the second floor."
+        },
+        {
+          "label": "IN (wadah / rentang luas)",
+          "pattern": "in + bulan / tahun / ruangan / kota",
+          "example": "They moved to Perth in March in 2024."
+        }
+      ],
+      "table": {
+        "head": [
+          "Preposisi",
+          "Waktu",
+          "Tempat"
+        ],
+        "rows": [
+          [
+            "at",
+            "at 8 o'clock, at noon, at night, at the weekend",
+            "at home, at work, at the station, at the entrance"
+          ],
+          [
+            "on",
+            "on Monday, on 12 May, on Sunday morning",
+            "on the desk, on the wall, on the train, on the first floor"
+          ],
+          [
+            "in",
+            "in the morning, in June, in winter, in 2025",
+            "in the room, in a bag, in Jakarta, in England"
+          ],
+          [
+            "(tanpa preposisi)",
+            "today, tomorrow, next week, last Friday, every day",
+            "go home, come here, go upstairs"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka usually drinks coffee in the morning and herbal tea at night.",
+          "arti": "Raka biasanya minum kopi di pagi hari dan teh herbal di malam hari."
+        },
+        {
+          "en": "Our IELTS exam is on Saturday morning at nine o'clock.",
+          "arti": "Ujian IELTS kami hari Sabtu pagi pukul sembilan."
+        },
+        {
+          "en": "Lila left her notebook on the kitchen table.",
+          "arti": "Lila meninggalkan buku catatannya di atas meja dapur."
+        },
+        {
+          "en": "Dimas is working in Sydney, but his family still lives in Surabaya.",
+          "arti": "Dimas bekerja di Sydney, tapi keluarganya masih tinggal di Surabaya."
+        },
+        {
+          "en": "We are going to the museum next Sunday.",
+          "arti": "Kami akan pergi ke museum hari Minggu depan."
+        },
+        {
+          "en": "After work, Sari walks home in twenty minutes.",
+          "arti": "Sepulang kerja, Sari berjalan pulang dalam dua puluh menit."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I usually study in night.",
+          "right": "I usually study at night.",
+          "note": "Pagi/siang/sore memakai in (in the morning), tapi malam selalu memakai at night."
+        },
+        {
+          "wrong": "Let's meet on next Friday.",
+          "right": "Let's meet next Friday.",
+          "note": "Jangan pakai on/in/at sebelum next, last, this, atau every."
+        },
+        {
+          "wrong": "I want to go to home now.",
+          "right": "I want to go home now.",
+          "note": "Home dengan kata kerja gerak (go, walk, get) tidak memakai to."
+        },
+        {
+          "wrong": "My birthday is in 14 August.",
+          "right": "My birthday is on 14 August.",
+          "note": "Bulan saja memakai in (in August), tapi jika ada tanggalnya menjadi on (on 14 August)."
+        }
+      ],
+      "links": [
+        "l1u03",
+        "l1u07"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The train to Manchester leaves ___ 10.15.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": 2,
+          "explain": "Jam yang spesifik selalu memakai at."
+        },
+        {
+          "type": "fill",
+          "q": "We moved to our new flat ___ October. (at/on/in)",
+          "answer": [
+            "in"
+          ],
+          "explain": "Nama bulan tanpa tanggal memakai in."
+        },
+        {
+          "type": "order",
+          "words": [
+            "on",
+            "is",
+            "The",
+            "the",
+            "wall.",
+            "clock"
+          ],
+          "answer": "The clock is on the wall.",
+          "explain": "Benda yang menempel pada permukaan (dinding) memakai on."
+        },
+        {
+          "type": "fix",
+          "q": "Budi went to Jakarta on last month.",
+          "answer": [
+            "Budi went to Jakarta last month."
+          ],
+          "explain": "Sebelum last (last month), tidak boleh memakai preposisi on atau in."
+        },
+        {
+          "type": "transform",
+          "q": "I have a meeting on Tuesday.",
+          "task": "Ubah 'on Tuesday' menjadi 'Selasa depan' (next Tuesday)",
+          "answer": [
+            "I have a meeting next Tuesday."
+          ],
+          "explain": "Saat memakai next Tuesday, preposisi on harus dihilangkan."
+        },
+        {
+          "type": "transform",
+          "q": "Lila studies in the morning.",
+          "task": "Ganti 'in the morning' dengan 'malam hari' (night)",
+          "answer": [
+            "Lila studies at night."
+          ],
+          "explain": "In the morning berubah menjadi at night (bukan in night)."
+        },
+        {
+          "type": "transform",
+          "q": "The course starts in September.",
+          "task": "Buat lebih spesifik menjadi tanggal '3 September'",
+          "answer": [
+            "The course starts on 3 September.",
+            "The course starts on 3rd September.",
+            "The course starts on September 3.",
+            "The course starts on September 3rd."
+          ],
+          "explain": "Begitu ada tanggal spesifik, in berubah menjadi on."
+        },
+        {
+          "type": "transform",
+          "q": "Raka is going to the office.",
+          "task": "Ganti 'the office' dengan 'home'",
+          "answer": [
+            "Raka is going home.",
+            "Raka's going home."
+          ],
+          "explain": "Dengan home, preposisi to dihilangkan: going home."
+        },
+        {
+          "type": "build",
+          "q": "Kunci-kuncinya ada di dalam tas saya.",
+          "hint": [
+            "the keys",
+            "in",
+            "my bag"
+          ],
+          "answer": [
+            "The keys are in my bag."
+          ],
+          "explain": "Di dalam wadah tertutup (bag) memakai in, dan keys jamak memakai are."
+        },
+        {
+          "type": "build",
+          "q": "Kami bertemu di stasiun pukul enam.",
+          "hint": [
+            "we",
+            "met",
+            "the station",
+            "six o'clock"
+          ],
+          "answer": [
+            "We met at the station at six o'clock.",
+            "We met at the station at 6 o'clock.",
+            "We met at the station at 6.00.",
+            "We met at the station at 6:00.",
+            "We met at the station at six."
+          ],
+          "explain": "Titik lokasi (at the station) dan jam tepat (at six o'clock) sama-sama memakai at."
+        },
+        {
+          "type": "build",
+          "q": "Sari lahir di Bali pada tahun 1998.",
+          "hint": [
+            "Sari",
+            "was born",
+            "Bali",
+            "1998"
+          ],
+          "answer": [
+            "Sari was born in Bali in 1998."
+          ],
+          "explain": "Wilayah luas/pulau (in Bali) dan tahun (in 1998) sama-sama memakai in."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang jadwal atau kegiatanmu minggu ini yang masing-masing memakai at, on, dan in.",
+          "count": 3,
+          "pattern": "... + at (jam/titik)  |  ... + on (hari/permukaan)  |  ... + in (bulan/ruangan/kota)",
+          "checklist": [
+            "Memakai at untuk jam, night, atau titik lokasi.",
+            "Memakai on untuk hari, tanggal, atau permukaan.",
+            "Memakai in untuk ruangan, kota/negara, bulan, atau bagian hari (morning/afternoon/evening)."
+          ],
+          "samples": [
+            {
+              "en": "I start work at eight thirty every weekday.",
+              "arti": "Saya mulai bekerja pukul setengah sembilan setiap hari kerja."
+            },
+            {
+              "en": "We are visiting my parents in Bandung on Saturday.",
+              "arti": "Kami akan mengunjungi orang tua saya di Bandung pada hari Sabtu."
+            },
+            {
+              "en": "I usually review my vocabulary notes in the evening.",
+              "arti": "Saya biasanya mengulang catatan kosakata di malam hari."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "title": "Sistem auxiliary: do/be/have/modal",
+      "titleEn": "The auxiliary system: do, be, have, modals",
+      "goal": "Memahami cara kerja 4 keluarga auxiliary sebagai kunci untuk membentuk kalimat negatif, pertanyaan, dan jawaban singkat di semua tense.",
+      "summary": "Di bahasa Inggris, kalimat negatif dan pertanyaan selalu digerakkan oleh kata kerja bantu (auxiliary): be, have, modal, atau do. Begitu kamu paham pola ini, semua tense menjadi mudah dibongkar.",
+      "explain": [
+        "Dalam bahasa Indonesia, mengubah kalimat menjadi negatif atau pertanyaan itu sederhana: tinggal selipkan 'tidak' atau naikkan intonasi ('Kamu kerja di sini?'). Dalam bahasa Inggris, kamu **tidak boleh** langsung menempelkan `not` pada kata kerja biasa atau memindahkannya ke depan (`I work not`, `Work you here?` — keduanya salah). Semua kalimat negatif dan pertanyaan berjalan lewat satu mesin yang sama: **auxiliary (kata kerja bantu)**.",
+        "Kabar baiknya, seluruh tata bahasa Inggris hanya punya **4 keluarga auxiliary**: (1) **be** (`am, is, are, was, were`), (2) **have** (`have, has, had` saat dipakai di tense perfect), (3) **modal** (`can, could, will, would, should, must, might`), dan (4) **do** (`do, does, did`). Tiga keluarga pertama sudah muncul di kalimat positif (`She is working.`, `They have finished.`, `He can swim.`). Jadi untuk negatif, tinggal tambah `not` setelahnya; untuk pertanyaan, tinggal pindahkan auxiliary-nya ke depan subjek.",
+        "Bagaimana kalau kalimat positifnya adalah present simple atau past simple dengan kata kerja biasa — tidak ada `be`, `have`, atau `modal` di sana (`She works here.`, `He went home.`)? Di sinilah keluarga keempat — **do / does / did** — dipanggil masuk untuk membantu. `She doesn't work here.`, `Does she work here?`, `He didn't go home.`, `Did he go home?`",
+        "Aturan emas yang wajib diingat: setelah **do/does/did** dan **modal** (`can, will, should`, dll.), kata kerja utama **selalu kembali ke bentuk dasar (V1)**! Akhiran `-s` atau bentuk lampau sudah diambil alih oleh auxiliary-nya. Jadi `Does she work?` (bukan `Does she works?`), `Did he go?` (bukan `Did he went?`), `Can he drive?` (bukan `Can he drives?`). Selain itu, **jawaban singkat** selalu mengulang auxiliary yang sama dengan pertanyaannya: `Do you live here? Yes, I do.` `Can she swim? No, she can't.`"
+      ],
+      "formula": [
+        {
+          "label": "Negatif",
+          "pattern": "S + auxiliary + not + V",
+          "example": "She doesn't drink coffee. / He can't drive."
+        },
+        {
+          "label": "Pertanyaan Ya/Tidak",
+          "pattern": "Auxiliary + S + V?",
+          "example": "Did they arrive? / Have you eaten?"
+        },
+        {
+          "label": "Pertanyaan Wh-",
+          "pattern": "Wh- + auxiliary + S + V?",
+          "example": "Where does Raka work?"
+        },
+        {
+          "label": "Jawaban singkat",
+          "pattern": "Yes, S + aux. / No, S + aux + n't.",
+          "example": "Yes, he does. / No, they haven't."
+        }
+      ],
+      "table": {
+        "head": [
+          "Keluarga",
+          "Anggota",
+          "Negatif & Tanya",
+          "Bentuk V setelahnya"
+        ],
+        "rows": [
+          [
+            "be",
+            "am, is, are, was, were",
+            "isn't / Is she...?",
+            "V-ing / V3 / tanpa V"
+          ],
+          [
+            "have",
+            "have, has, had",
+            "haven't / Have you...?",
+            "V3 (finished, gone)"
+          ],
+          [
+            "modal",
+            "can, will, should, must, might",
+            "can't / Can you...?",
+            "V1 dasar (tanpa -s/-ed)"
+          ],
+          [
+            "do",
+            "do, does, did",
+            "doesn't / Did he...?",
+            "V1 dasar (tanpa -s/-ed)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Does Lila work at the hospital on Sundays? No, she doesn't.",
+          "arti": "Apakah Lila bekerja di rumah sakit pada hari Minggu? Tidak."
+        },
+        {
+          "en": "Raka didn't go to the gym yesterday because he was tired.",
+          "arti": "Raka tidak pergi ke gym kemarin karena dia capek."
+        },
+        {
+          "en": "Can you speak any other languages? Yes, I can.",
+          "arti": "Apakah kamu bisa berbicara bahasa lain? Iya, bisa."
+        },
+        {
+          "en": "Have Dimas and Sari booked their flights yet?",
+          "arti": "Apakah Dimas dan Sari sudah memesan tiket pesawat mereka?"
+        },
+        {
+          "en": "Where are you staying in London?",
+          "arti": "Di mana kamu menginap di London?"
+        },
+        {
+          "en": "We shouldn't leave too late, or we'll miss the train.",
+          "arti": "Kita sebaiknya tidak berangkat terlalu terlambat, nanti ketinggalan kereta."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Does Raka works in Melbourne?",
+          "right": "Does Raka work in Melbourne?",
+          "note": "Setelah does, kata kerja utama kembali ke bentuk dasar (work, tanpa -s)."
+        },
+        {
+          "wrong": "I didn't went to the meeting.",
+          "right": "I didn't go to the meeting.",
+          "note": "Did sudah membawa waktu lampau, jadi kata kerja utama kembali ke V1 (go, bukan went)."
+        },
+        {
+          "wrong": "Where you live?",
+          "right": "Where do you live?",
+          "note": "Pertanyaan Wh- dengan kata kerja biasa tetap membutuhkan auxiliary do/does/did sebelum subjek."
+        },
+        {
+          "wrong": "Can she speaks English well?",
+          "right": "Can she speak English well?",
+          "note": "Setelah modal (can, will, should, must), kata kerja selalu dalam bentuk dasar V1."
+        }
+      ],
+      "links": [
+        "l1u05",
+        "l1u09",
+        "l2u03"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "What time ___ the library close on Saturdays?",
+          "options": [
+            "is",
+            "does",
+            "do"
+          ],
+          "answer": 1,
+          "explain": "Close adalah kata kerja biasa dan subjeknya tunggal (the library = it), jadi auxiliary-nya does."
+        },
+        {
+          "type": "fill",
+          "q": "Have you finished your essay? Yes, I ___. (auxiliary jawaban singkat)",
+          "answer": [
+            "have"
+          ],
+          "explain": "Jawaban singkat mengulang auxiliary dari pertanyaannya (Have -> Yes, I have)."
+        },
+        {
+          "type": "order",
+          "words": [
+            "did",
+            "you",
+            "buy",
+            "Where",
+            "jacket?",
+            "that"
+          ],
+          "answer": "Where did you buy that jacket?",
+          "explain": "Pola pertanyaan Wh-: Wh- (Where) + auxiliary (did) + subjek (you) + V1 (buy) + objek."
+        },
+        {
+          "type": "fix",
+          "q": "Budi didn't saw my message last night.",
+          "answer": [
+            "Budi didn't see my message last night.",
+            "Budi did not see my message last night."
+          ],
+          "explain": "Setelah didn't, kata kerja utama kembali ke bentuk dasar V1: see (bukan saw)."
+        },
+        {
+          "type": "transform",
+          "q": "Lila teaches English online.",
+          "task": "Jadikan pertanyaan Ya/Tidak",
+          "answer": [
+            "Does Lila teach English online?"
+          ],
+          "explain": "Teaches adalah present simple (he/she/it), jadi panggil Does ke depan dan kembalikan teach ke V1."
+        },
+        {
+          "type": "transform",
+          "q": "They went to Bali last summer.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "They didn't go to Bali last summer.",
+            "They did not go to Bali last summer."
+          ],
+          "explain": "Went adalah past simple, jadi panggil didn't dan kembalikan go ke bentuk dasar V1."
+        },
+        {
+          "type": "transform",
+          "q": "Raka can cook Indonesian food.",
+          "task": "Jadikan pertanyaan Ya/Tidak",
+          "answer": [
+            "Can Raka cook Indonesian food?"
+          ],
+          "explain": "Kalimat ini sudah punya modal auxiliary can, jadi cukup pindahkan Can ke depan subjek."
+        },
+        {
+          "type": "transform",
+          "q": "Sari has sent the documents.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Sari hasn't sent the documents.",
+            "Sari has not sent the documents."
+          ],
+          "explain": "Has adalah auxiliary di present perfect, jadi cukup tambahkan not (hasn't / has not), dan sent tetap V3."
+        },
+        {
+          "type": "build",
+          "q": "Di mana kamu bekerja?",
+          "hint": [
+            "where",
+            "you",
+            "work"
+          ],
+          "answer": [
+            "Where do you work?"
+          ],
+          "explain": "Pertanyaan Wh- dengan kata kerja biasa membutuhkan auxiliary do sebelum subjek you."
+        },
+        {
+          "type": "build",
+          "q": "Apakah Dimas datang ke rapat kemarin?",
+          "hint": [
+            "Dimas",
+            "come",
+            "to the meeting",
+            "yesterday"
+          ],
+          "answer": [
+            "Did Dimas come to the meeting yesterday?"
+          ],
+          "explain": "Pertanyaan masa lampau memakai Did + subjek + V1 (come)."
+        },
+        {
+          "type": "build",
+          "q": "Dia (perempuan) tidak bisa berenang.",
+          "hint": [
+            "she",
+            "can",
+            "swim"
+          ],
+          "answer": [
+            "She can't swim.",
+            "She cannot swim.",
+            "She can not swim."
+          ],
+          "explain": "Negatif dengan modal can adalah can't / cannot diikuti V1 swim."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 4 pertanyaan yang bisa kamu ajukan ke pasanganmu atau temanmu: 1 dengan do/does, 1 dengan did, 1 dengan can/should, dan 1 dengan are/is.",
+          "count": 4,
+          "pattern": "(Wh- +) Aux + S + V?",
+          "checklist": [
+            "Auxiliary berada tepat di depan subjek.",
+            "Setelah do/does/did dan modal, kata kerja utama memakai bentuk dasar V1.",
+            "Setiap pertanyaan diakhiri tanda tanya (?)."
+          ],
+          "samples": [
+            {
+              "en": "What time do you usually finish work?",
+              "arti": "Jam berapa kamu biasanya selesai kerja?"
+            },
+            {
+              "en": "Did you sleep well last night?",
+              "arti": "Apakah kamu tidur nyenyak semalam?"
+            },
+            {
+              "en": "Can we practise speaking for fifteen minutes tonight?",
+              "arti": "Bisakah kita latihan speaking selama lima belas menit malam ini?"
+            },
+            {
+              "en": "Are you free to cook dinner together on Sunday?",
+              "arti": "Apakah kamu senggang untuk masak makan malam bersama hari Minggu?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

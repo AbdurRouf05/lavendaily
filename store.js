@@ -4,6 +4,7 @@
 (() => {
   'use strict';
 
+  // Kunci penyimpanan sengaja tetap 'lavendaily:*' (nama lama) supaya data di HP tidak hilang.
   const KEY = 'lavendaily:v2';
   const META = 'lavendaily:meta';
   const V1 = 'lavendaily:v1';
@@ -19,7 +20,7 @@
   const DEFAULTS = () => ({
     me: 'Aku', partner: 'Sayang', homeTitle: 'arve lilaaa', targetBand: 7, targetDate: addDays(today(), 90),
     newPerDay: 10, direction: 'mix', freeze: 1, rewardDays: 30, rewardText: 'Date ke tempat pilihan dia',
-    started: today(), startUnit: 'l1u01', autoBackup: true,
+    started: today(), startUnit: 'l1u01', startStage: 'A', placement: null, autoBackup: true,
   });
 
   /* ---------- data ---------- */
@@ -181,7 +182,7 @@
   function exportAll() {
     const strip = (c) => all(c).map(clone);
     return {
-      app: 'lavendaily', version: 2, exportedAt: new Date().toISOString(),
+      app: 'sakuradaily', version: 2, exportedAt: new Date().toISOString(),
       settings: settings(), presets: (get('presets', 'main') || {}).list || [],
       cards: strip('cards'), eng: strip('eng'), draw: strip('draw'), cali: strip('cali'), lessons: strip('lessons'),
     };
@@ -247,7 +248,7 @@
     const o = migrateV1(state || {});
     const list = (c) => Object.values(o[c] || {});
     return {
-      app: 'lavendaily', version: 2, exportedAt: new Date().toISOString(),
+      app: 'sakuradaily', version: 2, exportedAt: new Date().toISOString(),
       settings: (o.settings || {}).main || DEFAULTS(), presets: ((o.presets || {}).main || {}).list || [],
       cards: list('cards'), eng: list('eng'), draw: list('draw'), cali: list('cali'), lessons: [],
     };

@@ -19,7 +19,8 @@
     try { obj = JSON.parse(await file.text()); } catch (e) { throw new Error('format'); }
     if (!obj || typeof obj !== 'object') throw new Error('format');
     // v2
-    if (String(obj.app).toLowerCase() === 'lavendaily' && obj.version === 2) {
+    // (file backup lama dari nama sebelumnya, Lavendaily, tetap bisa dipulihkan)
+    if (['sakuradaily', 'lavendaily'].includes(String(obj.app).toLowerCase()) && obj.version === 2) {
       const photos = (obj.photos || []).filter((p) => p && p.id && p.full);
       const data = Object.assign({}, obj);
       delete data.photos;
@@ -33,7 +34,7 @@
     throw new Error('format');
   }
 
-  const filename = (d) => `lavendaily-backup-${d}.json`;
+  const filename = (d) => `sakuradaily-backup-${d}.json`;
 
   function download(blob, name) {
     const url = URL.createObjectURL(blob);

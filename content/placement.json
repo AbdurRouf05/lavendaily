@@ -1,0 +1,387 @@
+{
+  "title": "Tes penempatan",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Lila ___ a graphic designer in Bandung.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 1,
+      "level": 1,
+      "stage": "A",
+      "explain": "Lila adalah subjek tunggal (she), jadi kata kerja to be yang tepat adalah is."
+    },
+    {
+      "type": "choice",
+      "q": "Could you give me ___ advice about renting a flat in Melbourne?",
+      "options": [
+        "an",
+        "many",
+        "some",
+        "a few"
+      ],
+      "answer": 2,
+      "level": 1,
+      "stage": "A",
+      "explain": "Advice adalah kata benda uncountable, jadi tidak bisa memakai an, many, atau a few. Gunakan some."
+    },
+    {
+      "type": "choice",
+      "q": "Our English class starts ___ seven o'clock ___ Monday evenings.",
+      "options": [
+        "at / on",
+        "on / in",
+        "in / at",
+        "at / in"
+      ],
+      "answer": 0,
+      "level": 1,
+      "stage": "A",
+      "explain": "Gunakan at untuk jam (at seven o'clock) dan on untuk hari atau bagian dari hari tertentu (on Monday evenings)."
+    },
+    {
+      "type": "choice",
+      "q": "___ Raka live near the train station?",
+      "options": [
+        "Is",
+        "Do",
+        "Does",
+        "Has"
+      ],
+      "answer": 2,
+      "level": 1,
+      "stage": "A",
+      "explain": "Live adalah kata kerja biasa dan Raka subjek tunggal (he), jadi pertanyaan present simple memakai Does."
+    },
+    {
+      "type": "choice",
+      "q": "Please keep your voice down. Sari ___ an important phone call right now.",
+      "options": [
+        "makes",
+        "is making",
+        "make",
+        "making"
+      ],
+      "answer": 1,
+      "level": 1,
+      "stage": "B",
+      "explain": "Right now menunjukkan kejadian yang sedang berlangsung saat ini, jadi gunakan present continuous: is making."
+    },
+    {
+      "type": "choice",
+      "q": "We ___ to the beach yesterday because it rained all afternoon.",
+      "options": [
+        "didn't went",
+        "weren't go",
+        "didn't go",
+        "don't go"
+      ],
+      "answer": 2,
+      "level": 2,
+      "stage": "B",
+      "explain": "Negatif past simple memakai didn't + V1 (go), bukan V2 (went)."
+    },
+    {
+      "type": "choice",
+      "q": "Dimas ___ dinner when the lights suddenly went out.",
+      "options": [
+        "cooked",
+        "was cooking",
+        "is cooking",
+        "has cooked"
+      ],
+      "answer": 1,
+      "level": 2,
+      "stage": "B",
+      "explain": "Aksi yang sedang berlangsung di masa lalu lalu terpotong kejadian lain memakai past continuous: was cooking."
+    },
+    {
+      "type": "choice",
+      "q": "Have you ever ___ to Perth?",
+      "options": [
+        "went",
+        "go",
+        "been",
+        "being"
+      ],
+      "answer": 2,
+      "level": 2,
+      "stage": "B",
+      "explain": "Untuk pengalaman hidup (pernah pergi dan sudah kembali), present perfect memakai have/has + been."
+    },
+    {
+      "type": "choice",
+      "q": "Look at those dark clouds! It ___ rain any minute now.",
+      "options": [
+        "is going to",
+        "goes to",
+        "will be",
+        "going to"
+      ],
+      "answer": 0,
+      "level": 2,
+      "stage": "B",
+      "explain": "Prediksi berdasarkan bukti nyata yang terlihat sekarang (awan gelap) memakai be going to + V1."
+    },
+    {
+      "type": "choice",
+      "q": "You ___ wear a tie to the office on Fridays; smart casual is completely fine.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "can't",
+        "shouldn't to"
+      ],
+      "answer": 1,
+      "level": 2,
+      "stage": "C",
+      "explain": "Don't have to berarti tidak wajib. Mustn't berarti dilarang, sehingga tidak cocok dengan konteks."
+    },
+    {
+      "type": "choice",
+      "q": "Budi ___ for the IELTS test since January, and his writing has improved a lot.",
+      "options": [
+        "is preparing",
+        "prepares",
+        "has been preparing",
+        "was preparing"
+      ],
+      "answer": 2,
+      "level": 3,
+      "stage": "B",
+      "explain": "Aktivitas yang dimulai di masa lalu (since January) dan masih berlanjut sampai sekarang memakai present perfect continuous."
+    },
+    {
+      "type": "choice",
+      "q": "Raka suggested ___ the earlier train to avoid the morning rush.",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "took"
+      ],
+      "answer": 1,
+      "level": 3,
+      "stage": "C",
+      "explain": "Kata kerja suggest diikuti bentuk -ing (gerund), bukan to + V1."
+    },
+    {
+      "type": "choice",
+      "q": "The scholarship results ___ on the university website next Friday.",
+      "options": [
+        "will announce",
+        "will be announced",
+        "are announcing",
+        "announce"
+      ],
+      "answer": 1,
+      "level": 3,
+      "stage": "C",
+      "explain": "Hasil beasiswa diumumkan (pasif) di masa depan, jadi memakai modal passive: will be + V3 (announced)."
+    },
+    {
+      "type": "choice",
+      "q": "Your boots are covered in mud. Please ___ before you walk into the living room.",
+      "options": [
+        "take off them",
+        "take them off",
+        "them take off",
+        "taking them off"
+      ],
+      "answer": 1,
+      "level": 3,
+      "stage": "C",
+      "explain": "Take off adalah phrasal verb separable; saat objeknya pronoun (them), wajib diletakkan di tengah: take them off."
+    },
+    {
+      "type": "choice",
+      "q": "I'll send you a message as soon as my flight ___ in Sydney.",
+      "options": [
+        "will land",
+        "landed",
+        "lands",
+        "is going to land"
+      ],
+      "answer": 2,
+      "level": 3,
+      "stage": "D",
+      "explain": "Dalam klausa waktu masa depan (as soon as, when, before, after), gunakan present simple (lands), bukan will."
+    },
+    {
+      "type": "choice",
+      "q": "By the time Lila reached the counter, the last ferry ___.",
+      "options": [
+        "already left",
+        "has already left",
+        "had already left",
+        "was already leaving"
+      ],
+      "answer": 2,
+      "level": 4,
+      "stage": "B",
+      "explain": "Kejadian yang sudah selesai sebelum kejadian lain di masa lalu (reached) memakai past perfect: had already left."
+    },
+    {
+      "type": "choice",
+      "q": "Sari needs to ___ before she submits her visa application.",
+      "options": [
+        "have translated her documents",
+        "have her documents translated",
+        "have her documents translating",
+        "get her documents translate"
+      ],
+      "answer": 1,
+      "level": 4,
+      "stage": "C",
+      "explain": "Pola causative untuk jasa orang lain adalah have/get + objek (her documents) + V3 (translated)."
+    },
+    {
+      "type": "choice",
+      "q": "If Dimas ___ about the road closure earlier, he would have left half an hour sooner.",
+      "options": [
+        "knew",
+        "would know",
+        "had known",
+        "has known"
+      ],
+      "answer": 2,
+      "level": 4,
+      "stage": "D",
+      "explain": "Third conditional (pengandaian masa lalu) memakai If + past perfect (had known), ... would have + V3."
+    },
+    {
+      "type": "choice",
+      "q": "Excuse me, could you tell me ___?",
+      "options": [
+        "what time does the library close",
+        "what time closes the library",
+        "what time the library closes",
+        "does the library close what time"
+      ],
+      "answer": 2,
+      "level": 4,
+      "stage": "D",
+      "explain": "Dalam pertanyaan tidak langsung (noun clause setelah could you tell me), urutan kembali seperti kalimat pernyataan: subjek + kata kerja."
+    },
+    {
+      "type": "choice",
+      "q": "___ the heavy rain, hundreds of runners completed the charity race.",
+      "options": [
+        "Although",
+        "Despite",
+        "Even though",
+        "However"
+      ],
+      "answer": 1,
+      "level": 4,
+      "stage": "D",
+      "explain": "The heavy rain adalah frasa benda (bukan klausa lengkap), sehingga harus memakai preposisi Despite, bukan Although/Even though."
+    },
+    {
+      "type": "choice",
+      "q": "___ in Jakarta for ten years, Raka found the quiet evenings in Adelaide quite surprising.",
+      "options": [
+        "Lived",
+        "Having lived",
+        "Being lived",
+        "To living"
+      ],
+      "answer": 1,
+      "level": 5,
+      "stage": "E",
+      "explain": "Perfect participle clause (Having + V3) menunjukkan kejadian yang terjadi lebih dulu sebelum klausa utama."
+    },
+    {
+      "type": "choice",
+      "q": "Not only ___ the scholarship, but she also received a living allowance.",
+      "options": [
+        "Lila won",
+        "won Lila",
+        "did Lila win",
+        "has Lila win"
+      ],
+      "answer": 2,
+      "level": 5,
+      "stage": "E",
+      "explain": "Ungkapan negatif/pembatas di awal kalimat (Not only) memicu inversi seperti pertanyaan: did + subjek + V1."
+    },
+    {
+      "type": "choice",
+      "q": "___ most about living abroad is the chance to meet people from diverse backgrounds.",
+      "options": [
+        "That I value",
+        "What I value",
+        "Which I value",
+        "How I value"
+      ],
+      "answer": 1,
+      "level": 5,
+      "stage": "E",
+      "explain": "Cleft sentence untuk menekankan sesuatu memakai pola What + S + V + ... + is + fokus."
+    },
+    {
+      "type": "choice",
+      "q": "Expanding the rail network ___ reduce commuter traffic over the next decade.",
+      "options": [
+        "is likely to",
+        "is likely that",
+        "will definitely be",
+        "probably to"
+      ],
+      "answer": 0,
+      "level": 5,
+      "stage": "E",
+      "explain": "Dalam tulisan akademik IELTS, hedging yang alami setelah subjek adalah is likely to + V1."
+    },
+    {
+      "type": "choice",
+      "q": "Public transport usage rose sharply last year; ___ increase was largely driven by higher fuel prices.",
+      "options": [
+        "these",
+        "this",
+        "those",
+        "it"
+      ],
+      "answer": 1,
+      "level": 5,
+      "stage": "E",
+      "explain": "Untuk merujuk kembali ke gagasan sebelumnya dengan kata benda tunggal (increase), gunakan determiner kohesif this + noun."
+    }
+  ],
+  "bands": [
+    {
+      "min": 0,
+      "startUnit": "l1u01",
+      "stage": "A",
+      "label": "Mulai dari fondasi (Level 1 · Tahap A)"
+    },
+    {
+      "min": 6,
+      "startUnit": "l2u01",
+      "stage": "B",
+      "label": "Dasar sudah aman, perkuat tenses (Level 2 · Tahap B)"
+    },
+    {
+      "min": 11,
+      "startUnit": "l3u01",
+      "stage": "C",
+      "label": "Menengah, perkaya kata kerja (Level 3 · Tahap C)"
+    },
+    {
+      "min": 16,
+      "startUnit": "l4u01",
+      "stage": "D",
+      "label": "Menengah atas, bangun kalimat majemuk (Level 4 · Tahap D)"
+    },
+    {
+      "min": 21,
+      "startUnit": "l5u01",
+      "stage": "E",
+      "label": "Siap menajamkan gaya IELTS Band 7 (Level 5 · Tahap E)"
+    }
+  ]
+}

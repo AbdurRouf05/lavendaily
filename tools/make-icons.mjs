@@ -23,7 +23,7 @@ function png(w, h, rgba) {
   return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk('IHDR', ihdr), chunk('IDAT', zlib.deflateSync(raw, { level: 9 })), chunk('IEND', Buffer.alloc(0))]);
 }
 const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
-const TOP = [221, 208, 255], BOT = [150, 120, 228], HEART = [255, 255, 255], BLUSH = [255, 173, 208];
+const TOP = [255, 220, 232], BOT = [232, 121, 165], HEART = [255, 255, 255], BLUSH = [255, 158, 194];
 
 // Warna pada koordinat unit (0..1). Mengembalikan [r,g,b,a] atau null.
 function sample(u, v, rounded, heartScale) {
@@ -44,7 +44,7 @@ function sample(u, v, rounded, heartScale) {
   // mata
   for (const cx of [0.42, 0.58]) {
     const ex = (u - cx) / 0.022, ey = (v - 0.5) / 0.03;
-    if (ex * ex + ey * ey <= 1) col = [90, 66, 150];
+    if (ex * ex + ey * ey <= 1) col = [107, 43, 74];
   }
   return [...col, 255];
 }

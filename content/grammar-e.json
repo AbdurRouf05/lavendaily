@@ -1,0 +1,1939 @@
+{
+  "stage": "E",
+  "title": "Kalimat kompleks untuk IELTS",
+  "subtitle": "Gaya akademik dan variasi struktur: pembuka kalimat, participle, nominalisasi, penekanan, hedging, kohesi",
+  "cefr": "C1",
+  "lessons": [
+    {
+      "id": "g30",
+      "title": "Variasi pembuka kalimat",
+      "titleEn": "Varying sentence openers",
+      "goal": "Bisa membuka kalimat dengan berbagai struktur agar tulisan IELTS Writing dan jawaban Speaking tidak monoton.",
+      "summary": "Mengubah pembuka kalimat dari pola Subjek + Kata Kerja yang berulang membuat esai IELTS mengalir lebih rapi dan menaikkan nilai Grammatical Range.",
+      "explain": [
+        "Banyak peserta IELTS memulai hampir setiap kalimat dengan pola yang sama: `The government should...`, `People need...`, `Technology has...`. Walaupun tata bahasanya benar, pembuka yang seragam seperti ini membuat tulisan terasa datar dan sering menahan skor Grammatical Range and Accuracy di Band 6.",
+        "Dalam bahasa Indonesia, kita sebenarnya terbiasa menaruh keterangan waktu, tempat, atau tujuan di depan kalimat. Namun saat menulis bahasa Inggris, banyak penutur Indonesia mundur ke pola paling aman `Subjek + Kata Kerja` karena takut urutan katanya salah. Padahal bahasa Inggris punya beberapa pembuka kalimat yang rumusnya sangat teratur.",
+        "Lima pembuka yang paling berguna untuk IELTS Writing dan Speaking adalah: **frasa preposisi** (`In recent decades, ...`), **adverb sikap atau tren** (`Increasingly, ...`, `Undoubtedly, ...`), **klausa bawahan** (`While remote work saves time, ...`), **frasa infinitive tujuan** (`To curb air pollution, ...`), dan **gerund sebagai subjek** (`Investing in public transport reduces...`).",
+        "Perhatikan satu aturan koma yang sangat penting. Pembuka berupa frasa preposisi, adverb, klausa bawahan, dan frasa infinitive di awal kalimat diikuti tanda **koma** sebelum klausa utama. Sebaliknya, gerund yang menjadi **subjek** (`Reducing plastic waste requires...`) tidak boleh dipisah koma dari kata kerjanya."
+      ],
+      "formula": [
+        {
+          "label": "Frasa preposisi",
+          "pattern": "Prepositional phrase + , + S + V",
+          "example": "In major cities, housing costs have risen sharply."
+        },
+        {
+          "label": "Adverb pembuka",
+          "pattern": "Adverb + , + S + V",
+          "example": "Increasingly, employers value digital literacy."
+        },
+        {
+          "label": "Infinitive tujuan",
+          "pattern": "To + V1 + ... + , + S + V",
+          "example": "To tackle traffic congestion, cities must expand rail networks."
+        },
+        {
+          "label": "Gerund subjek",
+          "pattern": "V-ing (+ O) + V (tunggal)",
+          "example": "Encouraging cycling improves public health."
+        }
+      ],
+      "table": {
+        "head": [
+          "Jenis pembuka",
+          "Contoh pembuka",
+          "Koma sebelum klausa utama?"
+        ],
+        "rows": [
+          [
+            "Frasa preposisi",
+            "Over the past decade, / In rural areas,",
+            "Ya"
+          ],
+          [
+            "Adverb pembuka",
+            "Increasingly, / Undoubtedly, / Fortunately,",
+            "Ya"
+          ],
+          [
+            "Klausa bawahan",
+            "While online courses are flexible,",
+            "Ya"
+          ],
+          [
+            "Infinitive tujuan",
+            "To reduce carbon emissions,",
+            "Ya"
+          ],
+          [
+            "Gerund subjek",
+            "Investing in renewable energy",
+            "Tidak (langsung diikuti verb)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Over the past two decades, urbanisation has reshaped many Indonesian cities.",
+          "arti": "Selama dua dekade terakhir, urbanisasi telah membentuk ulang banyak kota di Indonesia."
+        },
+        {
+          "en": "Increasingly, young graduates are choosing remote roles over traditional office jobs.",
+          "arti": "Semakin banyak lulusan muda yang memilih pekerjaan jarak jauh dibandingkan pekerjaan kantor tradisional."
+        },
+        {
+          "en": "To ease morning congestion, local councils should prioritise reliable bus lanes.",
+          "arti": "Untuk mengurangi kemacetan pagi, pemerintah daerah sebaiknya memprioritaskan jalur bus yang andal."
+        },
+        {
+          "en": "Limiting screen time before bed helps teenagers sleep more deeply.",
+          "arti": "Membatasi waktu layar sebelum tidur membantu remaja tidur lebih nyenyak."
+        },
+        {
+          "en": "While Raka enjoys living in Sydney, he still misses street food in Bandung.",
+          "arti": "Meskipun Raka senang tinggal di Sydney, dia tetap merindukan jajanan kaki lima di Bandung."
+        },
+        {
+          "en": "In terms of career growth, learning a second language opens far more doors.",
+          "arti": "Dari segi perkembangan karier, mempelajari bahasa kedua membuka jauh lebih banyak peluang."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Investing in public libraries, benefits the whole community.",
+          "right": "Investing in public libraries benefits the whole community.",
+          "note": "Frasa gerund `Investing in public libraries` adalah subjek kalimat, jadi tidak boleh dipisah koma dari kata kerjanya (`benefits`)."
+        },
+        {
+          "wrong": "For reducing plastic waste, supermarkets should charge for carrier bags.",
+          "right": "To reduce plastic waste, supermarkets should charge for carrier bags.",
+          "note": "Untuk menyatakan tujuan di awal kalimat, pakai `To + V1`, bukan `For + V-ing`."
+        },
+        {
+          "wrong": "In Jakarta, it has severe traffic congestion every morning.",
+          "right": "In Jakarta, traffic congestion is severe every morning.",
+          "note": "Setelah frasa preposisi tempat (`In Jakarta,`), jangan menaruh subjek kosong `it` sebagai terjemahan langsung dari \"Di Jakarta ada...\"."
+        },
+        {
+          "wrong": "Although public transport is affordable many commuters still prefer driving.",
+          "right": "Although public transport is affordable, many commuters still prefer driving.",
+          "note": "Klausa bawahan di awal kalimat wajib diikuti koma sebelum masuk ke klausa utama."
+        }
+      ],
+      "links": [
+        "l5u07",
+        "l5u08"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "___ traffic accidents, the council lowered the speed limit in residential streets.",
+          "options": [
+            "For reducing",
+            "To reduce",
+            "Reduce",
+            "Reducing of"
+          ],
+          "answer": 1,
+          "explain": "Untuk menyatakan tujuan di awal kalimat, gunakan infinitive tujuan `To + V1`: `To reduce`."
+        },
+        {
+          "type": "choice",
+          "q": "Pilih kalimat dengan tanda baca dan struktur pembuka yang benar.",
+          "options": [
+            "Promoting local tourism, creates jobs in coastal towns.",
+            "In recent years, remote working has become far more common.",
+            "For improving air quality, factories must cut emissions.",
+            "Although the scheme was costly it reduced waste."
+          ],
+          "answer": 1,
+          "explain": "Frasa preposisi waktu `In recent years,` diikuti koma lalu subjek dan kata kerja yang lengkap."
+        },
+        {
+          "type": "fill",
+          "q": "___ in vocational training helps young people enter the job market faster. (invest)",
+          "answer": [
+            "Investing"
+          ],
+          "explain": "Gerund `Investing` berfungsi sebagai subjek kalimat sehingga diikuti kata kerja tunggal `helps`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "attract",
+            "skilled",
+            "offer",
+            "must",
+            "flexible",
+            "hours.",
+            "workers,",
+            "To",
+            "companies"
+          ],
+          "answer": "To attract skilled workers, companies must offer flexible hours.",
+          "explain": "Buka kalimat dengan frasa tujuan `To attract skilled workers,` diikuti koma, lalu klausa utama."
+        },
+        {
+          "type": "transform",
+          "q": "The government should subsidise solar panels in order to cut electricity bills.",
+          "task": "Pindahkan tujuan ke awal kalimat dengan `To + V1`",
+          "answer": [
+            "To cut electricity bills, the government should subsidise solar panels."
+          ],
+          "explain": "Pindahkan `To cut electricity bills,` ke awal kalimat diikuti koma, lalu lanjutkan dengan klausa utama."
+        },
+        {
+          "type": "transform",
+          "q": "Consumers are buying second-hand clothes more and more often.",
+          "task": "Mulai kalimat dengan adverb `Increasingly,` (hapus `more and more often`)",
+          "answer": [
+            "Increasingly, consumers are buying second-hand clothes."
+          ],
+          "explain": "Adverb `Increasingly,` di awal kalimat menggantikan `more and more often` dan memberi nada lebih akademik."
+        },
+        {
+          "type": "transform",
+          "q": "It saves a lot of time when you plan your essay before writing.",
+          "task": "Ubah menjadi pembuka gerund sebagai subjek (`Planning your essay before writing...`)",
+          "answer": [
+            "Planning your essay before writing saves a lot of time."
+          ],
+          "explain": "Frasa gerund `Planning your essay before writing` menjadi subjek tunggal, langsung diikuti verb `saves` tanpa koma."
+        },
+        {
+          "type": "transform",
+          "q": "Tourism grew steadily in Bali between 2015 and 2019.",
+          "task": "Buka kalimat dengan frasa waktu `Between 2015 and 2019,`",
+          "answer": [
+            "Between 2015 and 2019, tourism grew steadily in Bali."
+          ],
+          "explain": "Memindahkan keterangan waktu ke awal kalimat sangat umum di IELTS Writing Task 1 untuk memvariasikan deskripsi tren."
+        },
+        {
+          "type": "build",
+          "q": "Untuk meningkatkan kesehatan masyarakat, sekolah sebaiknya menyediakan makanan bergizi.",
+          "hint": [
+            "to improve",
+            "public health",
+            "schools",
+            "should",
+            "provide",
+            "nutritious meals"
+          ],
+          "answer": [
+            "To improve public health, schools should provide nutritious meals."
+          ],
+          "explain": "Mulai dengan `To improve public health,` lalu koma dan klausa utama `schools should provide nutritious meals.`"
+        },
+        {
+          "type": "build",
+          "q": "Dalam beberapa tahun terakhir, belanja daring telah mengubah kebiasaan konsumen.",
+          "hint": [
+            "in recent years",
+            "online shopping",
+            "has changed",
+            "consumer habits"
+          ],
+          "answer": [
+            "In recent years, online shopping has changed consumer habits."
+          ],
+          "explain": "Frasa preposisi waktu `In recent years,` cocok berpasangan dengan present perfect `has changed`."
+        },
+        {
+          "type": "build",
+          "q": "Bersepeda ke tempat kerja mengurangi polusi udara dan menghemat uang.",
+          "hint": [
+            "cycling to work",
+            "reduces",
+            "air pollution",
+            "and",
+            "saves money"
+          ],
+          "answer": [
+            "Cycling to work reduces air pollution and saves money."
+          ],
+          "explain": "Gerund subjek `Cycling to work` dihitung tunggal, jadi kedua kata kerjanya memakai `-s`: `reduces` dan `saves`."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang transportasi atau pendidikan di kotamu dengan pembuka yang berbeda (frasa preposisi, `To + V1`, dan gerund subjek).",
+          "count": 3,
+          "pattern": "Prep phrase / To + V1 / V-ing + ...",
+          "checklist": [
+            "Ketiga kalimat memakai jenis pembuka yang berbeda.",
+            "Pembuka frasa preposisi dan `To + V1` diikuti tanda koma.",
+            "Gerund sebagai subjek tidak diikuti koma dan memakai kata kerja tunggal."
+          ],
+          "samples": [
+            {
+              "en": "In my hometown, commuter trains have become much more crowded since 2022.",
+              "arti": "Di kota asalku, kereta komuter menjadi jauh lebih padat sejak 2022."
+            },
+            {
+              "en": "To encourage students to read more, schools should modernise their libraries.",
+              "arti": "Untuk mendorong siswa lebih banyak membaca, sekolah sebaiknya memodernisasi perpustakaannya."
+            },
+            {
+              "en": "Travelling by bus during rush hour tests everyone's patience.",
+              "arti": "Bepergian naik bus saat jam sibuk menguji kesabaran semua orang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g31",
+      "title": "Participle clause",
+      "titleEn": "Participle clauses",
+      "goal": "Bisa memadatkan dua klausa bersubjek sama memakai V-ing, V3, dan Having + V3 secara akurat.",
+      "summary": "Participle clause meringkas klausa waktu, sebab, atau kondisi menjadi frasa yang padat di awal atau tengah kalimat. Struktur ini menjadi salah satu penanda kuat kalimat kompleks di IELTS Writing.",
+      "explain": [
+        "Dalam esai IELTS, terlalu sering memakai `because`, `when`, dan `which` bisa membuat kalimat terasa panjang tapi kurang bervariasi. **Participle clause** memungkinkan kita memadatkan dua klausa menjadi satu kalimat yang ringkas dan elegan tanpa kehilangan makna.",
+        "Ada tiga bentuk utama yang perlu dikuasai. **Present participle (`V-ing`)** dipakai untuk makna aktif atau dua aksi yang berlangsung bersamaan (`Facing rising rent, many young families move to the suburbs.`). **Past participle (`V3`)** dipakai untuk makna pasif (`Built in 1998, the bridge is now under repair.`). **Perfect participle (`Having + V3`)** dipakai ketika satu aksi jelas selesai sebelum aksi utama (`Having completed her internship, Sari applied for a permanent role.`).",
+        "Bedanya dengan bahasa Indonesia: kita sering menulis kalimat seperti \"Setelah membaca laporan itu, keputusannya segera diubah\" dengan subjek yang berganti di tengah jalan. Dalam bahasa Inggris, aturan utamanya ketat: **subjek tersirat di participle clause wajib sama dengan subjek klausa utama**. Jika berbeda, muncul kesalahan *dangling participle* yang membingungkan penguji.",
+        "Di IELTS Writing Task 1, past participle sangat berguna untuk peta dan diagram proses (`Located to the north of the river, the factory...`). Di Task 2, present dan perfect participle efektif untuk menjelaskan sebab-akibat. Di Speaking, bentuk seperti `Looking back, ...` atau `Compared with..., ...` terdengar alami tanpa terasa seperti hafalan."
+      ],
+      "formula": [
+        {
+          "label": "Aktif / bersamaan",
+          "pattern": "V-ing + ... + , + S + V",
+          "example": "Living near the station, Dimas rarely drives to work."
+        },
+        {
+          "label": "Pasif",
+          "pattern": "V3 + ... + , + S + V",
+          "example": "Faced with strict deadlines, students often lose sleep."
+        },
+        {
+          "label": "Selesai lebih dulu",
+          "pattern": "Having + V3 + ... + , + S + V",
+          "example": "Having analysed the survey, the council revised its plan."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "Not + V-ing / Not having + V3 + , + S + V",
+          "example": "Not knowing the local rules, tourists sometimes park illegally."
+        }
+      ],
+      "table": {
+        "head": [
+          "Bentuk",
+          "Makna",
+          "Kalimat asal",
+          "Participle clause"
+        ],
+        "rows": [
+          [
+            "V-ing",
+            "Aktif / sebab / bersamaan",
+            "Because they rely on coal, ...",
+            "Relying on coal, ..."
+          ],
+          [
+            "V3",
+            "Pasif / kondisi",
+            "If it is managed well, ...",
+            "Managed well, ..."
+          ],
+          [
+            "Having + V3",
+            "Aksi selesai lebih dulu",
+            "After she finished her MBA, ...",
+            "Having finished her MBA, ..."
+          ],
+          [
+            "Not + V-ing",
+            "Bentuk negatif",
+            "Because he did not have a car, ...",
+            "Not having a car, ..."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Faced with rising energy costs, many households have switched to LED lighting.",
+          "arti": "Dihadapkan pada biaya energi yang naik, banyak rumah tangga beralih ke lampu LED."
+        },
+        {
+          "en": "Having studied in Melbourne for three years, Lila felt confident interviewing in English.",
+          "arti": "Setelah kuliah di Melbourne selama tiga tahun, Lila merasa percaya diri saat wawancara dalam bahasa Inggris."
+        },
+        {
+          "en": "Located on the eastern edge of the town, the industrial park expanded rapidly after 2010.",
+          "arti": "Terletak di tepi timur kota, kawasan industri itu meluas dengan cepat setelah 2010."
+        },
+        {
+          "en": "Working from home three days a week, Raka saves nearly six hours of commuting.",
+          "arti": "Bekerja dari rumah tiga hari seminggu, Raka menghemat hampir enam jam perjalanan."
+        },
+        {
+          "en": "Compared with rail travel, domestic flights produce far higher emissions per passenger.",
+          "arti": "Dibandingkan dengan perjalanan kereta, penerbangan domestik menghasilkan emisi jauh lebih tinggi per penumpang."
+        },
+        {
+          "en": "Not having received adequate training, new staff struggled with the updated software.",
+          "arti": "Karena belum menerima pelatihan yang memadai, staf baru kesulitan memakai perangkat lunak yang diperbarui."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Walking to the bus stop, the rain started pouring down.",
+          "right": "Walking to the bus stop, Budi got caught in the pouring rain.",
+          "note": "Subjek klausa utama harus pelaku `Walking`. Hujan tidak berjalan ke halte (dangling participle)."
+        },
+        {
+          "wrong": "Locating in the city centre, the museum attracts thousands of visitors.",
+          "right": "Located in the city centre, the museum attracts thousands of visitors.",
+          "note": "Maknanya pasif (terletak), jadi wajib memakai past participle `Located`, bukan `Locating`."
+        },
+        {
+          "wrong": "Having wrote the first draft, Sari checked her references.",
+          "right": "Having written the first draft, Sari checked her references.",
+          "note": "Setelah `Having`, kata kerja wajib berbentuk V3 (`written`), bukan V2 (`wrote`)."
+        },
+        {
+          "wrong": "Did not understand the question, the candidate paused nervously.",
+          "right": "Not understanding the question, the candidate paused nervously.",
+          "note": "Participle clause negatif dibentuk dengan `Not + V-ing`, bukan `Did not + V1`."
+        }
+      ],
+      "links": [
+        "l5u06",
+        "l4u06"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "___ properly, public parks can significantly improve urban air quality.",
+          "options": [
+            "Managing",
+            "Managed",
+            "Having manage",
+            "To managing"
+          ],
+          "answer": 1,
+          "explain": "Taman kota adalah objek yang dikelola (makna pasif: `If they are managed properly`), jadi pakai V3 `Managed`."
+        },
+        {
+          "type": "fill",
+          "q": "___ completed the pilot project, the ministry expanded the scheme nationwide. (have)",
+          "answer": [
+            "Having"
+          ],
+          "explain": "Untuk aksi yang selesai sebelum aksi utama, gunakan perfect participle `Having + V3`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "staff",
+            "recruited",
+            "with",
+            "hospital",
+            "overseas",
+            "the",
+            "nurses.",
+            "Faced",
+            "shortages,"
+          ],
+          "answer": "Faced with staff shortages, the hospital recruited overseas nurses.",
+          "explain": "Past participle `Faced with staff shortages,` membuka kalimat, diikuti koma dan subjek `the hospital`."
+        },
+        {
+          "type": "fix",
+          "q": "Building in 1920, the old library was recently converted into a cultural centre.",
+          "answer": [
+            "Built in 1920, the old library was recently converted into a cultural centre."
+          ],
+          "explain": "Perpustakaan itu dibangun (pasif), bukan membangun, sehingga harus memakai V3 `Built`."
+        },
+        {
+          "type": "transform",
+          "q": "Because she wanted to save for a deposit, Lila moved into a smaller flat.",
+          "task": "Ringkas klausa pertama menjadi participle clause (`V-ing`)",
+          "answer": [
+            "Wanting to save for a deposit, Lila moved into a smaller flat."
+          ],
+          "explain": "Hapus `Because she` dan ubah `wanted` menjadi `Wanting` karena subjek kedua klausa sama (`Lila`)."
+        },
+        {
+          "type": "transform",
+          "q": "After he had reviewed all the applications, Dimas shortlisted five candidates.",
+          "task": "Ringkas klausa pertama memakai `Having + V3`",
+          "answer": [
+            "Having reviewed all the applications, Dimas shortlisted five candidates."
+          ],
+          "explain": "Aksi meninjau lamaran selesai sebelum menyusun daftar pendek, jadi gunakan `Having reviewed`."
+        },
+        {
+          "type": "transform",
+          "q": "If it is combined with regular exercise, a balanced diet lowers health risks.",
+          "task": "Ringkas klausa pertama menjadi past participle clause (`V3`)",
+          "answer": [
+            "Combined with regular exercise, a balanced diet lowers health risks."
+          ],
+          "explain": "Hapus `If it is` sehingga tersisa past participle `Combined with regular exercise,`."
+        },
+        {
+          "type": "transform",
+          "q": "Because they did not have enough funding, the researchers postponed the trial.",
+          "task": "Ringkas klausa pertama menjadi participle clause negatif (`Not + V-ing`)",
+          "answer": [
+            "Not having enough funding, the researchers postponed the trial."
+          ],
+          "explain": "Bentuk negatif participle clause memakai `Not + V-ing`: `Not having enough funding,`."
+        },
+        {
+          "type": "build",
+          "q": "Dibandingkan dengan tahun lalu, penjualan kendaraan listrik naik tajam.",
+          "hint": [
+            "compared with",
+            "last year",
+            "electric vehicle sales",
+            "rose sharply"
+          ],
+          "answer": [
+            "Compared with last year, electric vehicle sales rose sharply.",
+            "Compared to last year, electric vehicle sales rose sharply."
+          ],
+          "explain": "`Compared with` (atau `Compared to`) adalah past participle pembuka yang sangat sering dipakai di IELTS Writing Task 1."
+        },
+        {
+          "type": "build",
+          "q": "Setelah menyelesaikan kuliahnya di Inggris, Raka kembali ke Jakarta.",
+          "hint": [
+            "having finished",
+            "his degree",
+            "in the UK",
+            "Raka",
+            "returned to Jakarta"
+          ],
+          "answer": [
+            "Having finished his degree in the UK, Raka returned to Jakarta.",
+            "Having completed his degree in the UK, Raka returned to Jakarta."
+          ],
+          "explain": "Gunakan `Having + V3` untuk menekankan bahwa kuliahnya selesai lebih dulu sebelum ia kembali."
+        },
+        {
+          "type": "build",
+          "q": "Dihadapkan pada biaya hidup yang tinggi, banyak lulusan baru tinggal bersama orang tua.",
+          "hint": [
+            "faced with",
+            "high living costs",
+            "many new graduates",
+            "live with their parents"
+          ],
+          "answer": [
+            "Faced with high living costs, many new graduates live with their parents.",
+            "Faced with high living costs, many fresh graduates live with their parents."
+          ],
+          "explain": "`Faced with + frasa benda` adalah participle clause pasif yang rapi untuk menjelaskan situasi pendorong."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat menggunakan masing-masing pola: `V-ing`, `V3`, dan `Having + V3` (bisa tentang kota, pekerjaan, atau topik IELTS).",
+          "count": 3,
+          "pattern": "V-ing / V3 / Having + V3 + ... + , + S + V",
+          "checklist": [
+            "Ada satu kalimat `V-ing`, satu `V3`, dan satu `Having + V3`.",
+            "Subjek setelah koma adalah pelaku atau objek yang sama dengan participle clause.",
+            "Klausa pembuka dipisah koma dari klausa utama."
+          ],
+          "samples": [
+            {
+              "en": "Living in a dense neighbourhood, many families appreciate having a nearby park.",
+              "arti": "Tinggal di lingkungan padat, banyak keluarga menghargai adanya taman terdekat."
+            },
+            {
+              "en": "Designed for pedestrians, the new plaza has boosted local cafe sales.",
+              "arti": "Dirancang untuk pejalan kaki, alun-alun baru itu meningkatkan penjualan kafe setempat."
+            },
+            {
+              "en": "Having practised speaking every evening, Budi gained confidence before his IELTS test.",
+              "arti": "Setelah berlatih berbicara setiap malam, Budi menjadi percaya diri sebelum tes IELTS-nya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g32",
+      "title": "Nominalisasi",
+      "titleEn": "Nominalisation for academic writing",
+      "goal": "Bisa mengubah kata kerja dan kata sifat menjadi frasa benda agar tulisan IELTS Writing lebih padat dan objektif.",
+      "summary": "Nominalisasi mengemas aksi atau sifat menjadi kata benda sehingga tulisan berfokus pada gagasan dan tren, bukan pelaku perorangan. Ini ciri khas gaya akademik di IELTS Writing Task 1 dan Task 2.",
+      "explain": [
+        "Dalam percakapan sehari-hari, kita bertumpu pada pelaku dan kata kerja: `Many people move to big cities, so housing becomes expensive.` Untuk IELTS Writing Band 7 ke atas, kalimat tersebut bisa dipadatkan menjadi: `Rapid urbanisation has driven up housing costs.` Proses mengubah kata kerja atau kata sifat menjadi kata benda inilah yang disebut **nominalisasi**.",
+        "Saat sebuah kata kerja atau kata sifat diubah menjadi benda (`grow` -> `growth`, `rely` -> `reliance`, `available` -> `availability`), kata keterangan cara (adverb) di dekatnya ikut berubah menjadi kata sifat (adjective): `expand rapidly` menjadi `rapid expansion`, dan `decline steadily` menjadi `a steady decline`.",
+        "Bahasa Indonesia sebenarnya sangat akrab dengan nominalisasi lewat imbuhan `pe-...-an` dan `ke-...-an` (`pertumbuhan`, `ketersediaan`, `ketergantungan`). Bedanya, bahasa Inggris tidak punya satu imbuhan seragam, dan setelah dinominalisasi kita wajib menjaga **artikel** (`a/an/the`) serta **preposisi pasangannya**: `increase in`, `reliance on`, `access to`, `lack of`.",
+        "Gunakan nominalisasi secara terukur. Pola ini sangat kuat untuk IELTS Writing Task 1 (`There was a sharp fall in...`) dan Task 2 (`The lack of affordable childcare...`). Namun jangan menumpuk empat kata benda abstrak dalam satu kalimat hingga terasa kaku, dan di Speaking tetap pakai gaya berbasis kata kerja yang lebih luwes."
+      ],
+      "formula": [
+        {
+          "label": "Frasa benda subjek",
+          "pattern": "The + adj + N + of/in + ... + V",
+          "example": "The rapid expansion of online retail has affected small shops."
+        },
+        {
+          "label": "Pola tren Task 1",
+          "pattern": "There is/was/has been + a/an + adj + N + in + ...",
+          "example": "There has been a steady rise in renewable energy use."
+        },
+        {
+          "label": "Posesif + benda",
+          "pattern": "Possessive + N + to V1 + V",
+          "example": "The council's decision to close the library sparked debate."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kata dasar",
+          "Bentuk benda",
+          "Preposisi / kolokasi umum"
+        ],
+        "rows": [
+          [
+            "grow / expand",
+            "growth / expansion",
+            "rapid growth in / the expansion of"
+          ],
+          [
+            "decline / fall",
+            "decline / fall",
+            "a steady decline in / a sharp fall in"
+          ],
+          [
+            "rely (on)",
+            "reliance",
+            "heavy reliance on"
+          ],
+          [
+            "available",
+            "availability",
+            "the wide availability of"
+          ],
+          [
+            "aware (of)",
+            "awareness",
+            "public awareness of / a lack of awareness about"
+          ],
+          [
+            "decide / refuse",
+            "decision / refusal",
+            "a decision to + V1 / refusal to + V1"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The rapid growth of remote work has transformed commercial property markets.",
+          "arti": "Pertumbuhan pesat kerja jarak jauh telah mengubah pasar properti komersial."
+        },
+        {
+          "en": "There has been a significant decline in print newspaper sales since 2010.",
+          "arti": "Telah terjadi penurunan signifikan pada penjualan koran cetak sejak 2010."
+        },
+        {
+          "en": "Many doctors warn against children's excessive reliance on ultra-processed foods.",
+          "arti": "Banyak dokter memperingatkan tentang ketergantungan berlebihan anak-anak pada makanan ultra-olahan."
+        },
+        {
+          "en": "A lack of affordable childcare prevents many parents from returning to full-time work.",
+          "arti": "Kurangnya layanan penitipan anak yang terjangkau menghalangi banyak orang tua kembali bekerja penuh waktu."
+        },
+        {
+          "en": "The wide availability of free online courses has broadened access to higher education.",
+          "arti": "Luasnya ketersediaan kursus daring gratis telah memperluas akses terhadap pendidikan tinggi."
+        },
+        {
+          "en": "The government's failure to upgrade rural roads has slowed regional trade.",
+          "arti": "Kegagalan pemerintah memperbaiki jalan pedesaan telah memperlambat perdagangan daerah."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "The important of financial literacy should not be ignored.",
+          "right": "The importance of financial literacy should not be ignored.",
+          "note": "Subjek setelah `The` harus berupa kata benda (`importance`), bukan kata sifat (`important`)."
+        },
+        {
+          "wrong": "The rapidly expansion of budget airlines increased short-haul travel.",
+          "right": "The rapid expansion of budget airlines increased short-haul travel.",
+          "note": "Kata yang menjelaskan kata benda (`expansion`) harus berupa adjective (`rapid`), bukan adverb (`rapidly`)."
+        },
+        {
+          "wrong": "There was a sharp increase of youth unemployment last year.",
+          "right": "There was a sharp increase in youth unemployment last year.",
+          "note": "Pakai `increase in` + hal yang naik. `Increase of` dipakai untuk angka selisihnya (`an increase of 5%`)."
+        },
+        {
+          "wrong": "The lack of green spaces and bike lanes have discouraged outdoor exercise.",
+          "right": "The lack of green spaces and bike lanes has discouraged outdoor exercise.",
+          "note": "Inti subjeknya adalah `The lack` (tunggal), bukan `green spaces and bike lanes`, jadi kata kerjanya `has`."
+        }
+      ],
+      "links": [
+        "l5u01",
+        "l4u12"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Pilih nominalisasi yang paling tepat untuk `Public transport improved noticeably.`",
+          "options": [
+            "a noticeably improvement in public transport",
+            "a noticeable improvement in public transport",
+            "a noticeable improve of public transport",
+            "a noticeable improvement of public transport"
+          ],
+          "answer": 1,
+          "explain": "`Improve` menjadi benda `improvement`, `noticeably` menjadi adjective `noticeable`, dan preposisi pasangannya `in`."
+        },
+        {
+          "type": "fill",
+          "q": "Greater public ___ of mental health issues has reduced stigma. (aware)",
+          "answer": [
+            "awareness"
+          ],
+          "explain": "Adjective `aware` berubah menjadi noun `awareness` setelah `Greater public`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "lack",
+            "the",
+            "expansion.",
+            "A",
+            "funding",
+            "delayed",
+            "of",
+            "hospital"
+          ],
+          "answer": "A lack of funding delayed the hospital expansion.",
+          "explain": "Frasa benda `A lack of funding` menjadi subjek, diikuti verb `delayed` dan objek `the hospital expansion`."
+        },
+        {
+          "type": "fix",
+          "q": "There has been a steadily rise in the cost of university tuition.",
+          "answer": [
+            "There has been a steady rise in the cost of university tuition."
+          ],
+          "explain": "Di depan kata benda `rise`, gunakan adjective `steady`, bukan adverb `steadily`."
+        },
+        {
+          "type": "transform",
+          "q": "Car ownership rose sharply between 2000 and 2020.",
+          "task": "Ubah menjadi pola nominalisasi `There was a...`",
+          "answer": [
+            "There was a sharp rise in car ownership between 2000 and 2020."
+          ],
+          "explain": "Ubah `rose sharply` menjadi frasa benda `a sharp rise` dan sambungkan dengan preposisi `in`."
+        },
+        {
+          "type": "transform",
+          "q": "People rely heavily on private cars, which worsens urban air quality.",
+          "task": "Ubah klausa pertama menjadi subjek nominalisasi (`Heavy reliance on...`)",
+          "answer": [
+            "Heavy reliance on private cars worsens urban air quality.",
+            "People's heavy reliance on private cars worsens urban air quality."
+          ],
+          "explain": "`Rely heavily on` berubah menjadi `heavy reliance on` dan langsung menjadi subjek bagi `worsens`."
+        },
+        {
+          "type": "transform",
+          "q": "The university decided to cut library hours, which frustrated students.",
+          "task": "Gabungkan memakai subjek nominalisasi (`The university's decision...`)",
+          "answer": [
+            "The university's decision to cut library hours frustrated students."
+          ],
+          "explain": "Ubah `decided` menjadi `decision` sehingga dua klausa menyatu jadi satu kalimat akademik yang ringkas."
+        },
+        {
+          "type": "transform",
+          "q": "Fast internet is widely available, which has boosted small businesses.",
+          "task": "Ubah klausa pertama menjadi subjek nominalisasi (`The wide availability...`)",
+          "answer": [
+            "The wide availability of fast internet has boosted small businesses."
+          ],
+          "explain": "`Widely available` berubah menjadi `the wide availability of`, dengan kata kerja tunggal `has boosted`."
+        },
+        {
+          "type": "build",
+          "q": "Telah terjadi penurunan stabil pada konsumsi gula selama lima tahun terakhir.",
+          "hint": [
+            "there has been",
+            "a steady decline",
+            "in",
+            "sugar consumption",
+            "over the past five years"
+          ],
+          "answer": [
+            "There has been a steady decline in sugar consumption over the past five years.",
+            "There has been a steady decline in sugar consumption in the past five years.",
+            "There has been a steady decline in sugar consumption over the last five years."
+          ],
+          "explain": "Pola `There has been a steady decline in...` adalah struktur klasik IELTS Writing Task 1."
+        },
+        {
+          "type": "build",
+          "q": "Kurangnya ruang hijau memengaruhi kesehatan mental warga kota.",
+          "hint": [
+            "a lack of",
+            "green spaces",
+            "affects",
+            "city residents' mental health"
+          ],
+          "answer": [
+            "A lack of green spaces affects city residents' mental health.",
+            "The lack of green spaces affects city residents' mental health.",
+            "A lack of green spaces affects the mental health of city residents.",
+            "The lack of green spaces affects the mental health of city residents."
+          ],
+          "explain": "Inti subjeknya `A lack` / `The lack` (tunggal), jadi kata kerjanya `affects`."
+        },
+        {
+          "type": "build",
+          "q": "Penolakan perusahaan untuk menaikkan upah memicu pemogokan.",
+          "hint": [
+            "the company's refusal",
+            "to raise wages",
+            "triggered",
+            "a strike"
+          ],
+          "answer": [
+            "The company's refusal to raise wages triggered a strike.",
+            "The company's refusal to raise wages sparked a strike."
+          ],
+          "explain": "Nominalisasi `refusal to + V1` membuat kalimat jauh lebih ringkas daripada memakai dua klausa."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat gaya IELTS Writing menggunakan nominalisasi (`a sharp rise in`, `a lack of`, atau `the rapid growth of`).",
+          "count": 3,
+          "pattern": "The + adj + N + of/in + ... + V / There has been + a + adj + N + in + ...",
+          "checklist": [
+            "Setiap kalimat memakai kata benda hasil nominalisasi (bukan hanya kata kerja dasar).",
+            "Kata penjelas di depan noun berbentuk adjective, bukan adverb.",
+            "Preposisi (`in`, `of`, `on`, `to`) dan kesesuaian subjek-verb sudah benar."
+          ],
+          "samples": [
+            {
+              "en": "The rapid growth of food delivery apps has changed how young people eat.",
+              "arti": "Pertumbuhan pesat aplikasi pesan antar makanan telah mengubah cara anak muda makan."
+            },
+            {
+              "en": "There has been a sharp rise in the number of students taking online degrees.",
+              "arti": "Telah terjadi kenaikan tajam pada jumlah mahasiswa yang mengambil gelar daring."
+            },
+            {
+              "en": "A lack of practical training often leaves graduates unprepared for office work.",
+              "arti": "Kurangnya pelatihan praktis sering membuat lulusan kurang siap menghadapi pekerjaan kantor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g33",
+      "title": "Kalimat penekanan: cleft dan inversi",
+      "titleEn": "Emphasis: cleft sentences and inversion",
+      "goal": "Bisa menyorot poin utama argumen menggunakan cleft sentences dan negative inversion secara akurat.",
+      "summary": "Cleft sentences dan inversi negatif membantu menonjolkan gagasan terpenting dalam tulisan akademik tanpa memakai kata penguat yang lemah seperti `very really`.",
+      "explain": [
+        "Saat berbicara, kita bisa menaikkan intonasi suara untuk menekankan satu kata. Dalam IELTS Writing, tidak ada suara, jadi kita memakai struktur kalimat untuk mengarahkan sorotan pembaca ke poin paling penting. Dua alat yang paling efektif di level C1 adalah **cleft sentences** dan **negative inversion**.",
+        "**Cleft sentence** membelah satu kalimat sederhana menjadi dua bagian agar satu unsur menonjol. `It`-cleft memakai pola `It is/was + fokus + that/who + ...` (`It is poor planning, rather than a lack of money, that delays infrastructure.`). Sementara `What`-cleft menaruh gagasan utama di belakang `is/was` (`What worries parents most is online safety.`). `What`-cleft juga terdengar sangat alami di IELTS Speaking Part 2 dan 3.",
+        "**Negative inversion** terjadi saat ungkapan negatif atau pembatas diletakkan di awal kalimat: `Not only`, `Rarely`, `Seldom`, `Never before`, `Little`. Setelah ungkapan itu, urutan subjek dan auxiliary dibalik seperti kalimat tanya: `Not only does cycling save money, but it also cuts emissions.` Jika kalimat asalnya tidak punya auxiliary (`be`, `have`, atau modal), kita wajib memunculkan `do`, `does`, atau `did`.",
+        "Khusus ungkapan berawalan **Only** (`Only by + V-ing`, `Only when + klausa`, `Only after + ...`), inversi tidak terjadi di bagian pertama, melainkan di **klausa utama** (bagian kedua): `Only by investing in teachers can schools raise standards.`",
+        "Bahasa Indonesia tidak membalik kata kerja bantu saat menekankan sesuatu — kita cukup menambahkan `-lah` atau memindahkan kata ke depan (`Bukan hanya hemat, bersepeda juga sehat`). Karena itulah penutur Indonesia paling sering lupa menyelipkan `do/does/did` atau lupa membalik urutan subjek dan auxiliary pada inversi."
+      ],
+      "formula": [
+        {
+          "label": "It-cleft",
+          "pattern": "It is/was + fokus + that/who + sisa kalimat",
+          "example": "It is chronic stress that harms sleep quality most."
+        },
+        {
+          "label": "What-cleft",
+          "pattern": "What + S + V + is/was + fokus",
+          "example": "What commuters need most is a reliable timetable."
+        },
+        {
+          "label": "Inversi negatif",
+          "pattern": "Not only / Rarely + aux + S + V",
+          "example": "Not only does the policy cut waste, but it also saves money."
+        },
+        {
+          "label": "Inversi Only",
+          "pattern": "Only by/when ... + aux + S + V",
+          "example": "Only by working together can cities solve congestion."
+        }
+      ],
+      "table": {
+        "head": [
+          "Struktur",
+          "Fokus penekanan",
+          "Cocok untuk"
+        ],
+        "rows": [
+          [
+            "It is X that...",
+            "Menyorot satu penyebab, pelaku, atau waktu spesifik",
+            "Writing Task 2 & Speaking"
+          ],
+          [
+            "What S + V is...",
+            "Membangun rasa ingin tahu lalu menyorot inti jawaban",
+            "Speaking Part 2/3 & Writing"
+          ],
+          [
+            "Not only + aux + S + V...",
+            "Menekankan dua manfaat atau dampak sekaligus",
+            "Writing Task 2 (argumen kuat)"
+          ],
+          [
+            "Rarely / Never before + aux...",
+            "Menekankan betapa jarangnya suatu fenomena",
+            "Writing Task 2 (intro/kesimpulan)"
+          ],
+          [
+            "Only by/when ... + aux + S + V",
+            "Menekankan satu-satunya syarat agar solusi berhasil",
+            "Writing Task 2 (rekomendasi)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "It is a lack of affordable housing, rather than low wages alone, that drives young workers out of the city.",
+          "arti": "Kurangnya perumahan yang terjangkaulah, bukan semata upah rendah, yang mendorong pekerja muda keluar dari kota."
+        },
+        {
+          "en": "What I appreciate most about living in Yogyakarta is the strong sense of community.",
+          "arti": "Yang paling saya hargai dari tinggal di Yogyakarta adalah rasa kebersamaan yang kuat."
+        },
+        {
+          "en": "Not only does urban greenery cool down streets, but it also reduces stress levels.",
+          "arti": "Ruang hijau kota tidak hanya menyejukkan jalanan, tetapi juga menurunkan tingkat stres."
+        },
+        {
+          "en": "Rarely have consumers had so many choices at such low prices.",
+          "arti": "Jarang sekali konsumen memiliki begitu banyak pilihan dengan harga serendah ini."
+        },
+        {
+          "en": "Only by enforcing strict environmental laws can governments protect coastal ecosystems.",
+          "arti": "Hanya dengan menegakkan hukum lingkungan yang ketat pemerintah dapat melindungi ekosistem pesisir."
+        },
+        {
+          "en": "What surprised Budi during his first month in London was how quickly people walked.",
+          "arti": "Yang mengejutkan Budi selama bulan pertamanya di London adalah betapa cepat orang berjalan."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Not only the new metro saves time, but it also lowers emissions.",
+          "right": "Not only does the new metro save time, but it also lowers emissions.",
+          "note": "Setelah `Not only` di awal kalimat, wajib ada inversi (`does + S + V1`)."
+        },
+        {
+          "wrong": "Rarely does the local council invests in youth sports.",
+          "right": "Rarely does the local council invest in youth sports.",
+          "note": "Setelah auxiliary `does`, kata kerja kembali ke bentuk dasar (`invest`), tanpa `-s`."
+        },
+        {
+          "wrong": "Only when did the floods hit, the city upgraded its drainage.",
+          "right": "Only when the floods hit did the city upgrade its drainage.",
+          "note": "Pada pola `Only when`, inversi dilakukan di klausa utama (bagian kedua), bukan di klausa `when`."
+        },
+        {
+          "wrong": "What students really need practical career guidance.",
+          "right": "What students really need is practical career guidance.",
+          "note": "Jangan hilangkan kata kerja `is/was` setelah klausa `What + S + V`."
+        }
+      ],
+      "links": [
+        "l5u04",
+        "l5u05"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Not only ___ electricity bills, but solar panels also cut carbon emissions.",
+          "options": [
+            "they lower",
+            "do they lower",
+            "do they lowers",
+            "lower they"
+          ],
+          "answer": 1,
+          "explain": "Setelah `Not only` di awal kalimat, lakukan inversi dengan auxiliary `do` + subjek `they` + V1 `lower`."
+        },
+        {
+          "type": "fill",
+          "q": "What most employers look for ___ clear communication skills. (be)",
+          "answer": [
+            "is"
+          ],
+          "explain": "Klausa `What most employers look for` berfungsi sebagai subjek tunggal, jadi kata kerjanya `is`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "reducing",
+            "use",
+            "cities",
+            "can",
+            "car",
+            "improve",
+            "by",
+            "quality.",
+            "air",
+            "Only"
+          ],
+          "answer": "Only by reducing car use can cities improve air quality.",
+          "explain": "Setelah `Only by reducing car use`, klausa utama mengalami inversi: `can cities improve`."
+        },
+        {
+          "type": "fix",
+          "q": "Rarely people read the full terms and conditions before clicking agree.",
+          "answer": [
+            "Rarely do people read the full terms and conditions before clicking agree."
+          ],
+          "explain": "`Rarely` di awal kalimat memicu inversi; karena tidak ada auxiliary, munculkan `do` sebelum `people`."
+        },
+        {
+          "type": "transform",
+          "q": "Regular exercise improves both mood and concentration.",
+          "task": "Tulis ulang dengan inversi `Not only... but it also...`",
+          "answer": [
+            "Not only does regular exercise improve mood, but it also improves concentration."
+          ],
+          "explain": "Gunakan `Not only does regular exercise improve mood,` lalu lanjutkan dengan `but it also improves concentration.`"
+        },
+        {
+          "type": "transform",
+          "q": "Parents worry most about the amount of time children spend online.",
+          "task": "Ubah menjadi `What`-cleft (`What parents worry most about...`)",
+          "answer": [
+            "What parents worry most about is the amount of time children spend online.",
+            "What parents worry about most is the amount of time children spend online."
+          ],
+          "explain": "Pindahkan klausa `What parents worry most about` ke depan, lalu ikuti dengan `is` dan fokusnya."
+        },
+        {
+          "type": "transform",
+          "q": "Poor maintenance caused the bridge to collapse, not heavy traffic.",
+          "task": "Ubah menjadi `It`-cleft yang menekankan `poor maintenance`",
+          "answer": [
+            "It was poor maintenance that caused the bridge to collapse, not heavy traffic.",
+            "It was poor maintenance, not heavy traffic, that caused the bridge to collapse."
+          ],
+          "explain": "Karena kalimat asal berbentuk lampau (`caused`), pakai `It was + fokus + that...`."
+        },
+        {
+          "type": "transform",
+          "q": "Governments can tackle housing shortages only by building more social housing.",
+          "task": "Mulai kalimat dengan `Only by building more social housing`",
+          "answer": [
+            "Only by building more social housing can governments tackle housing shortages."
+          ],
+          "explain": "Saat `Only by...` dipindah ke depan, modal `can` berpindah ke depan subjek `governments`."
+        },
+        {
+          "type": "build",
+          "q": "Yang paling saya sukai dari pekerjaan saya adalah jam kerja yang fleksibel.",
+          "hint": [
+            "what I like most",
+            "about my job",
+            "is",
+            "the flexible working hours"
+          ],
+          "answer": [
+            "What I like most about my job is the flexible working hours.",
+            "What I like most about my job is the flexible hours."
+          ],
+          "explain": "Gunakan `What`-cleft `What I like most about my job is...` — pola ini sangat alami untuk IELTS Speaking."
+        },
+        {
+          "type": "build",
+          "q": "Jarang sekali pemerintah berinvestasi sebanyak ini di bidang energi terbarukan.",
+          "hint": [
+            "rarely",
+            "has the government",
+            "invested",
+            "so much",
+            "in renewable energy"
+          ],
+          "answer": [
+            "Rarely has the government invested so much in renewable energy."
+          ],
+          "explain": "Present perfect yang diinversi menempatkan `has` sebelum subjek `the government`."
+        },
+        {
+          "type": "build",
+          "q": "Tidak hanya menghemat biaya, kerja jarak jauh juga meningkatkan keseimbangan hidup.",
+          "hint": [
+            "not only",
+            "remote work",
+            "save money",
+            "but it also",
+            "improves work-life balance"
+          ],
+          "answer": [
+            "Not only does remote work save money, but it also improves work-life balance.",
+            "Not only does remote work save costs, but it also improves work-life balance."
+          ],
+          "explain": "Klausa pertama memakai inversi `does remote work save`, sedangkan klausa kedua kembali ke urutan normal `it also improves`."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat penekanan untuk topik IELTS pilihanmu: satu `It`-cleft, satu `What`-cleft, dan satu inversi (`Not only` / `Rarely` / `Only by`).",
+          "count": 3,
+          "pattern": "It is... that... / What... is... / Not only + aux + S + V...",
+          "checklist": [
+            "Ketiga pola (`It`-cleft, `What`-cleft, inversi) masing-masing dipakai sekali.",
+            "Pada `What`-cleft, kata kerja `is/was` tidak tertinggal.",
+            "Pada inversi, auxiliary (`do/does/did/can/has`) berada di depan subjek."
+          ],
+          "samples": [
+            {
+              "en": "It is early childhood education that lays the foundation for lifelong curiosity.",
+              "arti": "Pendidikan anak usia dinilah yang meletakkan dasar bagi rasa ingin tahu sepanjang hayat."
+            },
+            {
+              "en": "What frustrates me about daily commuting is the unpredictable bus schedule.",
+              "arti": "Yang membuat saya kesal soal perjalanan harian adalah jadwal bus yang tidak menentu."
+            },
+            {
+              "en": "Not only does reading fiction build vocabulary, but it also strengthens empathy.",
+              "arti": "Membaca fiksi tidak hanya memperkaya kosakata, tetapi juga memperkuat empati."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g34",
+      "title": "Hedging",
+      "titleEn": "Hedging and cautious language",
+      "goal": "Bisa menyampaikan argumen dan generalisasi secara terukur sesuai gaya akademik IELTS Writing dan Speaking Part 3.",
+      "summary": "Hedging melunakkan klaim agar tidak terdengar mutlak atau mudah dibantah. Penulis dan pembicara Band 7+ memakai modal, adverb, dan kata kerja pelunak untuk menunjukkan pemikiran yang kritis.",
+      "explain": [
+        "Salah satu kebiasaan yang paling sering menurunkan kesan akademik di IELTS Writing Task 2 adalah klaim yang terlalu mutlak, misalnya `Social media ruins teenagers' mental health` atau `Everyone prefers shopping online`. Penguji langsung melihat bahwa pernyataan seperti itu terlalu menyapu rata dan mudah dibantah dengan satu contoh tandingan saja.",
+        "**Hedging** adalah cara menyampaikan klaim secara lebih presisi dan hati-hati. Ada empat alat utama: **modal verbs** (`may`, `might`, `could`), **kata kerja pelunak** (`tend to`, `appear to`, `seem to`, `suggest`), **adverb atau frasa pembatas** (`often`, `largely`, `arguably`, `to some extent`, `generally speaking`), serta **quantifier terukur** (`many`, `a large proportion of`, `some`) sebagai pengganti `all` atau `never`.",
+        "Dalam esai bahasa Indonesia, kalimat yang tegas dan mutlak sering dianggap meyakinkan. Sebaliknya, dalam tradisi akademik berbahasa Inggris, kehati-hatian justru menunjukkan kematangan analisis. Meski begitu, jangan menumpuk terlalu banyak hedging dalam satu kalimat (`It might possibly tend to perhaps cause...`) karena kalimat malah terdengar tidak percaya diri. Cukup satu atau dua penanda per klaim.",
+        "Di IELTS Speaking Part 3, hedging juga sangat membantu saat penguji menanyakan tren sosial yang luas. Pembuka seperti `Generally speaking, ...`, `Younger people tend to...`, atau `It is likely to depend on...` membuat jawaban terdengar objektif dan natural."
+      ],
+      "formula": [
+        {
+          "label": "Modal pelunak",
+          "pattern": "S + may/might/could + V1",
+          "example": "Long working hours may contribute to burnout."
+        },
+        {
+          "label": "Kecenderungan",
+          "pattern": "S + tend(s) to / appear(s) to + V1",
+          "example": "Urban commuters tend to rely on convenience food."
+        },
+        {
+          "label": "Peluang (likely)",
+          "pattern": "S + be + likely to + V1",
+          "example": "Higher fuel taxes are likely to discourage car use."
+        },
+        {
+          "label": "Kerangka impersonal",
+          "pattern": "It + seems/appears/is often argued + that + klausa",
+          "example": "It is often argued that homework adds unnecessary pressure."
+        }
+      ],
+      "table": {
+        "head": [
+          "Klaim terlalu mutlak",
+          "Versi dengan hedging",
+          "Alat hedging"
+        ],
+        "rows": [
+          [
+            "Video games make children violent.",
+            "Violent video games may increase aggression in some children.",
+            "may + some"
+          ],
+          [
+            "All students hate morning lectures.",
+            "Many students tend to struggle with early morning lectures.",
+            "Many + tend to"
+          ],
+          [
+            "Automation will destroy every factory job.",
+            "Automation is likely to replace many routine factory roles.",
+            "is likely to + many"
+          ],
+          [
+            "Remote work is better than office work.",
+            "To some extent, remote work offers greater flexibility than office work.",
+            "To some extent"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Excessive smartphone use may contribute to poor sleep quality among teenagers.",
+          "arti": "Penggunaan ponsel pintar yang berlebihan dapat berkontribusi pada buruknya kualitas tidur di kalangan remaja."
+        },
+        {
+          "en": "Generally speaking, older generations tend to prefer face-to-face banking.",
+          "arti": "Secara umum, generasi yang lebih tua cenderung memilih layanan perbankan tatap muka."
+        },
+        {
+          "en": "Higher parking fees are likely to encourage more commuters to use public transport.",
+          "arti": "Tarif parkir yang lebih tinggi kemungkinan besar akan mendorong lebih banyak komuter memakai transportasi umum."
+        },
+        {
+          "en": "The survey findings suggest that flexible hours improve staff retention.",
+          "arti": "Temuan survei menunjukkan bahwa jam kerja fleksibel meningkatkan retensi staf."
+        },
+        {
+          "en": "To a certain extent, standardised tests measure exam technique rather than deep understanding.",
+          "arti": "Sampai batas tertentu, tes terstandar mengukur teknik ujian alih-alih pemahaman mendalam."
+        },
+        {
+          "en": "In Speaking Part 3, Sari noted that people in big cities often seem to have less time for neighbours.",
+          "arti": "Di Speaking Part 3, Sari mencatat bahwa orang di kota besar sering tampak memiliki lebih sedikit waktu untuk tetangga."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "This policy might possibly perhaps reduce urban traffic.",
+          "right": "This policy might reduce urban traffic.",
+          "note": "Jangan menumpuk beberapa kata pelunak sekaligus (`might possibly perhaps`). Pilih satu yang paling tepat."
+        },
+        {
+          "wrong": "University graduates tend look for jobs in major cities.",
+          "right": "University graduates tend to look for jobs in major cities.",
+          "note": "Kata kerja `tend` wajib diikuti `to + V1` (`tend to look`)."
+        },
+        {
+          "wrong": "Rising house prices are likely delay marriage for young couples.",
+          "right": "Rising house prices are likely to delay marriage for young couples.",
+          "note": "Pola yang benar adalah `be likely to + V1`, bukan `be likely + V1`."
+        },
+        {
+          "wrong": "It seems that public libraries to be less popular today.",
+          "right": "It seems that public libraries are less popular today.",
+          "note": "Setelah `It seems that`, wajib ada klausa lengkap dengan kata kerja finite (`are`), bukan `to be`."
+        }
+      ],
+      "links": [
+        "l5u03",
+        "l3u09"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Pilih kalimat yang paling tepat untuk esai akademik IELTS Writing Task 2.",
+          "options": [
+            "Everyone knows that advertising forces people to buy useless things.",
+            "Advertising may encourage impulsive spending among some consumers.",
+            "Advertising might possibly perhaps tend to encourage spending.",
+            "Advertising always destroys people's savings."
+          ],
+          "answer": 1,
+          "explain": "Pilihan B memakai hedging yang seimbang (`may` dan `some`) tanpa klaim mutlak atau penumpukan pelunak."
+        },
+        {
+          "type": "fill",
+          "q": "Younger consumers ___ to research products online before visiting a shop. (tend)",
+          "answer": [
+            "tend"
+          ],
+          "explain": "Subjek jamak `Younger consumers` memakai `tend` diikuti `to + V1`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "to",
+            "likely",
+            "regulations",
+            "reduce",
+            "industrial",
+            "Stricter",
+            "pollution.",
+            "are"
+          ],
+          "answer": "Stricter regulations are likely to reduce industrial pollution.",
+          "explain": "Pola hedging probabilitas: subjek + `are likely to` + V1 (`reduce`)."
+        },
+        {
+          "type": "fix",
+          "q": "People who work long shifts tend skip regular exercise.",
+          "answer": [
+            "People who work long shifts tend to skip regular exercise."
+          ],
+          "explain": "`Tend` harus selalu diikuti `to` sebelum kata kerja dasar (`tend to skip`)."
+        },
+        {
+          "type": "transform",
+          "q": "Sugary drinks cause obesity in children.",
+          "task": "Lunakkan klaim ini dengan modal `may` dan `contribute to`",
+          "answer": [
+            "Sugary drinks may contribute to obesity in children."
+          ],
+          "explain": "Mengganti `cause` menjadi `may contribute to` membuat klaim lebih akurat secara ilmiah dan akademik."
+        },
+        {
+          "type": "transform",
+          "q": "New technology will replace administrative jobs.",
+          "task": "Lunakkan dengan `is likely to` dan tambahkan `many` sebelum `administrative jobs`",
+          "answer": [
+            "New technology is likely to replace many administrative jobs."
+          ],
+          "explain": "Kombinasi `is likely to` dan `many` menghindari prediksi yang terlalu mutlak."
+        },
+        {
+          "type": "transform",
+          "q": "Commuters prefer trains when buses are delayed.",
+          "task": "Lunakkan dengan `tend to`",
+          "answer": [
+            "Commuters tend to prefer trains when buses are delayed."
+          ],
+          "explain": "Sisipkan `tend to` sebelum kata kerja dasar `prefer` untuk menyatakan kecenderungan umum."
+        },
+        {
+          "type": "transform",
+          "q": "The data proves that flexible hours boost productivity.",
+          "task": "Ubah `proves` menjadi kata kerja hedging `suggests`",
+          "answer": [
+            "The data suggests that flexible hours boost productivity."
+          ],
+          "explain": "Dalam tulisan akademik, `suggests` atau `indicates` jauh lebih aman daripada `proves`."
+        },
+        {
+          "type": "build",
+          "q": "Secara umum, anak muda cenderung lebih sering membaca berita di ponsel.",
+          "hint": [
+            "generally speaking",
+            "young people",
+            "tend to",
+            "read the news",
+            "on their phones",
+            "more often"
+          ],
+          "answer": [
+            "Generally speaking, young people tend to read the news on their phones more often.",
+            "Generally speaking, young people tend to read news on their phones more often."
+          ],
+          "explain": "`Generally speaking,` + `tend to` adalah pasangan hedging yang sangat wajar untuk IELTS Speaking Part 3."
+        },
+        {
+          "type": "build",
+          "q": "Biaya kuliah yang tinggi kemungkinan besar menghalangi sebagian siswa dari keluarga berpenghasilan rendah.",
+          "hint": [
+            "high tuition fees",
+            "are likely to",
+            "discourage",
+            "some students",
+            "from low-income families"
+          ],
+          "answer": [
+            "High tuition fees are likely to discourage some students from low-income families."
+          ],
+          "explain": "Subjek jamak `High tuition fees` memakai `are likely to` + V1 (`discourage`)."
+        },
+        {
+          "type": "build",
+          "q": "Sampai batas tertentu, kerja jarak jauh dapat mengurangi rasa kebersamaan tim.",
+          "hint": [
+            "to some extent",
+            "remote work",
+            "may",
+            "weaken",
+            "team spirit"
+          ],
+          "answer": [
+            "To some extent, remote work may weaken team spirit.",
+            "To some extent, remote work may reduce team spirit.",
+            "To a certain extent, remote work may weaken team spirit.",
+            "To a certain extent, remote work may reduce team spirit."
+          ],
+          "explain": "Pembuka `To some extent,` diikuti koma lalu modal `may` memberi argumen yang seimbang."
+        },
+        {
+          "type": "write",
+          "q": "Ambil 3 klaim mutlak tentang teknologi, pendidikan, atau kesehatan, lalu tulis versi yang sudah dilunakkan dengan hedging.",
+          "count": 3,
+          "pattern": "S + may/might + V1 / S + tend(s) to + V1 / S + be likely to + V1",
+          "checklist": [
+            "Tidak ada kata mutlak yang tidak perlu seperti `all`, `always`, atau `everyone`.",
+            "Setiap kalimat memakai maksimal 1-2 alat hedging (tidak menumpuk).",
+            "Pola `tend to + V1` dan `be likely to + V1` ditulis dengan benar."
+          ],
+          "samples": [
+            {
+              "en": "Relying too heavily on translation apps may slow down language acquisition.",
+              "arti": "Terlalu bergantung pada aplikasi terjemahan dapat memperlambat penguasaan bahasa."
+            },
+            {
+              "en": "Employees with flexible schedules tend to report higher job satisfaction.",
+              "arti": "Karyawan dengan jadwal fleksibel cenderung melaporkan kepuasan kerja yang lebih tinggi."
+            },
+            {
+              "en": "Expanding bike lanes is likely to encourage more short trips without cars.",
+              "arti": "Memperluas jalur sepeda kemungkinan besar akan mendorong lebih banyak perjalanan singkat tanpa mobil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g35",
+      "title": "Kohesi antarparagraf",
+      "titleEn": "Cohesion across sentences and paragraphs",
+      "goal": "Bisa mengikat kalimat dan paragraf secara mulus memakai reference words, shell nouns, dan jembatan topik tanpa menumpuk linking words mekanis.",
+      "summary": "Kohesi Band 7+ di IELTS dibangun lewat rujukan yang jernih (`this trend`, `such measures`, `the former/the latter`) dan kalimat topik yang menyambung gagasan paragraf sebelumnya, bukan sekadar menempel `Furthermore` di setiap kalimat.",
+      "explain": [
+        "Banyak peserta IELTS mengira skor Coherence and Cohesion akan otomatis tinggi jika setiap kalimat dibuka dengan `Firstly`, `Secondly`, `Moreover`, `Furthermore`, dan `In addition`. Dalam rubrik IELTS, kebiasaan ini justru disebut *mechanical use of cohesive devices* dan sering menahan skor di Band 6.",
+        "Penulis tingkat lanjut mengikat gagasan dengan cara yang lebih halus: memakai **this/these + shell noun** (kata benda perangkum seperti `this trend`, `this approach`, `these measures`, `this shortage`) untuk merujuk kembali ke isi kalimat sebelumnya tanpa mengulang kata yang sama. Kita juga bisa memakai **such + noun** (`such policies`) dan **the former / the latter** saat membandingkan dua hal yang baru saja disebut.",
+        "Untuk berpindah antarparagraf di IELTS Writing Task 2, hindari pembuka kosong seperti `On the other hand, ...` saja. Buat **jembatan paragraf** yang merangkum singkat poin sebelumnya sebelum memperkenalkan sudut pandang baru: `Despite these economic gains, rapid tourism growth also strains local water supplies.` Pembaca langsung menangkap hubungan antarparagraf secara logis.",
+        "Bedanya dengan bahasa Indonesia: kita terbiasa memakai `Hal ini` sendirian di awal kalimat (`Hal ini menyebabkan...`). Dalam bahasa Inggris, memakai `This` sendirian sebagai subjek kadang membuat rujukan kabur jika kalimat sebelumnya memuat beberapa ide. Menambahkan shell noun spesifik (`This shift`, `This delay`, `This imbalance`) membuat tulisan jauh lebih jernih."
+      ],
+      "formula": [
+        {
+          "label": "Shell noun",
+          "pattern": "This/These + kata benda perangkum + V",
+          "example": "This trend has reshaped how families buy groceries."
+        },
+        {
+          "label": "Such + benda",
+          "pattern": "Such + (adj) + N + V",
+          "example": "Such measures require sustained public funding."
+        },
+        {
+          "label": "Dua rujukan",
+          "pattern": "The former ... , whereas the latter ...",
+          "example": "The former lowers fares, whereas the latter saves travel time."
+        },
+        {
+          "label": "Jembatan paragraf",
+          "pattern": "Despite / Building on + this/these + N + , + gagasan baru",
+          "example": "Despite these drawbacks, online learning offers vital flexibility."
+        }
+      ],
+      "table": {
+        "head": [
+          "Alat kohesi",
+          "Fungsi",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "This/These + shell noun",
+            "Merangkum ide kalimat sebelumnya dengan spesifik",
+            "this shift / these challenges / this policy"
+          ],
+          [
+            "Such + noun",
+            "Merujuk pada jenis hal yang baru saja disebutkan",
+            "such initiatives / such behaviour"
+          ],
+          [
+            "The former / The latter",
+            "Membedakan hal pertama dan kedua yang baru disebut",
+            "The former is cheaper; the latter is faster."
+          ],
+          [
+            "Despite these + noun,",
+            "Menjembatani paragraf pro ke kontra",
+            "Despite these benefits, the scheme has limits."
+          ],
+          [
+            "Building on this + noun,",
+            "Menjembatani dua paragraf yang saling menguatkan",
+            "Building on this point, schools also need..."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "More graduates are delaying home ownership. This trend has increased demand for rental flats.",
+          "arti": "Semakin banyak lulusan yang menunda kepemilikan rumah. Tren ini telah meningkatkan permintaan apartemen sewa."
+        },
+        {
+          "en": "Some cities have introduced congestion charges and cycle lanes. Such measures help cut peak-hour traffic.",
+          "arti": "Beberapa kota telah menerapkan tarif kemacetan dan jalur sepeda. Langkah-langkah semacam itu membantu mengurangi lalu lintas jam sibuk."
+        },
+        {
+          "en": "Universities must balance academic research and vocational training; the former drives innovation, whereas the latter prepares students for immediate employment.",
+          "arti": "Universitas harus menyeimbangkan riset akademik dan pelatihan vokasi; yang pertama mendorong inovasi, sedangkan yang kedua menyiapkan mahasiswa untuk langsung bekerja."
+        },
+        {
+          "en": "Despite these clear financial benefits, remote working can leave younger staff feeling isolated.",
+          "arti": "Terlepas dari manfaat finansial yang jelas ini, kerja jarak jauh dapat membuat staf yang lebih muda merasa terisolasi."
+        },
+        {
+          "en": "Rural clinics often face a shortage of doctors. Addressing this issue requires better incentives for medical graduates.",
+          "arti": "Klinik pedesaan sering menghadapi kekurangan dokter. Mengatasi masalah ini memerlukan insentif yang lebih baik bagi lulusan kedokteran."
+        },
+        {
+          "en": "In addition to cutting plastic waste, this approach encourages shoppers to support local markets.",
+          "arti": "Selain mengurangi sampah plastik, pendekatan ini mendorong pembeli untuk mendukung pasar lokal."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Cities face traffic jams and poor air quality. This problems require urgent action.",
+          "right": "Cities face traffic jams and poor air quality. These problems require urgent action.",
+          "note": "`Problems` berbentuk jamak, jadi kata tunjuknya harus `These`, bukan `This`."
+        },
+        {
+          "wrong": "Some councils ban single-use cups. Such the policies are hard to enforce at first.",
+          "right": "Some councils ban single-use cups. Such policies are hard to enforce at first.",
+          "note": "`Such` langsung diikuti kata benda jamak atau uncountable tanpa `the`."
+        },
+        {
+          "wrong": "Students can choose between part-time work and internships. Former pays more, while latter offers better experience.",
+          "right": "Students can choose between part-time work and internships. The former pays more, while the latter offers better experience.",
+          "note": "`The former` dan `the latter` wajib memakai artikel `the`."
+        },
+        {
+          "wrong": "Despite these advantages, however, electric buses remain expensive to buy.",
+          "right": "Despite these advantages, electric buses remain expensive to buy.",
+          "note": "`Despite` sudah menunjukkan kontras; jangan menambahkan `however` lagi di kalimat yang sama."
+        }
+      ],
+      "links": [
+        "l5u02",
+        "l5u08",
+        "l3u12"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Many offices now allow hybrid schedules. ___ has reduced daily commuter traffic.",
+          "options": [
+            "This shift",
+            "These shift",
+            "Such the shift",
+            "The latter shift"
+          ],
+          "answer": 0,
+          "explain": "`Shift` adalah kata benda tunggal yang merangkum perubahan jadwal kerja tersebut, jadi gunakan `This shift`."
+        },
+        {
+          "type": "fill",
+          "q": "Tourists can travel by coach or high-speed train; the former is cheaper, whereas the ___ is far quicker. (latter/former)",
+          "answer": [
+            "latter"
+          ],
+          "explain": "Hal pertama dirujuk dengan `the former`, sedangkan hal kedua (`high-speed train`) dirujuk dengan `the latter`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "these",
+            "clear",
+            "benefits,",
+            "policy",
+            "opposition.",
+            "strong",
+            "the",
+            "Despite",
+            "faces"
+          ],
+          "answer": "Despite these clear benefits, the policy faces strong opposition.",
+          "explain": "Jembatan paragraf `Despite these clear benefits,` menghubungkan paragraf sebelumnya ke argumen kontra."
+        },
+        {
+          "type": "fix",
+          "q": "Schools have introduced coding and robotics classes. This initiatives prepare pupils for future careers.",
+          "answer": [
+            "Schools have introduced coding and robotics classes. These initiatives prepare pupils for future careers."
+          ],
+          "explain": "`Initiatives` berbentuk jamak, jadi harus memakai `These initiatives`."
+        },
+        {
+          "type": "transform",
+          "q": "People are spending more time on short-video apps. This makes it harder for them to focus on long texts.",
+          "task": "Ganti `This` yang berdiri sendiri dengan shell noun `This habit`",
+          "answer": [
+            "People are spending more time on short-video apps. This habit makes it harder for them to focus on long texts."
+          ],
+          "explain": "Menambahkan shell noun `habit` setelah `This` membuat rujukan jauh lebih jelas dan spesifik."
+        },
+        {
+          "type": "transform",
+          "q": "The government could raise fuel taxes or subsidise buses. Raising fuel taxes is unpopular, whereas subsidising buses is costly.",
+          "task": "Ringkas kalimat kedua memakai `The former` dan `the latter`",
+          "answer": [
+            "The government could raise fuel taxes or subsidise buses. The former is unpopular, whereas the latter is costly."
+          ],
+          "explain": "`The former` menggantikan `Raising fuel taxes` dan `the latter` menggantikan `subsidising buses` tanpa pengulangan."
+        },
+        {
+          "type": "transform",
+          "q": "On the other hand, building a new airport would create noise for nearby villages.",
+          "task": "Ganti `On the other hand,` dengan jembatan paragraf `Despite these economic benefits,`",
+          "answer": [
+            "Despite these economic benefits, building a new airport would create noise for nearby villages."
+          ],
+          "explain": "Jembatan `Despite these economic benefits,` mengaitkan paragraf baru langsung dengan isi paragraf sebelumnya."
+        },
+        {
+          "type": "transform",
+          "q": "Local councils are planting trees and widening pavements. Measures like these make walking more pleasant.",
+          "task": "Ringkas `Measures like these` menjadi `Such measures`",
+          "answer": [
+            "Local councils are planting trees and widening pavements. Such measures make walking more pleasant."
+          ],
+          "explain": "`Such measures` lebih ringkas dan bergaya akademik daripada `Measures like these`."
+        },
+        {
+          "type": "build",
+          "q": "Terlepas dari tantangan-tantangan ini, energi surya tetap menjadi solusi yang menjanjikan.",
+          "hint": [
+            "despite",
+            "these challenges",
+            "solar energy",
+            "remains",
+            "a promising solution"
+          ],
+          "answer": [
+            "Despite these challenges, solar energy remains a promising solution."
+          ],
+          "explain": "Gunakan `Despite these challenges,` diikuti koma untuk menjembatani paragraf kontra menuju kesimpulan positif."
+        },
+        {
+          "type": "build",
+          "q": "Kebijakan semacam itu dapat membantu mengurangi sampah makanan di supermarket.",
+          "hint": [
+            "such policies",
+            "could help",
+            "reduce food waste",
+            "in supermarkets"
+          ],
+          "answer": [
+            "Such policies could help reduce food waste in supermarkets.",
+            "Such policies could help to reduce food waste in supermarkets.",
+            "Such policies can help reduce food waste in supermarkets.",
+            "Such policies can help to reduce food waste in supermarkets."
+          ],
+          "explain": "`Such policies` langsung diikuti kata kerja tanpa `the`, dan `help` boleh diikuti `V1` atau `to + V1`."
+        },
+        {
+          "type": "build",
+          "q": "Kesenjangan ini semakin melebar antara sekolah di kota dan di desa.",
+          "hint": [
+            "this gap",
+            "is widening",
+            "between",
+            "urban and rural schools"
+          ],
+          "answer": [
+            "This gap is widening between urban and rural schools.",
+            "This gap is growing wider between urban and rural schools."
+          ],
+          "explain": "Shell noun `This gap` (atau `This disparity`) merangkum perbedaan yang baru saja dijelaskan pada kalimat sebelumnya."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 2 pasang kalimat (atau 3 kalimat berurutan) bergaya IELTS Writing Task 2 yang memakai `This/These + shell noun`, `Such + noun`, dan jembatan `Despite these...`.",
+          "count": 3,
+          "pattern": "Kalimat 1. This/These + shell noun + ... / Despite these + N, ...",
+          "checklist": [
+            "Tidak memakai `This` sendirian tanpa kata benda perangkum.",
+            "Kesesuaian tunggal/jamak (`This` vs `These`) sudah tepat.",
+            "Tidak menumpuk `Despite` dan `however` di kalimat yang sama."
+          ],
+          "samples": [
+            {
+              "en": "More young adults are moving abroad for work. This trend can leave local industries short of skilled staff.",
+              "arti": "Semakin banyak orang dewasa muda pindah ke luar negeri untuk bekerja. Tren ini dapat membuat industri lokal kekurangan tenaga terampil."
+            },
+            {
+              "en": "Some universities offer free mental health counselling. Such services help students cope with academic pressure.",
+              "arti": "Beberapa universitas menawarkan konseling kesehatan mental gratis. Layanan semacam itu membantu mahasiswa menghadapi tekanan akademik."
+            },
+            {
+              "en": "Despite these initial costs, upgrading public rail brings long-term environmental gains.",
+              "arti": "Terlepas dari biaya awal ini, peningkatan kereta publik membawa keuntungan lingkungan jangka panjang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g36",
+      "title": "Klinik kalimat panjang: memecah dan menggabungkan",
+      "titleEn": "Long sentence clinic: splitting and combining",
+      "goal": "Bisa memperbaiki comma splice dan fragment, memecah kalimat yang terlalu berbelit, serta menggabungkan kalimat pendek menjadi kalimat kompleks yang jernih.",
+      "summary": "Nilai tinggi di IELTS tidak datang dari kalimat terpanjang, melainkan dari kendali penuh: tahu kapan menggabungkan gagasan pendek dengan penghubung yang tepat dan kapan memecah kalimat yang mulai membingungkan.",
+      "explain": [
+        "Banyak peserta IELTS mengira kalimat kompleks berarti kalimat sepanjang empat atau lima baris. Akibatnya muncul tiga kesalahan paling sering yang menurunkan band: **comma splice** (dua kalimat utuh hanya dipisah koma), **run-on sentence** (klausa ditumpuk tanpa batas), dan **fragment** (klausa bawahan berdiri sendiri tanpa klausa utama). Satu kalimat panjang yang rusak merugikan skor jauh lebih besar daripada dua kalimat sedang yang akurat.",
+        "Comma splice sangat akrab bagi penutur Indonesia karena dalam tulisan santai bahasa Indonesia, dua klausa lengkap sering disambung koma saja (`Biaya sewa naik, banyak pekerja pindah ke pinggiran`). Dalam bahasa Inggris, koma **tidak cukup** untuk menyambung dua klausa independen. Kita harus memilih: (1) titik (`.`), (2) titik koma (`;`), atau (3) koma + konjungsi (`and`, `but`, `so`, `yet`) / subordinasi (`although`, `because`, `which`).",
+        "Jebakan yang paling sering muncul di level B2-C1 adalah `however`, `therefore`, dan `moreover`. Kata-kata ini bukan konjungsi penyambung koma, melainkan *conjunctive adverbs*. Jadi `..., however, ...` di antara dua kalimat lengkap tetap dianggap comma splice! Gunakan titik koma atau titik sebelum `however`: `...; however, ...` atau `.... However, ...`.",
+        "Kapan harus **menggabungkan**? Gabungkan dua kalimat pendek jika keduanya punya hubungan logis erat — misalnya sebab-akibat, kontras, atau dampak lewat non-defining relative clause (`, which...`). Kapan harus **memecah**? Pecah kalimat panjang jika sudah memuat lebih dari dua gagasan utama atau jika pembaca harus membaca ulang untuk mencari subjek dan kata kerjanya.",
+        "Paragraf IELTS Band 7+ punya ritme yang enak dibaca: padukan kalimat kompleks (sekitar 20-30 kata) dengan kalimat pendek yang tegas (8-12 kata) untuk menegaskan poin utama."
+      ],
+      "formula": [
+        {
+          "label": "Perbaiki comma splice",
+          "pattern": "Klausa 1; however/therefore, Klausa 2",
+          "example": "Fares rose sharply; however, passenger numbers stayed high."
+        },
+        {
+          "label": "Gabung dampak (, which)",
+          "pattern": "Klausa 1 + , which + V ...",
+          "example": "The factory closed in 2023, which led to local job losses."
+        },
+        {
+          "label": "Gabung subordinasi",
+          "pattern": "Although/Because + Klausa 1 + , + Klausa 2",
+          "example": "Although the metro is costly to build, it eases congestion."
+        },
+        {
+          "label": "Pecah kalimat panjang",
+          "pattern": "Klausa utama 1. + This + shell noun + klausa 2.",
+          "example": "Cities are expanding rapidly. This growth strains water supplies."
+        }
+      ],
+      "table": {
+        "head": [
+          "Masalah",
+          "Contoh salah",
+          "Perbaikan yang benar"
+        ],
+        "rows": [
+          [
+            "Comma splice murni",
+            "Rent rose sharply, young workers struggled.",
+            "Rent rose sharply, so young workers struggled."
+          ],
+          [
+            "Comma splice + however",
+            "Buses are cheap, however, many people drive.",
+            "Buses are cheap; however, many people drive."
+          ],
+          [
+            "Fragment (tanpa klausa utama)",
+            "Although online degrees are flexible.",
+            "Although online degrees are flexible, some employers prefer campus study."
+          ],
+          [
+            "Dobel konjungsi",
+            "Although it rained, but the event continued.",
+            "Although it rained, the event continued."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Public transport is affordable; however, many commuters still drive because routes are limited.",
+          "arti": "Transportasi umum terjangkau; namun, banyak komuter tetap menyetir karena rutenya terbatas."
+        },
+        {
+          "en": "The council widened the main pavements, which encouraged more residents to walk to local shops.",
+          "arti": "Pemerintah daerah memperlebar trotoar utama, yang mendorong lebih banyak warga berjalan kaki ke toko setempat."
+        },
+        {
+          "en": "Although remote work cuts commuting costs, it can make mentoring new staff harder.",
+          "arti": "Meskipun kerja jarak jauh memangkas biaya perjalanan, hal itu bisa membuat pembimbingan staf baru lebih sulit."
+        },
+        {
+          "en": "Coastal tourism brings vital income to small islands. However, unmanaged growth can damage coral reefs.",
+          "arti": "Wisata pesisir membawa pemasukan penting bagi pulau-pulau kecil. Namun, pertumbuhan yang tidak terkelola dapat merusak terumbu karang."
+        },
+        {
+          "en": "Raka drafted a 45-word sentence in his practice essay, so he split it into two clearer points.",
+          "arti": "Raka menulis kalimat sepanjang 45 kata dalam esai latihannya, jadi dia memecahnya menjadi dua poin yang lebih jernih."
+        },
+        {
+          "en": "Short sentences still have a place in academic essays; they help highlight a key conclusion.",
+          "arti": "Kalimat pendek tetap punya tempat dalam esai akademik; kalimat itu membantu menyorot kesimpulan utama."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Electric cars produce zero exhaust, however, their batteries are costly to make.",
+          "right": "Electric cars produce zero exhaust; however, their batteries are costly to make.",
+          "note": "Gunakan titik koma (`;`) atau titik (`.`) sebelum `however` ketika menyambung dua klausa lengkap."
+        },
+        {
+          "wrong": "Housing prices have doubled, many young couples now rent outside the city.",
+          "right": "Housing prices have doubled, so many young couples now rent outside the city.",
+          "note": "Dua kalimat lengkap tidak boleh disambung koma saja (comma splice). Tambahkan konjungsi seperti `so`, atau pisah dengan titik."
+        },
+        {
+          "wrong": "Because many rural schools lack fast internet and updated computers.",
+          "right": "Many rural schools lack fast internet and updated computers.",
+          "note": "Klausa berawalan `Because` tidak boleh berdiri sendiri tanpa klausa utama (fragment)."
+        },
+        {
+          "wrong": "Although the campaign reached millions of viewers, but recycling rates barely rose.",
+          "right": "Although the campaign reached millions of viewers, recycling rates barely rose.",
+          "note": "Jangan gabungkan `Although` dan `but` dalam satu kalimat; bahasa Inggris cukup memakai salah satu."
+        }
+      ],
+      "links": [
+        "l5u12",
+        "l5u08",
+        "l4u11"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Pilih kalimat yang bebas dari comma splice dan kesalahan tanda baca.",
+          "options": [
+            "Online courses save travel time, however, they require strong self-discipline.",
+            "Online courses save travel time; however, they require strong self-discipline.",
+            "Although online courses save travel time, but they require strong self-discipline.",
+            "Online courses save travel time, they require strong self-discipline."
+          ],
+          "answer": 1,
+          "explain": "Titik koma sebelum `however,` memisahkan dua klausa lengkap dengan benar tanpa comma splice."
+        },
+        {
+          "type": "fill",
+          "q": "The city banned heavy lorries from the historic centre, ___ greatly reduced noise levels. (which/that)",
+          "answer": [
+            "which"
+          ],
+          "explain": "Non-defining relative clause yang merujuk pada seluruh klausa sebelumnya wajib memakai `, which`, bukan `that`."
+        },
+        {
+          "type": "order",
+          "words": [
+            "nevertheless,",
+            "unpopular;",
+            "rates.",
+            "accident",
+            "policy",
+            "lowered",
+            "was",
+            "The",
+            "it"
+          ],
+          "answer": "The policy was unpopular; nevertheless, it lowered accident rates.",
+          "explain": "Sama seperti `however`, kata `nevertheless` didahului titik koma dan diikuti koma saat menyambung dua klausa."
+        },
+        {
+          "type": "fix",
+          "q": "Tuition fees have risen sharply, therefore, more students are working part-time.",
+          "answer": [
+            "Tuition fees have risen sharply; therefore, more students are working part-time.",
+            "Tuition fees have risen sharply. Therefore, more students are working part-time."
+          ],
+          "explain": "`Therefore` adalah conjunctive adverb, jadi harus didahului titik koma atau titik, bukan koma."
+        },
+        {
+          "type": "transform",
+          "q": "The town built a new ring road. This eased congestion in the centre.",
+          "task": "Gabungkan menjadi satu kalimat memakai `, which...`",
+          "answer": [
+            "The town built a new ring road, which eased congestion in the centre."
+          ],
+          "explain": "Ganti `. This` menjadi `, which` untuk menyambungkan aksi dengan dampaknya dalam satu kalimat kompleks."
+        },
+        {
+          "type": "transform",
+          "q": "Remote work saves commuting time. Many employees still miss daily team chats.",
+          "task": "Gabungkan menjadi satu kalimat kontras dengan `Although` di awal",
+          "answer": [
+            "Although remote work saves commuting time, many employees still miss daily team chats."
+          ],
+          "explain": "Buka dengan `Although`, beri koma di tengah, dan jangan tambahkan `but` di klausa kedua."
+        },
+        {
+          "type": "transform",
+          "q": "Public libraries offer free internet, however, fewer teenagers visit them today.",
+          "task": "Perbaiki comma splice ini dengan titik koma (`;`) atau dua kalimat terpisah",
+          "answer": [
+            "Public libraries offer free internet; however, fewer teenagers visit them today.",
+            "Public libraries offer free internet. However, fewer teenagers visit them today."
+          ],
+          "explain": "Ganti koma sebelum `however` dengan titik koma atau titik agar batas kedua klausa utuh sah."
+        },
+        {
+          "type": "transform",
+          "q": "Many factories moved to cheaper regions, local tax revenue fell sharply, and several small shops closed down.",
+          "task": "Pecah menjadi 2 kalimat yang jernih dengan `As a result,` di awal kalimat kedua",
+          "answer": [
+            "Many factories moved to cheaper regions. As a result, local tax revenue fell sharply and several small shops closed down.",
+            "Many factories moved to cheaper regions. As a result, local tax revenue fell sharply, and several small shops closed down."
+          ],
+          "explain": "Memecah kalimat tiga klausa menjadi sebab (kalimat 1) dan akibat dengan `As a result,` (kalimat 2) membuat alur jauh lebih jernih."
+        },
+        {
+          "type": "build",
+          "q": "Biaya sewa naik tajam; namun, banyak anak muda tetap ingin tinggal di pusat kota.",
+          "hint": [
+            "rents have risen sharply",
+            "however",
+            "many young people",
+            "still want to live",
+            "in the city centre"
+          ],
+          "answer": [
+            "Rents have risen sharply; however, many young people still want to live in the city centre.",
+            "Rents have risen sharply. However, many young people still want to live in the city centre."
+          ],
+          "explain": "Perhatikan titik koma (atau titik) sebelum `however,` dan ejaan British `centre`."
+        },
+        {
+          "type": "build",
+          "q": "Pemerintah melarang kantong plastik sekali pakai, yang mengurangi sampah di pantai.",
+          "hint": [
+            "the government",
+            "banned",
+            "single-use plastic bags",
+            "which reduced",
+            "waste on beaches"
+          ],
+          "answer": [
+            "The government banned single-use plastic bags, which reduced waste on beaches.",
+            "The government banned single-use plastic bags, which reduced beach waste."
+          ],
+          "explain": "Gunakan `, which` untuk merujuk pada seluruh keputusan pelarangan tersebut sebagai penyebab berkurangnya sampah."
+        },
+        {
+          "type": "build",
+          "q": "Meskipun pelatihan vokasi semakin populer, sebagian orang tua masih lebih memilih gelar universitas.",
+          "hint": [
+            "although",
+            "vocational training",
+            "is becoming more popular",
+            "some parents",
+            "still prefer",
+            "a university degree"
+          ],
+          "answer": [
+            "Although vocational training is becoming more popular, some parents still prefer a university degree.",
+            "Although vocational training is becoming more popular, some parents still prefer university degrees."
+          ],
+          "explain": "Pakai `Although` di awal dan koma di tengah tanpa menambahkan `but`."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat (atau pasangan kalimat) bergaya IELTS: satu memakai `; however,`, satu menggabungkan dampak dengan `, which`, dan satu pasangan kalimat yang sengaja dipecah agar tegas.",
+          "count": 3,
+          "pattern": "Klausa 1; however, Klausa 2 / Klausa 1, which + V / Klausa 1. This + N + ...",
+          "checklist": [
+            "Tidak ada comma splice (dua kalimat utuh hanya dipisah koma).",
+            "Tidak ada `Although... but...` atau klausa fragment tanpa verb utama.",
+            "Ada perpaduan kalimat kompleks dan kalimat singkat yang jernih."
+          ],
+          "samples": [
+            {
+              "en": "Cycling lanes require upfront funding; however, they cut long-term healthcare costs.",
+              "arti": "Jalur sepeda membutuhkan dana di awal; namun, jalur tersebut memangkas biaya kesehatan jangka panjang."
+            },
+            {
+              "en": "The university extended library opening hours, which helped part-time students prepare for exams.",
+              "arti": "Universitas memperpanjang jam buka perpustakaan, yang membantu mahasiswa paruh waktu menyiapkan ujian."
+            },
+            {
+              "en": "Urban populations are ageing quickly. Cities must adapt their public transport now.",
+              "arti": "Populasi perkotaan menua dengan cepat. Kota-kota harus menyesuaikan transportasi umumnya sekarang."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

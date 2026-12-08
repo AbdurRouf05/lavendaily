@@ -1,0 +1,1416 @@
+{
+  "stage": "C",
+  "title": "Memperkaya kata kerja",
+  "subtitle": "Modal, pola kata kerja, passive voice, causative, dan phrasal verbs",
+  "cefr": "B1-B2",
+  "lessons": [
+    {
+      "id": "g17",
+      "title": "Modal: can/could/should/must/might",
+      "titleEn": "Modal verbs: ability, advice, obligation, and deduction",
+      "goal": "Bisa memilih modal yang tepat untuk kemampuan, saran, kewajiban, larangan, dan dugaan.",
+      "summary": "Modal verbs (can, could, should, must, might) memberi nuansa sikap pada kata kerja utama dan selalu diikuti kata kerja bentuk dasar (V1) tanpa to dan tanpa -s.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata seperti 'bisa', 'sebaiknya', 'harus', dan 'mungkin' berdiri fleksibel di depan kata kerja. Dalam bahasa Inggris, fungsi ini dipegang oleh **modal verbs**: `can`, `could`, `should`, `must`, `might`, `may`. Bedanya, modal punya aturan tata bahasa yang sangat ketat: bentuknya **tidak pernah berubah** untuk he/she/it (bukan `she cans` atau `he musts`), dan kata kerja setelahnya **wajib V1 murni tanpa to** (`She can swim`, bukan `She can to swim`).",
+        "Untuk **kemampuan dan permintaan sopan**, gunakan `can` (sekarang/santai) dan `could` (lampau atau permintaan lebih sopan). Contoh: `Raka can cook rendang`, `Could you send me the file?`. Untuk **saran**, gunakan `should` / `shouldn't` (`You should take a break`).",
+        "Jebakan terbesar bagi penutur Indonesia adalah beda antara **`mustn't`** dan **`don't have to`**. Keduanya sering diterjemahkan 'tidak harus', padahal artinya berlawanan jauh. `Mustn't` berarti **dilarang keras** (`You mustn't park here` = dilarang parkir di sini). `Don't have to` berarti **tidak wajib / bebas memilih** (`You don't have to wear a tie` = tidak perlu pakai dasi, tapi boleh kalau mau).",
+        "Modal juga sangat sering dipakai untuk **dugaan (deduction)** tentang keadaan sekarang. Jika kamu hampir 100% yakin benar, pakai `must` (`She must be tired after that flight`). Jika mungkin benar, pakai `might` / `may` / `could` (`He might be stuck in traffic`). Jika kamu yakin mustahil, pakai `can't`, bukan `mustn't` (`That can't be Budi; he's in Perth`).",
+        "Untuk membuat negatif, cukup tambahkan `not` langsung setelah modal (`cannot/can't`, `shouldn't`, `might not`). Untuk pertanyaan, pindahkan modal ke depan subjek (`Should we book early?`). Jangan pernah memakai `do/does/did` bersama modal (`Do you can...` salah total)."
+      ],
+      "formula": [
+        {
+          "label": "Positif",
+          "pattern": "S + modal + V1 + ...",
+          "example": "Lila should apply for that scholarship."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "S + modal + not + V1 + ...",
+          "example": "You mustn't share your password with anyone."
+        },
+        {
+          "label": "Tanya",
+          "pattern": "Modal + S + V1 + ...?",
+          "example": "Could you check my essay tonight?"
+        },
+        {
+          "label": "Dugaan sekarang",
+          "pattern": "S + must / might / can't + be / V1",
+          "example": "Dimas must be busy right now."
+        }
+      ],
+      "table": {
+        "head": [
+          "Modal",
+          "Fungsi utama",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "can / could",
+            "Kemampuan, izin, permintaan sopan",
+            "Could you speak a bit slower?"
+          ],
+          [
+            "should / shouldn't",
+            "Saran dan rekomendasi",
+            "You shouldn't skip breakfast."
+          ],
+          [
+            "must / have to",
+            "Kewajiban kuat",
+            "I have to renew my passport soon."
+          ],
+          [
+            "mustn't vs don't have to",
+            "Larangan vs tidak wajib",
+            "You don't have to pay today."
+          ],
+          [
+            "must / might / can't",
+            "Dugaan: yakin benar / mungkin / yakin salah",
+            "That can't be true."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka can speak three languages, including Javanese and English.",
+          "arti": "Raka bisa berbicara dalam tiga bahasa, termasuk bahasa Jawa dan Inggris."
+        },
+        {
+          "en": "Could you open the window? It's quite warm in here.",
+          "arti": "Bisakah kamu buka jendelanya? Agak gerah di sini."
+        },
+        {
+          "en": "You should practise speaking for twenty minutes every day.",
+          "arti": "Kamu sebaiknya berlatih berbicara selama dua puluh menit setiap hari."
+        },
+        {
+          "en": "Visitors mustn't take photos inside the gallery.",
+          "arti": "Pengunjung dilarang mengambil foto di dalam galeri."
+        },
+        {
+          "en": "We don't have to leave until eight, so take your time.",
+          "arti": "Kita tidak perlu berangkat sebelum jam delapan, jadi santai saja."
+        },
+        {
+          "en": "Sari isn't answering her phone; she might be in a meeting.",
+          "arti": "Sari tidak mengangkat teleponnya; dia mungkin sedang rapat."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She must to finish the report tonight.",
+          "right": "She must finish the report tonight.",
+          "note": "Setelah modal (can, could, should, must, might) langsung V1 tanpa to. Hanya have to yang memakai to."
+        },
+        {
+          "wrong": "You mustn't come if you're tired; it's optional.",
+          "right": "You don't have to come if you're tired; it's optional.",
+          "note": "Mustn't artinya dilarang. Untuk hal yang tidak wajib atau opsional, pakai don't have to."
+        },
+        {
+          "wrong": "Do you can help me with this form?",
+          "right": "Can you help me with this form?",
+          "note": "Modal sudah berfungsi sebagai auxiliary, jadi langsung pindah ke depan subjek tanpa do/does."
+        },
+        {
+          "wrong": "The lights are off, so they mustn't be at home.",
+          "right": "The lights are off, so they can't be at home.",
+          "note": "Untuk dugaan yang yakin tidak mungkin terjadi, pakai can't, bukan mustn't."
+        }
+      ],
+      "links": [
+        "l1u09",
+        "l2u05",
+        "l2u08",
+        "l2u09",
+        "l3u09",
+        "l4u08"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Attendance is completely optional. You ___ come to the workshop if you're busy.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "can't"
+          ],
+          "answer": 1,
+          "explain": "Optional berarti tidak wajib, jadi pakai don't have to. Mustn't berarti dilarang."
+        },
+        {
+          "type": "fill",
+          "q": "Lila has been working since six this morning. She ___ be exhausted. (dugaan yakin)",
+          "answer": [
+            "must"
+          ],
+          "explain": "Untuk dugaan yang hampir pasti benar berdasarkan bukti kuat, gunakan must."
+        },
+        {
+          "type": "order",
+          "words": [
+            "you",
+            "me",
+            "Could",
+            "station",
+            "the",
+            "nearest",
+            "tell",
+            "where",
+            "is?"
+          ],
+          "answer": "Could you tell me where the nearest station is?",
+          "explain": "Permintaan sopan dimulai dengan Could you + V1, dan klausa setelah where memakai urutan pernyataan (the nearest station is)."
+        },
+        {
+          "type": "fix",
+          "q": "Budi shoulds call his parents before he flies to Melbourne.",
+          "answer": [
+            "Budi should call his parents before he flies to Melbourne."
+          ],
+          "explain": "Modal tidak pernah mendapat akhiran -s meskipun subjeknya he/she/it."
+        },
+        {
+          "type": "transform",
+          "q": "She can drive a manual car.",
+          "task": "Jadikan kalimat tanya",
+          "answer": [
+            "Can she drive a manual car?"
+          ],
+          "explain": "Pindahkan modal can ke depan subjek she, tanpa do/does."
+        },
+        {
+          "type": "transform",
+          "q": "You must smoke in this building.",
+          "task": "Ubah menjadi larangan yang sopan dan tegas (negatif)",
+          "answer": [
+            "You mustn't smoke in this building.",
+            "You must not smoke in this building."
+          ],
+          "explain": "Larangan keras memakai mustn't atau must not + V1."
+        },
+        {
+          "type": "transform",
+          "q": "Perhaps Dimas is waiting outside.",
+          "task": "Tulis ulang memakai modal 'might'",
+          "answer": [
+            "Dimas might be waiting outside."
+          ],
+          "explain": "Perhaps + is waiting diganti menjadi might be waiting untuk menyatakan kemungkinan."
+        },
+        {
+          "type": "transform",
+          "q": "I'm sure that isn't Sari's coat because hers is green.",
+          "task": "Tulis ulang bagian pertama memakai 'can't'",
+          "answer": [
+            "That can't be Sari's coat because hers is green.",
+            "That cannot be Sari's coat because hers is green."
+          ],
+          "explain": "Dugaan yang yakin tidak mungkin memakai can't + be."
+        },
+        {
+          "type": "build",
+          "q": "Kamu sebaiknya tidak minum kopi terlalu malam.",
+          "hint": [
+            "you",
+            "shouldn't",
+            "drink",
+            "coffee",
+            "too late"
+          ],
+          "answer": [
+            "You shouldn't drink coffee too late.",
+            "You should not drink coffee too late.",
+            "You shouldn't drink coffee too late at night.",
+            "You should not drink coffee too late at night."
+          ],
+          "explain": "Saran negatif memakai shouldn't + V1 (drink)."
+        },
+        {
+          "type": "build",
+          "q": "Kita tidak harus memakai seragam pada hari Jumat.",
+          "hint": [
+            "we",
+            "don't have to",
+            "wear",
+            "a uniform",
+            "on Fridays"
+          ],
+          "answer": [
+            "We don't have to wear a uniform on Fridays.",
+            "We do not have to wear a uniform on Fridays.",
+            "We don't have to wear a uniform on Friday.",
+            "We do not have to wear a uniform on Friday.",
+            "We don't have to wear uniforms on Fridays.",
+            "We do not have to wear uniforms on Fridays."
+          ],
+          "explain": "Tidak wajib memakai don't have to + V1, bukan mustn't."
+        },
+        {
+          "type": "build",
+          "q": "Bisakah kamu mengirim dokumennya sebelum jam lima?",
+          "hint": [
+            "could",
+            "you",
+            "send",
+            "the document",
+            "before five"
+          ],
+          "answer": [
+            "Could you send the document before five?",
+            "Could you send the document before 5?",
+            "Could you send the document before five o'clock?",
+            "Could you send the document before 5 o'clock?"
+          ],
+          "explain": "Permintaan sopan memakai Could you + V1 (send)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang aturan atau saran di tempat kerja/belajarmu: satu memakai should, satu memakai mustn't, dan satu memakai don't have to.",
+          "count": 3,
+          "pattern": "S + should / mustn't / don't have to + V1 + ...",
+          "checklist": [
+            "Setelah modal langsung memakai V1 tanpa to (kecuali have to).",
+            "Mustn't dipakai untuk hal yang benar-benar dilarang, bukan sekadar tidak wajib.",
+            "Don't have to dipakai untuk hal yang opsional.",
+            "Tidak ada akhiran -s pada modal meskipun subjeknya he/she/it."
+          ],
+          "samples": [
+            {
+              "en": "We should back up our project files at the end of every week.",
+              "arti": "Kita sebaiknya mencadangkan berkas proyek di akhir setiap minggu."
+            },
+            {
+              "en": "Staff mustn't leave confidential documents on their desks.",
+              "arti": "Staf dilarang meninggalkan dokumen rahasia di atas meja mereka."
+            },
+            {
+              "en": "You don't have to come to the office on Wednesdays if you prefer working from home.",
+              "arti": "Kamu tidak wajib datang ke kantor hari Rabu jika lebih suka bekerja dari rumah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "title": "Pola kata kerja: verb + -ing vs verb + to",
+      "titleEn": "Verb patterns: gerund (-ing) vs to-infinitive",
+      "goal": "Bisa menggabungkan dua kata kerja berurutan dengan bentuk -ing atau to + V1 yang tepat.",
+      "summary": "Saat satu kata kerja diikuti kata kerja kedua, kata kerja pertama menentukan apakah kata kerja kedua berbentuk -ing (gerund) atau to + V1 (infinitive).",
+      "explain": [
+        "Dalam bahasa Indonesia, kita cukup menjejerkan dua kata kerja: 'Saya suka berenang', 'Dia memutuskan pindah', 'Saya menikmati belajar'. Tidak ada perubahan bentuk sama sekali. Dalam bahasa Inggris, jika dua kata kerja bertemu, kata kerja kedua **harus** berubah bentuk: memakai **`-ing` (gerund)** atau **`to + V1` (infinitive)**. Kata kerja pertamalah yang menentukan polanya.",
+        "Kelompok **verb + `-ing`** biasanya mencakup kata kerja yang membicarakan kesukaan, pengalaman yang sudah/sedang berjalan, atau berhenti/menghindari sesuatu: `enjoy`, `finish`, `avoid`, `mind`, `suggest`, `keep`, `practise`, `consider`. Contoh: `Lila enjoys cycling`, `Raka suggested meeting at seven`. Selain itu, setelah **preposisi** apa pun (`in`, `on`, `at`, `of`, `about`, `for`, `without`, `before`, `after`), kata kerja selalu berbentuk **`-ing`**: `I'm looking forward to seeing you` (di sini `to` adalah preposisi!).",
+        "Kelompok **verb + `to + V1`** biasanya mengarah ke tujuan, rencana, keputusan, atau niat di masa depan: `decide`, `want`, `hope`, `plan`, `promise`, `agree`, `refuse`, `manage`, `learn`, `offer`. Contoh: `We decided to move to Brisbane`, `He promised to call back`. Setelah kata sifat, kita juga umumnya memakai `to + V1`: `It's easy to forget`, `I'm happy to help`.",
+        "Beberapa kata kerja bisa memakai keduanya, tetapi **artinya berubah total**! Yang paling wajib dihafal untuk IELTS dan percakapan sehari-hari: `stop doing` (berhenti melakukan kebiasaan itu) vs `stop to do` (berhenti jalan/bekerja supaya bisa melakukan hal lain); `remember doing` (ingat kenangan masa lalu) vs `remember to do` (ingat untuk melakukan tugas); `try doing` (mencoba suatu cara/eksperimen) vs `try to do` (berusaha keras melakukan sesuatu yang sulit).",
+        "Jangan menghafal daftar panjang sekaligus. Fokuslah pada pola rasa: `-ing` terasa seperti aktivitas nyata atau hal yang sedang/sudah terjadi, sedangkan `to + V1` terasa seperti panah ke depan menuju tujuan atau tindakan berikutnya."
+      ],
+      "formula": [
+        {
+          "label": "Verb + -ing",
+          "pattern": "S + enjoy / finish / avoid / suggest / mind + V-ing",
+          "example": "Sari avoids drinking coffee after four."
+        },
+        {
+          "label": "Verb + to + V1",
+          "pattern": "S + decide / plan / hope / promise / manage + to + V1",
+          "example": "Dimas managed to pass the driving test."
+        },
+        {
+          "label": "Preposisi + -ing",
+          "pattern": "... + prep (of / at / about / without / look forward to) + V-ing",
+          "example": "Thank you for helping us move."
+        },
+        {
+          "label": "Verb + O + to + V1",
+          "pattern": "S + want / ask / tell / advise / encourage + O + to + V1",
+          "example": "My tutor advised me to read more articles."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kata kerja",
+          "Dengan -ing",
+          "Dengan to + V1"
+        ],
+        "rows": [
+          [
+            "stop",
+            "He stopped smoking. (berhenti merokok)",
+            "He stopped to smoke. (berhenti sebentar untuk merokok)"
+          ],
+          [
+            "remember",
+            "I remember locking the door. (ingat sudah mengunci)",
+            "Remember to lock the door. (jangan lupa mengunci)"
+          ],
+          [
+            "forget",
+            "I'll never forget meeting her. (tak lupa kenangan itu)",
+            "I forgot to bring my umbrella. (lupa membawa)"
+          ],
+          [
+            "try",
+            "Try restarting the router. (coba cara ini)",
+            "I tried to lift the box. (berusaha keras mengangkat)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka enjoys cooking Indonesian food for his flatmates in London.",
+          "arti": "Raka menikmati memasak makanan Indonesia untuk teman serumahnya di London."
+        },
+        {
+          "en": "We've decided to book the flights before the prices go up.",
+          "arti": "Kami sudah memutuskan untuk memesan tiket pesawat sebelum harganya naik."
+        },
+        {
+          "en": "Would you mind turning down the music a little?",
+          "arti": "Apakah kamu keberatan mengecilkan musiknya sedikit?"
+        },
+        {
+          "en": "Budi is looking forward to starting his new job next Monday.",
+          "arti": "Budi tidak sabar memulai pekerjaan barunya Senin depan."
+        },
+        {
+          "en": "Lila stopped to buy a bottle of water on her way to the gym.",
+          "arti": "Lila berhenti sebentar untuk membeli sebotol air dalam perjalanan ke gym."
+        },
+        {
+          "en": "I remember visiting Yogyakarta when I was seven.",
+          "arti": "Aku ingat pernah mengunjungi Yogyakarta waktu berumur tujuh tahun."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I enjoy to read novels on the train.",
+          "right": "I enjoy reading novels on the train.",
+          "note": "Enjoy selalu diikuti V-ing, tidak pernah to + V1."
+        },
+        {
+          "wrong": "She suggested to take the earlier bus.",
+          "right": "She suggested taking the earlier bus.",
+          "note": "Suggest diikuti V-ing (atau that + klausa), bukan to + V1."
+        },
+        {
+          "wrong": "I'm looking forward to hear from you.",
+          "right": "I'm looking forward to hearing from you.",
+          "note": "Di frasa look forward to, kata 'to' adalah preposisi, jadi wajib diikuti V-ing."
+        },
+        {
+          "wrong": "He left without say goodbye.",
+          "right": "He left without saying goodbye.",
+          "note": "Setelah preposisi (without, before, after, by, for), kata kerja harus berbentuk V-ing."
+        }
+      ],
+      "links": [
+        "l1u05",
+        "l3u07"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Sari suggested ___ a quiet cafe near the library.",
+          "options": [
+            "to try",
+            "trying",
+            "try"
+          ],
+          "answer": 1,
+          "explain": "Suggest selalu diikuti bentuk -ing (gerund): suggested trying."
+        },
+        {
+          "type": "fill",
+          "q": "Dimas promised ___ back before dinner. (come)",
+          "answer": [
+            "to come"
+          ],
+          "explain": "Promise diikuti to + V1 karena merujuk pada komitmen ke depan."
+        },
+        {
+          "type": "order",
+          "words": [
+            "mind",
+            "you",
+            "the",
+            "closing",
+            "Would",
+            "door?"
+          ],
+          "answer": "Would you mind closing the door?",
+          "explain": "Mind selalu diikuti V-ing: Would you mind + V-ing?"
+        },
+        {
+          "type": "fix",
+          "q": "We're really looking forward to meet your family in Bandung.",
+          "answer": [
+            "We're really looking forward to meeting your family in Bandung.",
+            "We are really looking forward to meeting your family in Bandung."
+          ],
+          "explain": "Look forward to diikuti V-ing karena to di sini berfungsi sebagai preposisi."
+        },
+        {
+          "type": "transform",
+          "q": "I don't want to drive in heavy rain. (pakai 'avoid')",
+          "task": "Ubah memakai 'I avoid...'",
+          "answer": [
+            "I avoid driving in heavy rain."
+          ],
+          "explain": "Avoid diikuti V-ing: avoid driving."
+        },
+        {
+          "type": "transform",
+          "q": "Raka no longer drinks fizzy drinks. (pakai 'stopped')",
+          "task": "Ubah memakai 'Raka stopped...'",
+          "answer": [
+            "Raka stopped drinking fizzy drinks."
+          ],
+          "explain": "Berhenti dari suatu kebiasaan memakai stop + V-ing."
+        },
+        {
+          "type": "transform",
+          "q": "Don't forget! Lock the back gate before bed. (pakai 'Remember')",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan 'Remember'",
+          "answer": [
+            "Remember to lock the back gate before bed."
+          ],
+          "explain": "Mengingatkan untuk melakukan tugas memakai remember + to + V1."
+        },
+        {
+          "type": "transform",
+          "q": "Lila finished her report, and then she went home. (pakai 'After')",
+          "task": "Gabungkan dimulai dengan 'After finishing...'",
+          "answer": [
+            "After finishing her report, Lila went home.",
+            "After finishing her report Lila went home."
+          ],
+          "explain": "Setelah preposisi after, kata kerja memakai V-ing: After finishing."
+        },
+        {
+          "type": "build",
+          "q": "Mereka memutuskan untuk tinggal di Melbourne selama dua tahun.",
+          "hint": [
+            "they",
+            "decided",
+            "stay",
+            "in Melbourne",
+            "for two years"
+          ],
+          "answer": [
+            "They decided to stay in Melbourne for two years.",
+            "They've decided to stay in Melbourne for two years.",
+            "They have decided to stay in Melbourne for two years."
+          ],
+          "explain": "Decide selalu diikuti to + V1: decided to stay."
+        },
+        {
+          "type": "build",
+          "q": "Terima kasih sudah membantu saya menyiapkan presentasi ini.",
+          "hint": [
+            "thank you",
+            "for",
+            "help",
+            "me",
+            "prepare",
+            "this presentation"
+          ],
+          "answer": [
+            "Thank you for helping me prepare this presentation.",
+            "Thank you for helping me to prepare this presentation.",
+            "Thanks for helping me prepare this presentation.",
+            "Thanks for helping me to prepare this presentation."
+          ],
+          "explain": "Setelah preposisi for, pakai V-ing (helping). Setelah help, boleh V1 langsung atau to + V1."
+        },
+        {
+          "type": "build",
+          "q": "Budi berhenti sebentar untuk membeli kopi sebelum rapat.",
+          "hint": [
+            "Budi",
+            "stopped",
+            "buy",
+            "a coffee",
+            "before the meeting"
+          ],
+          "answer": [
+            "Budi stopped to buy a coffee before the meeting.",
+            "Budi stopped to buy coffee before the meeting."
+          ],
+          "explain": "Berhenti dari aktivitas lain demi melakukan sesuatu memakai stop + to + V1."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang rencana dan kebiasaan belajarmu: satu memakai enjoy/avoid (+ -ing), satu memakai decide/plan (+ to V1), dan satu memakai look forward to (+ -ing).",
+          "count": 3,
+          "pattern": "S + V1 + V-ing / to + V1",
+          "checklist": [
+            "Setelah enjoy/avoid/suggest/finish memakai V-ing.",
+            "Setelah decide/plan/hope/want memakai to + V1.",
+            "Setelah look forward to memakai V-ing, bukan V1.",
+            "Kalimat terasa alami dan sesuai konteks hidupmu."
+          ],
+          "samples": [
+            {
+              "en": "I enjoy listening to British podcasts while commuting to work.",
+              "arti": "Aku menikmati mendengarkan podcast Inggris saat berangkat kerja."
+            },
+            {
+              "en": "We plan to take the IELTS test in October.",
+              "arti": "Kami berencana mengambil tes IELTS pada bulan Oktober."
+            },
+            {
+              "en": "I'm looking forward to speaking English more confidently with colleagues.",
+              "arti": "Aku menantikan bisa berbicara bahasa Inggris dengan lebih percaya diri bersama rekan kerja."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "title": "Passive voice",
+      "titleEn": "Passive voice: be + past participle",
+      "goal": "Bisa mengubah kalimat aktif menjadi pasif di berbagai tense dan tahu kapan bentuk pasif lebih alami dipakai.",
+      "summary": "Passive voice dibentuk dari to be (sesuai tense) + V3 (past participle), dipakai saat hasil atau penerima aksi lebih penting daripada pelakunya.",
+      "explain": [
+        "Dalam bahasa Indonesia, membuat kalimat pasif sangat ringkas: tinggal ganti awalan `me-` menjadi `di-` ('menulis' -> 'ditulis'). Dalam bahasa Inggris, tidak ada awalan seperti itu. Kalimat pasif **selalu** butuh dua bagian wajib: **`be` yang mengikuti tense** + **`V3` (past participle)**. Kalau salah satunya hilang, kalimatnya langsung salah.",
+        "Mengapa dan kapan kita memakai passive voice? Pertama, saat **pelakunya tidak diketahui atau tidak penting**: `My bike was stolen last night` (kita tidak tahu siapa pencurinya). Kedua, saat **proses atau hasilnya lebih penting daripada orangnya**, seperti di berita, prosedur kerja, dan IELTS Writing Task 1 (diagram proses): `The coffee beans are roasted at 200 degrees`. Ketiga, untuk menjaga alur topik tetap konsisten tanpa melompat-lompat subjek.",
+        "Kunci menguasai passive di semua tense sangat sederhana: **V3 tidak pernah berubah**; yang berubah hanya bentuk **`be`**-nya. Present simple memakai `am/is/are + V3`, past simple memakai `was/were + V3`, present continuous memakai `am/is/are being + V3`, present perfect memakai `has/have been + V3`, dan modal memakai `modal + be + V3`.",
+        "Kalau kamu perlu menyebut pelakunya, tambahkan **`by + pelaku`** di akhir: `This bridge was designed by an Indonesian architect`. Namun jangan menambahkan `by someone` atau `by people` yang tidak memberi informasi baru—justru itulah alasan kita memakai kalimat pasif.",
+        "Hati-hati dengan kata kerja yang tidak punya objek (intransitive verbs) seperti `happen`, `arrive`, `appear`, `die`, `exist`. Kata kerja ini **tidak bisa dipasifkan**. Bilang `The accident happened yesterday`, jangan pernah bilang `The accident was happened`."
+      ],
+      "formula": [
+        {
+          "label": "Present simple",
+          "pattern": "S + am/is/are + V3",
+          "example": "Tempeh is made from fermented soybeans."
+        },
+        {
+          "label": "Past simple",
+          "pattern": "S + was/were + V3",
+          "example": "The emails were sent yesterday afternoon."
+        },
+        {
+          "label": "Present perfect",
+          "pattern": "S + have/has + been + V3",
+          "example": "The visa application has been approved."
+        },
+        {
+          "label": "Modal passive",
+          "pattern": "S + modal + be + V3",
+          "example": "All forms must be submitted by Friday."
+        }
+      ],
+      "table": {
+        "head": [
+          "Tense",
+          "Aktif",
+          "Pasif (be + V3)"
+        ],
+        "rows": [
+          [
+            "Present simple",
+            "They grow tea in West Java.",
+            "Tea is grown in West Java."
+          ],
+          [
+            "Past simple",
+            "Someone repaired the lift.",
+            "The lift was repaired."
+          ],
+          [
+            "Present continuous",
+            "They are painting the flat.",
+            "The flat is being painted."
+          ],
+          [
+            "Present perfect",
+            "They have cancelled the flight.",
+            "The flight has been cancelled."
+          ],
+          [
+            "Modal (will / must)",
+            "They will announce the results.",
+            "The results will be announced."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "English is spoken in over fifty countries around the world.",
+          "arti": "Bahasa Inggris digunakan di lebih dari lima puluh negara di seluruh dunia."
+        },
+        {
+          "en": "The old train station in Bandung was built in the late nineteenth century.",
+          "arti": "Stasiun kereta lama di Bandung dibangun pada akhir abad kesembilan belas."
+        },
+        {
+          "en": "Our office is being renovated at the moment, so we're working remotely.",
+          "arti": "Kantor kami sedang direnovasi saat ini, jadi kami bekerja dari jarak jauh."
+        },
+        {
+          "en": "Raka's scholarship application has been accepted by the university.",
+          "arti": "Lamaran beasiswa Raka sudah diterima oleh universitas."
+        },
+        {
+          "en": "Passports must be checked before passengers board the plane.",
+          "arti": "Paspor harus diperiksa sebelum penumpang naik pesawat."
+        },
+        {
+          "en": "The parcel will be delivered to Lila's flat tomorrow morning.",
+          "arti": "Paketnya akan diantar ke apartemen Lila besok pagi."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "The report written by Dimas yesterday.",
+          "right": "The report was written by Dimas yesterday.",
+          "note": "Passive selalu butuh to be (was/were/is/are) sebelum V3. Tanpa to be, kalimat tidak punya kata kerja utama."
+        },
+        {
+          "wrong": "A serious accident was happened near the station.",
+          "right": "A serious accident happened near the station.",
+          "note": "Happen tidak punya objek, jadi tidak bisa dibuat pasif. Pakai bentuk aktif biasa."
+        },
+        {
+          "wrong": "The room is cleaning right now.",
+          "right": "The room is being cleaned right now.",
+          "note": "Present continuous passive memakai is/are + being + V3. 'The room is cleaning' artinya ruangan itu yang membersihkan."
+        },
+        {
+          "wrong": "The documents must submitted before noon.",
+          "right": "The documents must be submitted before noon.",
+          "note": "Setelah modal dalam kalimat pasif, jangan lupa menyisipkan be sebelum V3: modal + be + V3."
+        }
+      ],
+      "links": [
+        "l3u05",
+        "l4u05"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The new metro line ___ at the moment and will open next year.",
+          "options": [
+            "is building",
+            "is being built",
+            "has built"
+          ],
+          "answer": 1,
+          "explain": "Sedang dibangun (present continuous passive) memakai is being + V3 (built)."
+        },
+        {
+          "type": "fill",
+          "q": "All the invitations ___ sent out last week. (be)",
+          "answer": [
+            "were"
+          ],
+          "explain": "Invitations jamak dan waktunya last week (past simple), jadi were sent."
+        },
+        {
+          "type": "order",
+          "words": [
+            "been",
+            "cancelled",
+            "has",
+            "because",
+            "flight",
+            "The",
+            "of",
+            "fog."
+          ],
+          "answer": "The flight has been cancelled because of fog.",
+          "explain": "Present perfect passive: The flight + has been + V3 (cancelled)."
+        },
+        {
+          "type": "fix",
+          "q": "This dish is make with coconut milk and lemongrass.",
+          "answer": [
+            "This dish is made with coconut milk and lemongrass."
+          ],
+          "explain": "Passive memakai V3 (made), bukan V1 (make)."
+        },
+        {
+          "type": "transform",
+          "q": "Someone cleans the office every evening.",
+          "task": "Ubah menjadi kalimat pasif (tanpa 'by someone')",
+          "answer": [
+            "The office is cleaned every evening."
+          ],
+          "explain": "Present simple passive: The office + is + cleaned. Pelaku 'someone' dibuang."
+        },
+        {
+          "type": "transform",
+          "q": "The manager approved Budi's leave request yesterday.",
+          "task": "Ubah menjadi kalimat pasif dimulai dengan 'Budi's leave request'",
+          "answer": [
+            "Budi's leave request was approved by the manager yesterday.",
+            "Budi's leave request was approved yesterday by the manager.",
+            "Budi's leave request was approved yesterday."
+          ],
+          "explain": "Past simple passive: was approved. Boleh menyertakan by the manager atau tidak."
+        },
+        {
+          "type": "transform",
+          "q": "They haven't fixed the air conditioner yet.",
+          "task": "Ubah menjadi kalimat pasif dimulai dengan 'The air conditioner'",
+          "answer": [
+            "The air conditioner hasn't been fixed yet.",
+            "The air conditioner has not been fixed yet."
+          ],
+          "explain": "Present perfect passive negatif: hasn't been + V3 (fixed)."
+        },
+        {
+          "type": "transform",
+          "q": "Students must return library books within two weeks.",
+          "task": "Ubah menjadi kalimat pasif dimulai dengan 'Library books'",
+          "answer": [
+            "Library books must be returned within two weeks.",
+            "Library books must be returned within two weeks by students.",
+            "Library books must be returned by students within two weeks."
+          ],
+          "explain": "Modal passive: must be + V3 (returned)."
+        },
+        {
+          "type": "build",
+          "q": "Biji kopi ini dipanen dengan tangan di Sumatra.",
+          "hint": [
+            "these coffee beans",
+            "harvest",
+            "by hand",
+            "in Sumatra"
+          ],
+          "answer": [
+            "These coffee beans are harvested by hand in Sumatra.",
+            "These coffee beans are harvested in Sumatra by hand."
+          ],
+          "explain": "Fakta umum berbentuk jamak (coffee beans): present simple passive are harvested."
+        },
+        {
+          "type": "build",
+          "q": "Apakah emailnya sudah dikirim ke klien?",
+          "hint": [
+            "has",
+            "the email",
+            "send",
+            "to the client",
+            "yet"
+          ],
+          "answer": [
+            "Has the email been sent to the client yet?",
+            "Has the email been sent to the client?"
+          ],
+          "explain": "Pertanyaan present perfect passive: Has + subjek + been + V3 (sent)?"
+        },
+        {
+          "type": "build",
+          "q": "Jembatan itu sedang diperbaiki minggu ini.",
+          "hint": [
+            "the bridge",
+            "repair",
+            "this week"
+          ],
+          "answer": [
+            "The bridge is being repaired this week."
+          ],
+          "explain": "Sedang berlangsung minggu ini memakai present continuous passive: is being repaired."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat pasif yang menjelaskan proses membuat makanan/minuman favoritmu atau prosedur di tempat kerjamu (misalnya kopi, teh, atau pengajuan cuti).",
+          "count": 3,
+          "pattern": "S + is/are (or must be / has been) + V3 + ...",
+          "checklist": [
+            "Setiap kalimat punya to be yang sesuai subjek dan tense.",
+            "Kata kerja utama selalu dalam bentuk V3 (past participle).",
+            "Pelaku yang tidak penting (someone/people) tidak perlu ditulis.",
+            "Tidak mempasifkan kata kerja intransitif seperti happen atau arrive."
+          ],
+          "samples": [
+            {
+              "en": "First, the spices are ground into a smooth paste.",
+              "arti": "Pertama, rempah-rempah dihaluskan menjadi pasta yang lembut."
+            },
+            {
+              "en": "Then the beef is cooked slowly in coconut milk for several hours.",
+              "arti": "Lalu daging sapi dimasak perlahan dalam santan selama beberapa jam."
+            },
+            {
+              "en": "Finally, the dish is served warm with steamed rice.",
+              "arti": "Akhirnya, hidangan disajikan hangat bersama nasi putih."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "title": "Have/get something done",
+      "titleEn": "Causative: have / get something done",
+      "goal": "Bisa menyatakan layanan yang dilakukan orang lain untuk kita serta kejadian tidak menyenangkan yang menimpa kita.",
+      "summary": "Pola have/get + objek + V3 dipakai ketika kita membayar atau meminta orang lain melakukan sesuatu untuk kita, seperti potong rambut atau servis motor.",
+      "explain": [
+        "Dalam bahasa Indonesia, kita sering bilang 'Aku mau potong rambut besok' atau 'Dia habis servis mobil'. Padahal kita tidak memotong rambut sendiri atau membongkar mesin sendiri—ada tukang cukur atau montir yang mengerjakannya. Kalau kalimat itu diterjemahkan mentah menjadi `I cut my hair tomorrow`, penutur asli akan mengira kamu memegang gunting dan memotong rambutmu sendiri!",
+        "Untuk membedakan pekerjaan yang dilakukan sendiri dengan jasa orang lain, bahasa Inggris memakai pola **causative**: **`have / get + objek (benda) + V3`**. Contoh: `I had my hair cut` (aku potong rambut di salon/tukang cukur), `Raka is getting his bike repaired` (Raka sedang menyervis sepedanya di bengkel). Perhatikan urutannya: **benda/objek ditaruh di tengah**, lalu **V3 di belakang**.",
+        "Apa beda **`have`** dan **`get`**? Keduanya sama-sama benar dan artinya hampir identik. `Have` sedikit lebih netral dan cocok untuk tulisan formal atau IELTS (`We had the roof inspected`). `Get` terasa lebih santai dan sangat sering dipakai dalam percakapan sehari-hari (`I need to get my passport photo taken`).",
+        "Yang berubah mengikuti tense hanyalah kata kerja **`have` atau `get`**-nya; V3 di belakang tetap diam. Contoh: present simple (`I have my eyes tested every year`), past simple (`Lila had her laptop fixed`), present continuous (`They're having the kitchen painted`), modal/infinitive (`You should get that tooth checked`).",
+        "Selain untuk jasa, `have + objek + V3` juga dipakai untuk **kejadian tidak menyenangkan** yang menimpa seseorang di luar keinginannya: `Dimas had his phone stolen on the bus` (ponsel Dimas dicuri di bus), `Sari had her visa refused` (visa Sari ditolak). Dalam arti kedua ini, `have` jauh lebih umum daripada `get`."
+      ],
+      "formula": [
+        {
+          "label": "Present / rutin",
+          "pattern": "S + have/has (or get/gets) + objek + V3",
+          "example": "I have my eyes tested once a year."
+        },
+        {
+          "label": "Past simple",
+          "pattern": "S + had (or got) + objek + V3",
+          "example": "Lila had her hair cut yesterday."
+        },
+        {
+          "label": "Continuous / rencana",
+          "pattern": "S + am/is/are having (or getting) + objek + V3",
+          "example": "We're having the flat painted next week."
+        },
+        {
+          "label": "Modal / need to",
+          "pattern": "S + should / need to + have/get + objek + V3",
+          "example": "You should get your brakes checked."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kerjakan sendiri",
+          "Pakai jasa orang lain (have/get + O + V3)",
+          "Arti"
+        ],
+        "rows": [
+          [
+            "I cut my hair.",
+            "I had my hair cut.",
+            "Aku potong rambut (di salon/barber)."
+          ],
+          [
+            "Raka repaired his watch.",
+            "Raka got his watch repaired.",
+            "Raka menyervis jam tangannya (ke tukang jam)."
+          ],
+          [
+            "We're painting the living room.",
+            "We're having the living room painted.",
+            "Kami sedang mengecatkan ruang tamu (pakai tukang)."
+          ],
+          [
+            "Someone stole his wallet.",
+            "He had his wallet stolen.",
+            "Dompetnya dicuri orang."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'm going to have my hair trimmed before the wedding.",
+          "arti": "Aku mau merapikan rambut (di salon) sebelum acara pernikahan."
+        },
+        {
+          "en": "Raka got his laptop screen replaced at a shop in central Melbourne.",
+          "arti": "Raka mengganti layar laptopnya di sebuah toko di pusat kota Melbourne."
+        },
+        {
+          "en": "We usually have our groceries delivered on Sunday mornings.",
+          "arti": "Kami biasanya memesan belanjaan untuk diantar pada Minggu pagi."
+        },
+        {
+          "en": "Lila needs to get her documents translated into English for the visa.",
+          "arti": "Lila perlu menerjemahkan dokumen-dokumennya ke bahasa Inggris untuk visa."
+        },
+        {
+          "en": "Did you have your suit dry-cleaned for the interview?",
+          "arti": "Apakah kamu sudah mencucikan jasmu (dry-clean) untuk wawancara?"
+        },
+        {
+          "en": "Budi had his bicycle stolen outside the train station last month.",
+          "arti": "Sepeda Budi dicuri di luar stasiun kereta bulan lalu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I went to the barber to cut my hair.",
+          "right": "I went to the barber to have my hair cut.",
+          "note": "'To cut my hair' terdengar seperti kamu sendiri yang memotongnya. Pakai have/get my hair cut."
+        },
+        {
+          "wrong": "She had repaired her car yesterday.",
+          "right": "She had her car repaired yesterday.",
+          "note": "Urutannya harus have + objek (her car) + V3 (repaired). 'She had repaired' adalah past perfect yang berarti dia memperbaiki sendiri."
+        },
+        {
+          "wrong": "I need to get my phone fix.",
+          "right": "I need to get my phone fixed.",
+          "note": "Kata kerja di akhir pola causative selalu berbentuk V3 (fixed), bukan V1."
+        },
+        {
+          "wrong": "He had stolen his wallet on the train.",
+          "right": "He had his wallet stolen on the train.",
+          "note": "Objek (his wallet) wajib di tengah sebelum V3. 'He had stolen his wallet' malah berarti dia mencuri dompetnya sendiri."
+        }
+      ],
+      "links": [
+        "l4u05"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The air conditioner isn't cooling properly, so we need to ___ tomorrow.",
+          "options": [
+            "have checked it",
+            "have it checked",
+            "have it checking"
+          ],
+          "answer": 1,
+          "explain": "Pola causative yang benar adalah have + objek (it) + V3 (checked)."
+        },
+        {
+          "type": "fill",
+          "q": "Sari got her wedding dress ___ by a local tailor in Bandung. (make)",
+          "answer": [
+            "made"
+          ],
+          "explain": "Setelah get + objek (her wedding dress), pakai V3 dari make, yaitu made."
+        },
+        {
+          "type": "order",
+          "words": [
+            "eyes",
+            "should",
+            "tested",
+            "You",
+            "get",
+            "soon.",
+            "your"
+          ],
+          "answer": "You should get your eyes tested soon.",
+          "explain": "Modal should + get + objek (your eyes) + V3 (tested)."
+        },
+        {
+          "type": "fix",
+          "q": "Raka had fixed his car at the garage last Friday.",
+          "answer": [
+            "Raka had his car fixed at the garage last Friday.",
+            "Raka got his car fixed at the garage last Friday."
+          ],
+          "explain": "Objek (his car) harus diletakkan di antara had/got dan V3 (fixed)."
+        },
+        {
+          "type": "transform",
+          "q": "A photographer took our family photo last weekend.",
+          "task": "Ubah memakai 'We had...'",
+          "answer": [
+            "We had our family photo taken last weekend."
+          ],
+          "explain": "Past simple causative: We had + our family photo + taken."
+        },
+        {
+          "type": "transform",
+          "q": "A mechanic is servicing Dimas's motorbike right now.",
+          "task": "Ubah memakai 'Dimas is having...' atau 'Dimas is getting...'",
+          "answer": [
+            "Dimas is having his motorbike serviced right now.",
+            "Dimas is getting his motorbike serviced right now.",
+            "Dimas's having his motorbike serviced right now.",
+            "Dimas's getting his motorbike serviced right now."
+          ],
+          "explain": "Present continuous causative: is having/getting + his motorbike + serviced."
+        },
+        {
+          "type": "transform",
+          "q": "Someone broke into Lila's flat and stole her passport.",
+          "task": "Ringkas bagian kedua memakai 'Lila had...'",
+          "answer": [
+            "Lila had her passport stolen."
+          ],
+          "explain": "Kejadian buruk yang menimpa seseorang: Lila had + her passport + stolen."
+        },
+        {
+          "type": "transform",
+          "q": "An optician checks my glasses every year.",
+          "task": "Ubah memakai 'I have...' atau 'I get...'",
+          "answer": [
+            "I have my glasses checked every year.",
+            "I get my glasses checked every year."
+          ],
+          "explain": "Kebiasaan rutin memakai present simple causative: I have/get + my glasses + checked."
+        },
+        {
+          "type": "build",
+          "q": "Aku mau potong rambut besok sore.",
+          "hint": [
+            "I'm going to",
+            "have",
+            "my hair",
+            "cut",
+            "tomorrow afternoon"
+          ],
+          "answer": [
+            "I'm going to have my hair cut tomorrow afternoon.",
+            "I am going to have my hair cut tomorrow afternoon.",
+            "I'm going to get my hair cut tomorrow afternoon.",
+            "I am going to get my hair cut tomorrow afternoon."
+          ],
+          "explain": "Rencana memakai jasa tukang cukur: going to have/get + my hair + cut."
+        },
+        {
+          "type": "build",
+          "q": "Di mana kamu menerjemahkan sertifikatmu?",
+          "hint": [
+            "where",
+            "did",
+            "you",
+            "get",
+            "your certificate",
+            "translated"
+          ],
+          "answer": [
+            "Where did you get your certificate translated?",
+            "Where did you have your certificate translated?"
+          ],
+          "explain": "Pertanyaan past simple memakai did + S + have/get + objek + V3."
+        },
+        {
+          "type": "build",
+          "q": "Kami sedang memasangkan AC baru di kamar tidur.",
+          "hint": [
+            "we're",
+            "having",
+            "a new air conditioner",
+            "installed",
+            "in the bedroom"
+          ],
+          "answer": [
+            "We're having a new air conditioner installed in the bedroom.",
+            "We are having a new air conditioner installed in the bedroom.",
+            "We're getting a new air conditioner installed in the bedroom.",
+            "We are getting a new air conditioner installed in the bedroom."
+          ],
+          "explain": "Present continuous causative: We're having/getting + a new air conditioner + installed."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang jasa yang pernah kamu pakai, rutin kamu pakai, atau perlu kamu pakai segera (misalnya potong rambut, periksa gigi, servis laptop, kirim paket).",
+          "count": 3,
+          "pattern": "S + have/get (sesuai tense) + objek + V3",
+          "checklist": [
+            "Objek (benda) selalu diletakkan di antara have/get dan V3.",
+            "Kata kerja terakhir berbentuk V3 (cut, checked, repaired, cleaned, dll.).",
+            "Tense pada have/get sesuai keterangan waktunya."
+          ],
+          "samples": [
+            {
+              "en": "I had my teeth cleaned at the dentist last month.",
+              "arti": "Aku membersihkan karang gigi di dokter gigi bulan lalu."
+            },
+            {
+              "en": "We usually get our laundry done once a week when we're busy.",
+              "arti": "Kami biasanya memakai jasa laundry seminggu sekali saat sedang sibuk."
+            },
+            {
+              "en": "I need to get my passport photo taken before I apply for the visa.",
+              "arti": "Aku perlu mengambil foto paspor sebelum mengajukan visa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "title": "Phrasal verbs yang paling sering dipakai",
+      "titleEn": "Everyday phrasal verbs: separable vs inseparable",
+      "goal": "Bisa memakai phrasal verbs sehari-hari dengan makna yang tepat dan meletakkan objek (terutama kata ganti) di posisi yang benar.",
+      "summary": "Phrasal verb adalah gabungan kata kerja + partikel yang membentuk arti baru, dan terbagi menjadi yang bisa dipisah (separable) dan yang tidak bisa dipisah (inseparable).",
+      "explain": [
+        "Penutur asli bahasa Inggris jarang bilang `postpone the meeting` atau `extinguish the light` dalam obrolan santai; mereka bilang `put off the meeting` dan `turn off the light`. Gabungan **kata kerja + partikel** (seperti `up`, `off`, `out`, `on`, `over`, `after`) ini disebut **phrasal verb**. Artinya sering tidak bisa ditebak kata per kata—`give up` bukan 'memberi ke atas', melainkan 'menyerah'.",
+        "Dalam tata bahasa, hal terpenting dari phrasal verb adalah posisi objeknya. Ada dua kelompok besar: **separable** (bisa dipisah) dan **inseparable** (tidak bisa dipisah). Pada phrasal verb yang **separable** seperti `turn off`, `pick up`, `fill in`, `put off`, `work out`, objek berupa kata benda boleh di tengah atau di belakang: `Turn off the light` = `Turn the light off`.",
+        "Namun ada satu aturan emas yang sering dilanggar: jika objeknya berupa **kata ganti (pronoun)** seperti `it`, `him`, `her`, `them`, pada phrasal verb separable kata ganti itu **WAJIB di tengah**, di antara kata kerja dan partikel! Jadi `Turn it off` benar, sedangkan `Turn off it` **salah**. Begitu juga `Pick me up at seven`, bukan `Pick up me`.",
+        "Sebaliknya, pada phrasal verb **inseparable** seperti `look after` (merawat), `look for` (mencari), `get over` (pulih dari), `run into` (bertemu tak sengaja), dan phrasal verb **tiga kata** seperti `look forward to`, `run out of`, `get on with`, `put up with`, objek **selalu di belakang** meskipun berupa kata ganti: `I'll look after him`, `We've run out of milk`.",
+        "Untuk IELTS, phrasal verbs sangat bagus untuk **Speaking** (terdengar natural dan idiomatis untuk band 7+). Untuk **Writing akademik**, pilih yang netral seperti `carry out` (melaksanakan), `point out` (menunjukkan), `set up` (mendirikan), atau gunakan padanan satu kata yang lebih formal."
+      ],
+      "formula": [
+        {
+          "label": "Separable + benda",
+          "pattern": "V + partikel + benda  ATAU  V + benda + partikel",
+          "example": "Please fill in this form. / Please fill this form in."
+        },
+        {
+          "label": "Separable + pronoun",
+          "pattern": "V + pronoun (it/him/her/them) + partikel (WAJIB di tengah)",
+          "example": "Please fill it in before Friday."
+        },
+        {
+          "label": "Inseparable",
+          "pattern": "V + partikel + benda / pronoun (selalu di belakang)",
+          "example": "Lila is looking after her nephew today."
+        },
+        {
+          "label": "Tiga kata (inseparable)",
+          "pattern": "V + adv + prep + objek",
+          "example": "We've run out of coffee beans."
+        }
+      ],
+      "table": {
+        "head": [
+          "Phrasal verb",
+          "Jenis",
+          "Arti & Contoh"
+        ],
+        "rows": [
+          [
+            "turn off / turn on",
+            "Separable",
+            "mematikan / menyalakan — Turn it off, please."
+          ],
+          [
+            "pick up",
+            "Separable",
+            "menjemput / mengambil — I'll pick you up at six."
+          ],
+          [
+            "put off",
+            "Separable",
+            "menunda — Don't put it off until tomorrow."
+          ],
+          [
+            "find out / work out",
+            "Separable",
+            "mencari tahu / memecahkan — We'll work it out."
+          ],
+          [
+            "look after / look for",
+            "Inseparable",
+            "merawat / mencari — She's looking after him."
+          ],
+          [
+            "run out of / get on with",
+            "3 kata (Inseparable)",
+            "kehabisan / akur dengan — We ran out of rice."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Could you pick me up from the airport on Sunday evening?",
+          "arti": "Bisakah kamu menjemputku dari bandara pada Minggu malam?"
+        },
+        {
+          "en": "They had to put off the outdoor event because of the heavy rain.",
+          "arti": "Mereka terpaksa menunda acara luar ruangan itu karena hujan deras."
+        },
+        {
+          "en": "Sari is looking after her neighbour's cat while they're in Bali.",
+          "arti": "Sari sedang merawat kucing tetangganya selama mereka di Bali."
+        },
+        {
+          "en": "We've run out of milk, so I'll pop down to the corner shop.",
+          "arti": "Kita kehabisan susu, jadi aku mampir sebentar ke toko di sudut jalan."
+        },
+        {
+          "en": "Raka gets on really well with his new colleagues in Sydney.",
+          "arti": "Raka sangat akur dengan rekan-rekan kerja barunya di Sydney."
+        },
+        {
+          "en": "Don't give up on your IELTS target; your writing is improving every week.",
+          "arti": "Jangan menyerah pada target IELTS-mu; tulisanmu membaik setiap minggu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Here is the form. Please fill in it.",
+          "right": "Here is the form. Please fill it in.",
+          "note": "Fill in bersifat separable. Jika objeknya kata ganti (it/them), wajib diletakkan di tengah."
+        },
+        {
+          "wrong": "Can you pick up me at the station?",
+          "right": "Can you pick me up at the station?",
+          "note": "Pronoun me harus di antara pick dan up: pick me up."
+        },
+        {
+          "wrong": "I'm looking my keys for everywhere.",
+          "right": "I'm looking for my keys everywhere.",
+          "note": "Look for tidak bisa dipisah (inseparable). Objek selalu datang setelah for."
+        },
+        {
+          "wrong": "We ran out sugar this morning.",
+          "right": "We ran out of sugar this morning.",
+          "note": "Saat ada objek setelah run out, jangan hilangkan of: run out of + benda."
+        }
+      ],
+      "links": [
+        "l3u11"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The TV is too loud. Could you ___?",
+          "options": [
+            "turn down it",
+            "turn it down",
+            "it turn down"
+          ],
+          "answer": 1,
+          "explain": "Turn down bersifat separable; karena objeknya pronoun (it), wajib di tengah: turn it down."
+        },
+        {
+          "type": "fill",
+          "q": "We've run out ___ coffee, so we need to buy some today.",
+          "answer": [
+            "of"
+          ],
+          "explain": "Phrasal verb tiga kata: run out of + benda."
+        },
+        {
+          "type": "order",
+          "words": [
+            "up",
+            "at",
+            "I'll",
+            "you",
+            "seven.",
+            "pick"
+          ],
+          "answer": "I'll pick you up at seven.",
+          "explain": "Pronoun you berada di antara pick dan up: pick you up."
+        },
+        {
+          "type": "fix",
+          "q": "The shoes were uncomfortable, so Lila took off them.",
+          "answer": [
+            "The shoes were uncomfortable, so Lila took them off."
+          ],
+          "explain": "Take off bersifat separable, jadi pronoun them wajib di tengah: took them off."
+        },
+        {
+          "type": "transform",
+          "q": "Please turn off the lights before you leave.",
+          "task": "Ganti 'the lights' menjadi kata ganti 'them'",
+          "answer": [
+            "Please turn them off before you leave."
+          ],
+          "explain": "Pronoun them wajib berada di antara turn dan off."
+        },
+        {
+          "type": "transform",
+          "q": "They postponed the meeting until next Tuesday.",
+          "task": "Ganti 'postponed' memakai phrasal verb 'put off'",
+          "answer": [
+            "They put off the meeting until next Tuesday.",
+            "They put the meeting off until next Tuesday."
+          ],
+          "explain": "Put off (bentuk lampau juga put) bisa dipisah atau tidak karena objeknya kata benda (the meeting)."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas is taking care of his younger brother tonight.",
+          "task": "Ganti 'taking care of' memakai phrasal verb 'look after'",
+          "answer": [
+            "Dimas is looking after his younger brother tonight."
+          ],
+          "explain": "Look after bersifat inseparable dan memakai bentuk -ing mengikuti is: is looking after."
+        },
+        {
+          "type": "transform",
+          "q": "I'll find out the answer and text you later.",
+          "task": "Ganti 'the answer' menjadi 'it'",
+          "answer": [
+            "I'll find it out and text you later.",
+            "I will find it out and text you later."
+          ],
+          "explain": "Find out bersifat separable, jadi pronoun it diletakkan di tengah: find it out."
+        },
+        {
+          "type": "build",
+          "q": "Tolong isi formulir ini dan kembalikan padaku.",
+          "hint": [
+            "please",
+            "fill in",
+            "this form",
+            "and",
+            "give",
+            "it",
+            "back to me"
+          ],
+          "answer": [
+            "Please fill in this form and give it back to me.",
+            "Please fill this form in and give it back to me.",
+            "Please fill out this form and give it back to me.",
+            "Please fill this form out and give it back to me."
+          ],
+          "explain": "Fill in/out dengan benda boleh dipisah atau tidak; give back dengan pronoun it wajib dipisah (give it back)."
+        },
+        {
+          "type": "build",
+          "q": "Aku sangat akur dengan teman-teman sekamarku.",
+          "hint": [
+            "I",
+            "get on",
+            "really well",
+            "with",
+            "my flatmates"
+          ],
+          "answer": [
+            "I get on really well with my flatmates.",
+            "I get along really well with my flatmates.",
+            "I get on very well with my flatmates.",
+            "I get along very well with my flatmates."
+          ],
+          "explain": "Get on with (British) atau get along with berarti akur/cocok dengan seseorang."
+        },
+        {
+          "type": "build",
+          "q": "Jangan tunda sampai menit terakhir.",
+          "hint": [
+            "don't",
+            "put",
+            "it",
+            "off",
+            "until the last minute"
+          ],
+          "answer": [
+            "Don't put it off until the last minute.",
+            "Do not put it off until the last minute.",
+            "Don't put it off till the last minute.",
+            "Do not put it off till the last minute."
+          ],
+          "explain": "Put off + pronoun it wajib dipisah: put it off."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang keseharianmu memakai phrasal verbs (minimal satu separable dengan kata ganti it/them di tengah, dan satu inseparable seperti look after, look for, atau run out of).",
+          "count": 3,
+          "pattern": "S + V + pronoun + partikel  /  S + V + partikel + objek",
+          "checklist": [
+            "Kata ganti (it/him/her/them) diletakkan di tengah pada phrasal verb separable.",
+            "Phrasal verb inseparable (look after, look for, run out of) tidak dipisah.",
+            "Tense kata kerjanya sesuai dengan konteks kalimat."
+          ],
+          "samples": [
+            {
+              "en": "I always turn my phone off or put it on silent before going to sleep.",
+              "arti": "Aku selalu mematikan ponselku atau menyetelnya ke mode senyap sebelum tidur."
+            },
+            {
+              "en": "Whenever I run out of ideas for an essay, I go for a short walk.",
+              "arti": "Setiap kali aku kehabisan ide untuk esai, aku berjalan kaki sebentar."
+            },
+            {
+              "en": "Lila picks me up from the station whenever it rains heavily.",
+              "arti": "Lila menjemputku dari stasiun setiap kali hujan deras."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

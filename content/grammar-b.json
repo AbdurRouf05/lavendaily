@@ -1,0 +1,2508 @@
+{
+  "stage": "B",
+  "title": "Peta waktu",
+  "subtitle": "Sistem tenses: garis waktu, present, past, perfect, dan masa depan",
+  "cefr": "A1-A2",
+  "lessons": [
+    {
+      "id": "g08",
+      "title": "Garis waktu: semua tense dalam satu gambar",
+      "titleEn": "The English tense map",
+      "goal": "Memahami peta besar sistem tense bahasa Inggris (waktu x aspek) agar tidak menghafal 12 rumus secara terpisah.",
+      "summary": "Tense dalam bahasa Inggris bukan 12 aturan acak, melainkan gabungan 3 waktu (past, present, future) dan 4 aspek (simple, continuous, perfect, perfect continuous).",
+      "explain": [
+        "Di bahasa Indonesia, kata kerja tidak pernah berubah bentuk. Kata **makan** tetap **makan** untuk kemarin, sekarang, sudah, maupun besok; kita cukup menambah kata bantu seperti *kemarin*, *sedang*, *sudah*, atau *akan*. Di bahasa Inggris, penanda waktu itu tertanam langsung di **bentuk kata kerja** dan **auxiliary** (do, be, have, will).",
+        "Banyak pelajar merasa kewalahan karena melihat daftar 12 tense lalu mencoba menghafalnya satu per satu. Padahal sistemnya sangat teratur: ada **3 garis waktu** (masa lalu, sekarang, masa depan) dan **4 sudut pandang atau aspek** yang menunjukkan bagaimana kita melihat kejadian tersebut.",
+        "Empat aspek itu adalah: **Simple** (fakta, kebiasaan, atau kejadian utuh yang selesai), **Continuous** (sedang berlangsung di titik waktu tertentu, memakai `be + V-ing`), **Perfect** (penghubung ke titik waktu sesudahnya, memakai `have + V3`), dan **Perfect continuous** (durasi aktivitas yang terus berjalan sampai titik tertentu, memakai `have been + V-ing`).",
+        "Perhatikan polanya: begitu kamu melihat `be + V-ing`, artinya pasti sedang berlangsung. Begitu melihat `have/has/had + V3`, artinya ada hubungan antara kejadian lebih awal dengan titik waktu sesudahnya. Jadi daripada menebak dari hafalan, biasakan bertanya dua hal: **kapan waktunya** dan **apa sudut pandangnya**.",
+        "Di Tahap B ini kita akan membedah tense-tense inti yang paling sering dipakai di percakapan sehari-hari dan IELTS (Present, Past, Perfect, dan Future). Anggap pelajaran ini sebagai peta sebelum kita masuk ke tiap wilayah satu per satu."
+      ],
+      "formula": [
+        {
+          "label": "Simple",
+          "pattern": "S + V1 / V2 / will V1",
+          "example": "Raka drinks coffee. / Raka drank coffee. / Raka will drink coffee."
+        },
+        {
+          "label": "Continuous",
+          "pattern": "S + am/is/are / was/were + V-ing",
+          "example": "Lila is reading now. / Lila was reading at eight."
+        },
+        {
+          "label": "Perfect",
+          "pattern": "S + have/has / had + V3",
+          "example": "They have arrived. / They had arrived before noon."
+        },
+        {
+          "label": "Perfect continuous",
+          "pattern": "S + have/has been + V-ing",
+          "example": "Dimas has been studying for two hours."
+        }
+      ],
+      "table": {
+        "head": [
+          "Aspek",
+          "Masa lalu (Past)",
+          "Sekarang (Present)",
+          "Masa depan (Future)"
+        ],
+        "rows": [
+          [
+            "Simple (fakta / selesai)",
+            "I worked yesterday.",
+            "I work every day.",
+            "I will work tomorrow."
+          ],
+          [
+            "Continuous (sedang jalan)",
+            "I was working at 9.",
+            "I am working now.",
+            "I will be working at 9."
+          ],
+          [
+            "Perfect (hubung ke titik lain)",
+            "I had worked before noon.",
+            "I have worked here since 2022.",
+            "I will have worked here 5 years."
+          ],
+          [
+            "Perfect continuous (durasi)",
+            "I had been working for hours.",
+            "I have been working all morning.",
+            "I will have been working 2 hours."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sari commutes to central Jakarta every morning.",
+          "arti": "Sari berangkat kerja ke Jakarta Pusat setiap pagi. (Present simple: kebiasaan)"
+        },
+        {
+          "en": "She is sitting on the train right now.",
+          "arti": "Dia sedang duduk di kereta sekarang. (Present continuous: sedang berlangsung)"
+        },
+        {
+          "en": "Yesterday she missed the seven o'clock train.",
+          "arti": "Kemarin dia ketinggalan kereta jam tujuh. (Past simple: selesai di masa lalu)"
+        },
+        {
+          "en": "She was checking her phone when the doors closed.",
+          "arti": "Dia sedang mengecek ponselnya saat pintu kereta menutup. (Past continuous: sedang berlangsung di masa lalu)"
+        },
+        {
+          "en": "She has lived in Jakarta for four years.",
+          "arti": "Dia sudah tinggal di Jakarta selama empat tahun. (Present perfect: mulai dulu, masih sampai sekarang)"
+        },
+        {
+          "en": "Next month she will move to a flat near the office.",
+          "arti": "Bulan depan dia akan pindah ke apartemen dekat kantor. (Future: masa depan)"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yesterday I go to the cinema with Budi.",
+          "right": "Yesterday I went to the cinema with Budi.",
+          "note": "Meski sudah ada kata yesterday, kata kerja tetap wajib diubah ke bentuk lampau (went)."
+        },
+        {
+          "wrong": "Raka working on his laptop now.",
+          "right": "Raka is working on his laptop now.",
+          "note": "Aspek continuous selalu butuh auxiliary be (am/is/are/was/were) sebelum V-ing."
+        },
+        {
+          "wrong": "I live in Melbourne since 2023.",
+          "right": "I have lived in Melbourne since 2023.",
+          "note": "Kejadian yang dimulai di masa lalu dan masih berlanjut sampai sekarang memakai aspek perfect, bukan present simple."
+        },
+        {
+          "wrong": "She has finish her report.",
+          "right": "She has finished her report.",
+          "note": "Aspek perfect selalu memakai have/has/had + V3 (past participle), bukan bentuk dasar."
+        }
+      ],
+      "links": [],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Kalimat mana yang menunjukkan aspek continuous (sedang berlangsung)?",
+          "options": [
+            "Lila writes emails every morning.",
+            "Lila is writing an email right now.",
+            "Lila has written three emails today."
+          ],
+          "answer": 1,
+          "explain": "Aspek continuous ditandai oleh be + V-ing (is writing) untuk aktivitas yang sedang berlangsung."
+        },
+        {
+          "type": "choice",
+          "q": "Kalimat 'Dimas has lived in London for two years' menggunakan aspek ___.",
+          "options": [
+            "Simple",
+            "Continuous",
+            "Perfect"
+          ],
+          "answer": 2,
+          "explain": "Pola has + V3 (has lived) adalah ciri aspek perfect yang menghubungkan masa lalu dengan sekarang."
+        },
+        {
+          "type": "fill",
+          "q": "Yesterday we ___ dinner at a small cafe in Bandung. (have)",
+          "answer": [
+            "had"
+          ],
+          "explain": "Yesterday menunjukkan waktu lampau yang sudah selesai, jadi memakai past simple: had."
+        },
+        {
+          "type": "fix",
+          "q": "Sari reading a book at the moment.",
+          "answer": [
+            "Sari is reading a book at the moment.",
+            "Sari's reading a book at the moment."
+          ],
+          "explain": "Aspek continuous wajib memiliki auxiliary be (is) sebelum V-ing."
+        },
+        {
+          "type": "transform",
+          "q": "Budi drinks tea every morning.",
+          "task": "Ubah ke masa lalu (pakai 'yesterday morning')",
+          "answer": [
+            "Budi drank tea yesterday morning.",
+            "Yesterday morning Budi drank tea."
+          ],
+          "explain": "Untuk masa lalu yang selesai, ubah present simple (drinks) menjadi past simple (drank)."
+        },
+        {
+          "type": "transform",
+          "q": "Lila reads the newspaper every day.",
+          "task": "Ubah menjadi sedang berlangsung sekarang (pakai 'now')",
+          "answer": [
+            "Lila is reading the newspaper now.",
+            "Lila's reading the newspaper now."
+          ],
+          "explain": "Untuk aktivitas yang sedang berlangsung sekarang, pakai present continuous: is reading."
+        },
+        {
+          "type": "transform",
+          "q": "Raka visits his parents on Sundays.",
+          "task": "Ubah ke masa depan dengan will (pakai 'next Sunday')",
+          "answer": [
+            "Raka will visit his parents next Sunday.",
+            "Raka'll visit his parents next Sunday.",
+            "Next Sunday Raka will visit his parents."
+          ],
+          "explain": "Untuk masa depan dengan will, pakai will + V1 (visit)."
+        },
+        {
+          "type": "transform",
+          "q": "They finish the project.",
+          "task": "Ubah ke present perfect (sudah selesai, terasa hasilnya sekarang)",
+          "answer": [
+            "They have finished the project.",
+            "They've finished the project."
+          ],
+          "explain": "Present perfect memakai have/has + V3: have finished."
+        },
+        {
+          "type": "build",
+          "q": "Aku bekerja dari rumah setiap hari Jumat.",
+          "hint": [
+            "I",
+            "work",
+            "from home",
+            "every Friday"
+          ],
+          "answer": [
+            "I work from home every Friday.",
+            "Every Friday I work from home."
+          ],
+          "explain": "Kebiasaan rutin memakai present simple: I work."
+        },
+        {
+          "type": "build",
+          "q": "Dia (perempuan) sedang memasak makan malam sekarang.",
+          "hint": [
+            "she",
+            "cook",
+            "dinner",
+            "now"
+          ],
+          "answer": [
+            "She is cooking dinner now.",
+            "She's cooking dinner now."
+          ],
+          "explain": "Aktivitas yang sedang terjadi sekarang memakai present continuous: is cooking."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang satu aktivitas yang sama (misalnya belajar bahasa Inggris atau minum kopi) dalam 3 waktu berbeda: kebiasaan (present simple), kemarin (past simple), dan sedang dilakukan sekarang (present continuous).",
+          "count": 3,
+          "pattern": "Present simple / Past simple / Present continuous",
+          "checklist": [
+            "Kalimat pertama memakai present simple untuk kebiasaan.",
+            "Kalimat kedua memakai V2 (past simple) untuk waktu lampau.",
+            "Kalimat ketiga memakai am/is/are + V-ing untuk yang sedang berlangsung."
+          ],
+          "samples": [
+            {
+              "en": "I study English for thirty minutes every evening.",
+              "arti": "Aku belajar bahasa Inggris selama tiga puluh menit setiap sore."
+            },
+            {
+              "en": "Yesterday I studied new vocabulary about travel.",
+              "arti": "Kemarin aku mempelajari kosakata baru tentang perjalanan."
+            },
+            {
+              "en": "Right now I am reviewing the English tense map.",
+              "arti": "Sekarang aku sedang mengulang peta tense bahasa Inggris."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g09",
+      "title": "Present simple vs present continuous",
+      "titleEn": "Present simple vs present continuous",
+      "goal": "Membedakan kebiasaan/fakta dengan kejadian yang sedang berlangsung atau sementara, serta menghindari -ing pada stative verbs.",
+      "summary": "Pakai present simple untuk rutinitas, fakta, dan keadaan tetap; pakai present continuous untuk hal yang sedang terjadi sekarang atau situasi sementara.",
+      "explain": [
+        "Kesalahan paling sering di level awal adalah menukar dua tense ini, karena di bahasa Indonesia kita sering tidak menyebut kata *sedang* sama sekali. Kalimat 'Lila kerja di bank' dan 'Lila lagi kerja sekarang' memakai kata kerja yang persis sama, padahal dalam bahasa Inggris keduanya wajib berbeda: `Lila works in a bank` (fakta/pekerjaan tetap) vs `Lila is working right now` (sedang berlangsung).",
+        "Gunakan **present simple** untuk tiga hal utama: kebiasaan atau rutinitas (`I drink black coffee every morning`), fakta umum (`Water boils at 100 degrees`), dan situasi permanen (`Raka lives in Surabaya`). Ingat akhiran **-s/-es** untuk subjek `he/she/it`, serta `do/does` untuk kalimat negatif dan tanya.",
+        "Gunakan **present continuous** (`am/is/are + V-ing`) untuk dua hal utama: aksi yang **sedang terjadi** saat bicara (`Look! It is raining`) dan situasi **sementara** di sekitar periode sekarang meski tidak persis detik ini (`Dimas is staying with his cousin this month` — sementara bulan ini saja).",
+        "Satu jebakan penting adalah **stative verbs** (kata kerja keadaan, bukan aksi fisik): `know, understand, believe, want, need, like, love, hate, prefer, remember, own, belong`. Kata kerja ini hampir tidak pernah memakai bentuk `-ing`. Kita bilang `I know the answer` dan `I need help`, bukan `I am knowing` atau `I am needing`.",
+        "Beberapa kata kerja bisa berubah makna tergantung bentuknya. Misalnya `think`: `I think this flat is too small` (pendapat = stative, simple) vs `I'm thinking about moving to Melbourne` (sedang mempertimbangkan = aksi mental, continuous). Begitu juga `have`: `She has a car` (memiliki = simple) vs `She is having lunch` (sedang makan siang = continuous)."
+      ],
+      "formula": [
+        {
+          "label": "Present simple (+)",
+          "pattern": "S + V1 / V(s/es) + O",
+          "example": "Sari takes the bus to work."
+        },
+        {
+          "label": "Present simple (- / ?)",
+          "pattern": "S + don't/doesn't + V1 / Do/Does + S + V1?",
+          "example": "Does Sari take the bus? No, she doesn't."
+        },
+        {
+          "label": "Present continuous (+)",
+          "pattern": "S + am/is/are + V-ing",
+          "example": "Sari is taking a taxi today."
+        },
+        {
+          "label": "Present continuous (- / ?)",
+          "pattern": "S + am/is/are not + V-ing / Am/Is/Are + S + V-ing?",
+          "example": "Is Sari taking a taxi today?"
+        }
+      ],
+      "table": {
+        "head": [
+          "Fungsi",
+          "Present simple",
+          "Present continuous"
+        ],
+        "rows": [
+          [
+            "Kebiasaan vs sekarang",
+            "Raka wears glasses.",
+            "Raka is wearing a jacket today."
+          ],
+          [
+            "Permanen vs sementara",
+            "Lila lives in Bandung.",
+            "Lila is staying in Jakarta this week."
+          ],
+          [
+            "Penanda waktu umum",
+            "always, usually, often, every day",
+            "now, right now, at the moment, this week"
+          ],
+          [
+            "Stative verbs",
+            "I understand the rule.",
+            "(tidak dipakai: bukan I am understanding)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Budi usually cycles to the office, but he is taking the train today.",
+          "arti": "Budi biasanya naik sepeda ke kantor, tapi hari ini dia naik kereta."
+        },
+        {
+          "en": "Please keep your voice down. Lila is having an online meeting.",
+          "arti": "Tolong pelankan suaramu. Lila sedang rapat daring."
+        },
+        {
+          "en": "The cafe near our flat opens at seven every morning.",
+          "arti": "Kafe dekat apartemen kita buka jam tujuh setiap pagi."
+        },
+        {
+          "en": "I am reading a really good novel at the moment.",
+          "arti": "Saat ini aku sedang membaca novel yang sangat bagus."
+        },
+        {
+          "en": "Raka doesn't understand why the train is late again.",
+          "arti": "Raka tidak mengerti kenapa keretanya terlambat lagi."
+        },
+        {
+          "en": "Are you looking for your keys? They are on the kitchen table.",
+          "arti": "Kamu sedang mencari kuncimu? Kuncinya ada di meja dapur."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "She is work in a hospital.",
+          "right": "She works in a hospital.",
+          "note": "Jangan menggabungkan is dengan kata kerja bentuk dasar. Pekerjaan tetap memakai present simple (works)."
+        },
+        {
+          "wrong": "I am not knowing his phone number.",
+          "right": "I don't know his phone number.",
+          "note": "Know adalah stative verb (keadaan), jadi tidak memakai -ing dan negatifnya memakai don't."
+        },
+        {
+          "wrong": "Look! The bus comes now.",
+          "right": "Look! The bus is coming now.",
+          "note": "Kejadian yang sedang berlangsung tepat di depan mata memakai present continuous."
+        },
+        {
+          "wrong": "Do you working today?",
+          "right": "Are you working today?",
+          "note": "Pertanyaan present continuous memakai auxiliary am/is/are, bukan do/does."
+        }
+      ],
+      "links": [
+        "l1u04",
+        "l1u05",
+        "l1u11",
+        "l1u12"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Be quiet, please. The children ___.",
+          "options": [
+            "sleep",
+            "are sleeping",
+            "sleeping"
+          ],
+          "answer": 1,
+          "explain": "Be quiet menunjukkan kejadian yang sedang berlangsung sekarang, jadi memakai are sleeping."
+        },
+        {
+          "type": "choice",
+          "q": "Dimas ___ coffee, so he always orders tea.",
+          "options": [
+            "doesn't like",
+            "isn't liking",
+            "don't like"
+          ],
+          "answer": 0,
+          "explain": "Like adalah stative verb (bukan continuous) dan subjek Dimas memakai doesn't."
+        },
+        {
+          "type": "fill",
+          "q": "Lila usually works in Bandung, but this month she ___ in Surabaya. (work)",
+          "answer": [
+            "is working",
+            "'s working"
+          ],
+          "explain": "This month menunjukkan situasi sementara, jadi memakai present continuous: is working."
+        },
+        {
+          "type": "fix",
+          "q": "I am needing a bigger bag for this trip.",
+          "answer": [
+            "I need a bigger bag for this trip."
+          ],
+          "explain": "Need adalah stative verb, sehingga tidak memakai bentuk -ing."
+        },
+        {
+          "type": "transform",
+          "q": "Raka plays badminton every Saturday.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Raka doesn't play badminton every Saturday.",
+            "Raka does not play badminton every Saturday."
+          ],
+          "explain": "Negatif present simple untuk he/she/it memakai doesn't + V1 (tanpa -s)."
+        },
+        {
+          "type": "transform",
+          "q": "They are preparing dinner in the kitchen.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Are they preparing dinner in the kitchen?"
+          ],
+          "explain": "Pertanyaan present continuous cukup memindahkan auxiliary are ke depan subjek."
+        },
+        {
+          "type": "transform",
+          "q": "Sari wears a blazer at work.",
+          "task": "Ubah menjadi sedang dipakai hari ini (ganti 'at work' dengan 'today')",
+          "answer": [
+            "Sari is wearing a blazer today.",
+            "Sari's wearing a blazer today."
+          ],
+          "explain": "Aktivitas/pakaian khusus hari ini memakai present continuous: is wearing."
+        },
+        {
+          "type": "transform",
+          "q": "You are listening to the podcast right now.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "You aren't listening to the podcast right now.",
+            "You are not listening to the podcast right now.",
+            "You're not listening to the podcast right now."
+          ],
+          "explain": "Tambahkan not setelah are: aren't listening atau are not listening."
+        },
+        {
+          "type": "build",
+          "q": "Budi tidak bekerja hari ini karena dia sedang sakit.",
+          "hint": [
+            "Budi",
+            "not work",
+            "today",
+            "because",
+            "he",
+            "be",
+            "ill"
+          ],
+          "answer": [
+            "Budi isn't working today because he is ill.",
+            "Budi is not working today because he is ill.",
+            "Budi isn't working today because he's ill.",
+            "Budi is not working today because he's ill.",
+            "Budi's not working today because he is ill.",
+            "Budi's not working today because he's ill."
+          ],
+          "explain": "Situasi khusus hari ini memakai present continuous (isn't working), sedangkan keadaan sakit memakai to be (is ill)."
+        },
+        {
+          "type": "build",
+          "q": "Apakah kamu mengerti penjelasan ini?",
+          "hint": [
+            "you",
+            "understand",
+            "this explanation"
+          ],
+          "answer": [
+            "Do you understand this explanation?"
+          ],
+          "explain": "Understand adalah stative verb, jadi pertanyaan memakai Do you understand, bukan Are you understanding."
+        },
+        {
+          "type": "build",
+          "q": "Lila biasanya minum teh, tetapi sekarang dia sedang minum kopi.",
+          "hint": [
+            "Lila",
+            "usually",
+            "drink",
+            "tea",
+            "but",
+            "now",
+            "she",
+            "coffee"
+          ],
+          "answer": [
+            "Lila usually drinks tea, but now she is drinking coffee.",
+            "Lila usually drinks tea, but now she's drinking coffee.",
+            "Lila usually drinks tea, but she is drinking coffee now.",
+            "Lila usually drinks tea, but she's drinking coffee now."
+          ],
+          "explain": "Kebiasaan memakai present simple (usually drinks), kontras dengan sekarang memakai present continuous (is drinking)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat yang membandingkan kebiasaanmu sehari-hari dengan apa yang sedang kamu lakukan minggu ini atau hari ini.",
+          "count": 3,
+          "pattern": "I usually + V1..., but today/this week I am + V-ing...",
+          "checklist": [
+            "Bagian kebiasaan memakai present simple (V1).",
+            "Bagian hari ini/minggu ini memakai am/is/are + V-ing.",
+            "Tidak memakai -ing untuk kata kerja keadaan seperti want, need, atau know."
+          ],
+          "samples": [
+            {
+              "en": "I usually cook at home, but I am ordering food tonight.",
+              "arti": "Aku biasanya masak di rumah, tapi malam ini aku memesan makanan."
+            },
+            {
+              "en": "I normally wake up at six, but I am sleeping later this week.",
+              "arti": "Aku biasanya bangun jam enam, tapi minggu ini aku bangun lebih siang."
+            },
+            {
+              "en": "My partner works in an office, but he is working from home today.",
+              "arti": "Pasanganku bekerja di kantor, tapi hari ini dia bekerja dari rumah."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "title": "Past simple (regular dan irregular)",
+      "titleEn": "Past simple: regular and irregular verbs",
+      "goal": "Menceritakan kejadian yang sudah selesai di masa lalu dengan bentuk V2 yang tepat serta did/didn't untuk negatif dan tanya.",
+      "summary": "Past simple dipakai untuk kejadian yang selesai pada waktu tertentu di masa lalu. Hanya kalimat positif yang memakai V2; negatif dan pertanyaan kembali ke V1 bersama did.",
+      "explain": [
+        "Pakai **past simple** setiap kali kamu membicarakan kejadian yang **sudah selesai** di masa lalu dan waktunya jelas atau terasa selesai: `yesterday`, `last night`, `two days ago`, `in 2021`, atau `when I was a child`. Di bahasa Indonesia, kita cukup menambah kata *kemarin* atau *tadi*; di bahasa Inggris, kata kerjanya wajib berubah ke **V2**.",
+        "Kata kerja **regular** cukup ditambah `-ed` (`work` -> `worked`, `play` -> `played`, `study` -> `studied`, `stop` -> `stopped`). Sementara kata kerja **irregular** punya bentuk sendiri yang perlu dibiasakan lewat pemakaian (`go` -> `went`, `buy` -> `bought`, `eat` -> `ate`, `take` -> `took`, `see` -> `saw`, `make` -> `made`). Kabar baiknya: di past simple, semua subjek (`I, you, he, she, we, they`) memakai bentuk V2 yang **sama persis**.",
+        "Aturan paling penting di kalimat negatif dan pertanyaan: begitu **did** atau **didn't** muncul, kata kerja utama **kembali ke V1** (bentuk dasar). Kenapa? Karena tugas penanda masa lalu sudah diambil alih oleh `did`. Jadi kita bilang `I didn't go` dan `Did you see her?`, BUKAN `I didn't went` atau `Did you saw her?`.",
+        "Satu pengecualian besar adalah **to be** (`was / were`). `Was` dipakai untuk `I, he, she, it`, sedangkan `were` untuk `you, we, they`. Karena `was/were` adalah to be, ia **tidak pernah** memakai `did`: negatifnya `wasn't / weren't`, dan pertanyaannya `Was he...? / Were you...?`."
+      ],
+      "formula": [
+        {
+          "label": "Positif (verb)",
+          "pattern": "S + V2 + O",
+          "example": "Raka bought a new jacket yesterday."
+        },
+        {
+          "label": "Negatif (verb)",
+          "pattern": "S + didn't + V1 + O",
+          "example": "Raka didn't buy a new jacket yesterday."
+        },
+        {
+          "label": "Tanya (verb)",
+          "pattern": "Did + S + V1 + O?",
+          "example": "Did Raka buy a new jacket yesterday?"
+        },
+        {
+          "label": "To be (was/were)",
+          "pattern": "S + was/were (not) + ...",
+          "example": "The train was late. / Were you at home?"
+        }
+      ],
+      "table": {
+        "head": [
+          "Bentuk dasar (V1)",
+          "Past simple (V2)",
+          "Jenis",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "visit / travel",
+            "visited / travelled",
+            "Regular (-ed)",
+            "We travelled to Bali last year."
+          ],
+          [
+            "go / come",
+            "went / came",
+            "Irregular",
+            "Lila went home early."
+          ],
+          [
+            "buy / bring",
+            "bought / brought",
+            "Irregular",
+            "Budi bought some fruit."
+          ],
+          [
+            "be (am/is/are)",
+            "was / were",
+            "To be (tanpa did)",
+            "They weren't busy last night."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "We travelled to Yogyakarta by train last month.",
+          "arti": "Kami pergi ke Yogyakarta naik kereta bulan lalu."
+        },
+        {
+          "en": "Dimas forgot his umbrella at the cafe yesterday.",
+          "arti": "Dimas melupakan payungnya di kafe kemarin."
+        },
+        {
+          "en": "Sari didn't watch the film because she was too tired.",
+          "arti": "Sari tidak menonton film itu karena dia terlalu lelah."
+        },
+        {
+          "en": "Did you enjoy the concert in Sydney last weekend?",
+          "arti": "Apakah kamu menikmati konser di Sydney akhir pekan lalu?"
+        },
+        {
+          "en": "The weather wasn't very warm, so we stayed indoors.",
+          "arti": "Cuacanya tidak terlalu hangat, jadi kami tetap di dalam ruangan."
+        },
+        {
+          "en": "Where did Raka and Lila meet for the first time?",
+          "arti": "Di mana Raka dan Lila pertama kali bertemu?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I didn't went to the gym yesterday.",
+          "right": "I didn't go to the gym yesterday.",
+          "note": "Setelah didn't, kata kerja wajib kembali ke V1 (go), bukan V2 (went)."
+        },
+        {
+          "wrong": "Did you saw my message last night?",
+          "right": "Did you see my message last night?",
+          "note": "Did sudah menandai masa lalu, jadi kata kerjanya harus V1 (see)."
+        },
+        {
+          "wrong": "She didn't was at the office on Monday.",
+          "right": "She wasn't at the office on Monday.",
+          "note": "To be (was/were) tidak pernah digabung dengan did/didn't."
+        },
+        {
+          "wrong": "Last night I eat nasi goreng near my flat.",
+          "right": "Last night I ate nasi goreng near my flat.",
+          "note": "Kalimat positif masa lalu wajib memakai V2 (ate), meskipun sudah ada penanda last night."
+        }
+      ],
+      "links": [
+        "l2u01",
+        "l2u02",
+        "l2u03"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Lila ___ her flight to Melbourne two weeks ago.",
+          "options": [
+            "book",
+            "booked",
+            "was book"
+          ],
+          "answer": 1,
+          "explain": "Two weeks ago menunjukkan past simple positif, jadi memakai V2 regular: booked."
+        },
+        {
+          "type": "choice",
+          "q": "___ you at Budi's birthday dinner last night?",
+          "options": [
+            "Did",
+            "Was",
+            "Were"
+          ],
+          "answer": 2,
+          "explain": "Tidak ada kata kerja aksi di kalimat ini (hanya keterangan tempat), dan subjek you memakai were."
+        },
+        {
+          "type": "fill",
+          "q": "Raka ___ his wallet on the bus yesterday, so he had to call the station. (leave)",
+          "answer": [
+            "left"
+          ],
+          "explain": "Bentuk V2 irregular dari leave adalah left."
+        },
+        {
+          "type": "order",
+          "words": [
+            "did",
+            "last",
+            "What",
+            "you",
+            "weekend?",
+            "do"
+          ],
+          "answer": "What did you do last weekend?",
+          "explain": "Pola pertanyaan Wh- di past simple: Wh- + did + S + V1 + keterangan waktu."
+        },
+        {
+          "type": "transform",
+          "q": "Sari bought a new laptop last week.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Sari didn't buy a new laptop last week.",
+            "Sari did not buy a new laptop last week."
+          ],
+          "explain": "Pakai didn't lalu kembalikan bought menjadi V1: buy."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas took the early train to Bandung.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Did Dimas take the early train to Bandung?"
+          ],
+          "explain": "Pakai Did di depan subjek, lalu kembalikan took menjadi V1: take."
+        },
+        {
+          "type": "transform",
+          "q": "They were late for the interview.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "They weren't late for the interview.",
+            "They were not late for the interview."
+          ],
+          "explain": "Negatif dari were adalah weren't / were not (tanpa did)."
+        },
+        {
+          "type": "transform",
+          "q": "I see Raka at the supermarket every Friday.",
+          "task": "Ubah ke past simple (ganti 'every Friday' dengan 'last Friday')",
+          "answer": [
+            "I saw Raka at the supermarket last Friday.",
+            "Last Friday I saw Raka at the supermarket."
+          ],
+          "explain": "Bentuk V2 irregular dari see adalah saw."
+        },
+        {
+          "type": "build",
+          "q": "Kami tidak pergi ke pantai kemarin karena hujan.",
+          "hint": [
+            "we",
+            "not go",
+            "to the beach",
+            "yesterday",
+            "because",
+            "it",
+            "rain"
+          ],
+          "answer": [
+            "We didn't go to the beach yesterday because it rained.",
+            "We did not go to the beach yesterday because it rained.",
+            "Yesterday we didn't go to the beach because it rained.",
+            "Yesterday we did not go to the beach because it rained."
+          ],
+          "explain": "Negatif memakai didn't go (V1), sedangkan klausa positif 'hujan' memakai V2: it rained."
+        },
+        {
+          "type": "build",
+          "q": "Apakah Lila menikmati liburannya di Bali?",
+          "hint": [
+            "Lila",
+            "enjoy",
+            "her holiday",
+            "in Bali"
+          ],
+          "answer": [
+            "Did Lila enjoy her holiday in Bali?"
+          ],
+          "explain": "Pertanyaan past simple dengan kata kerja aksi memakai Did + S + V1 (enjoy)."
+        },
+        {
+          "type": "build",
+          "q": "Apakah jalanannya macet tadi pagi?",
+          "hint": [
+            "the traffic",
+            "bad",
+            "this morning"
+          ],
+          "answer": [
+            "Was the traffic bad this morning?"
+          ],
+          "explain": "Bad adalah kata sifat, jadi pakai to be lampau (Was) untuk subjek tunggal/uncountable the traffic."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang apa yang kamu lakukan akhir pekan lalu: minimal 1 kalimat positif (regular/irregular) dan 1 kalimat negatif (didn't).",
+          "count": 3,
+          "pattern": "S + V2... / S + didn't + V1...",
+          "checklist": [
+            "Kalimat positif memakai bentuk V2 yang tepat.",
+            "Kalimat negatif memakai didn't + V1 (bukan V2).",
+            "Jika memakai was/were, tidak digabung dengan did."
+          ],
+          "samples": [
+            {
+              "en": "On Saturday morning I cleaned the flat and did the laundry.",
+              "arti": "Sabtu pagi aku membersihkan apartemen dan mencuci baju."
+            },
+            {
+              "en": "We went to a coffee shop near the park in the afternoon.",
+              "arti": "Kami pergi ke kedai kopi dekat taman pada sore hari."
+            },
+            {
+              "en": "I didn't check my work email all weekend.",
+              "arti": "Aku tidak mengecek email kantor sepanjang akhir pekan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "title": "Past continuous dan cerita masa lalu",
+      "titleEn": "Past continuous and past stories",
+      "goal": "Menggambarkan latar kejadian yang sedang berlangsung di masa lalu dan menggabungkannya dengan past simple memakai when dan while.",
+      "summary": "Past continuous (was/were + V-ing) dipakai untuk aktivitas yang sedang berjalan di titik waktu lampau atau sebagai latar cerita yang terpotong oleh aksi past simple.",
+      "explain": [
+        "Jika past simple ibarat **foto jepretan** kejadian yang selesai, maka **past continuous** (`was/were + V-ing`) ibarat **cuplikan video** yang sedang berputar pada satu titik di masa lalu. Contoh: `At eight last night, Raka was cooking dinner.` Artinya pada pukul delapan tepat, proses memasak itu sedang berlangsung (belum selesai).",
+        "Fungsi paling berguna dari past continuous adalah **bercerita**: membangun suasana latar, lalu memotongnya dengan kejadian tiba-tiba dalam **past simple**. Bandingkan: `I was walking to the station when it started to rain.` Jalan kaki adalah aktivitas panjang yang sedang berlangsung (past continuous), lalu hujan turun tiba-tiba memotongnya (past simple).",
+        "Perhatikan perbedaan dua kata sambung **when** dan **while**. Secara umum, **while** diikuti aktivitas panjang yang sedang berjalan (`while I was driving`), sedangkan **when** paling sering diikuti kejadian singkat yang memotong (`when my phone rang`). Kamu juga bisa memakai `while` untuk dua aktivitas yang berlangsung bersamaan: `Lila was reading while Raka was washing the dishes.`",
+        "Di bahasa Indonesia, kita sering memakai *tadi aku lagi... terus tiba-tiba...* tanpa mengubah kata kerja. Di bahasa Inggris, jangan lupa dua hal: wajib ada **was/were** sebelum V-ing (`I was waiting`, bukan `I waiting`), dan ingat bahwa **stative verbs** seperti `know, want, believe` tetap memakai past simple (`I knew`), bukan `I was knowing`."
+      ],
+      "formula": [
+        {
+          "label": "Positif",
+          "pattern": "S + was/were + V-ing",
+          "example": "Lila was studying at nine last night."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "S + wasn't/weren't + V-ing",
+          "example": "They weren't listening to the announcement."
+        },
+        {
+          "label": "Tanya",
+          "pattern": "Was/Were + S + V-ing?",
+          "example": "What were you doing when I called?"
+        },
+        {
+          "label": "Aksi terpotong",
+          "pattern": "was/were + V-ing + when + V2",
+          "example": "I was having a shower when the bell rang."
+        }
+      ],
+      "table": {
+        "head": [
+          "Pola cerita",
+          "Kejadian panjang (latar)",
+          "Kejadian singkat (pemotong)",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "Satu titik waktu",
+            "was/were + V-ing",
+            "-",
+            "At 7 a.m., Sari was jogging."
+          ],
+          [
+            "Aksi terpotong (when)",
+            "was/were + V-ing",
+            "V2 (past simple)",
+            "We were eating when Budi arrived."
+          ],
+          [
+            "Aksi terpotong (while)",
+            "while + was/were + V-ing",
+            "V2 (past simple)",
+            "While I was driving, a cat crossed the road."
+          ],
+          [
+            "Dua aksi bersamaan",
+            "was/were + V-ing",
+            "while + was/were + V-ing",
+            "Dimas was cooking while Lila was setting the table."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "At ten last night, Budi was still answering work emails.",
+          "arti": "Jam sepuluh tadi malam, Budi masih membalas email kantor."
+        },
+        {
+          "en": "I was waiting for the bus when I saw Sari across the street.",
+          "arti": "Aku sedang menunggu bus ketika aku melihat Sari di seberang jalan."
+        },
+        {
+          "en": "While Raka was making coffee, the power suddenly went out.",
+          "arti": "Saat Raka sedang membuat kopi, listrik tiba-tiba padam."
+        },
+        {
+          "en": "The sun was shining and people were sitting outside the cafes.",
+          "arti": "Matahari sedang bersinar dan orang-orang duduk di luar kafe."
+        },
+        {
+          "en": "Lila wasn't paying attention, so she missed her stop on the tube.",
+          "arti": "Lila sedang tidak memperhatikan, jadi dia kelewatan stasiunnya di kereta bawah tanah."
+        },
+        {
+          "en": "What were you doing when the earthquake happened?",
+          "arti": "Kamu sedang melakukan apa ketika gempa itu terjadi?"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I was walk home when it started to rain.",
+          "right": "I was walking home when it started to rain.",
+          "note": "Setelah was/were untuk past continuous, kata kerja wajib memakai bentuk -ing (walking)."
+        },
+        {
+          "wrong": "When I was arriving at the airport, I checked in immediately.",
+          "right": "When I arrived at the airport, I checked in immediately.",
+          "note": "Dua kejadian berurutan yang selesai satu per satu memakai past simple, bukan past continuous."
+        },
+        {
+          "wrong": "They was watching a film at eight.",
+          "right": "They were watching a film at eight.",
+          "note": "Subjek you, we, they memakai were, bukan was."
+        },
+        {
+          "wrong": "While Dimas cooked dinner, he burnt his hand.",
+          "right": "While Dimas was cooking dinner, he burnt his hand.",
+          "note": "Aktivitas latar yang sedang berjalan saat kejadian lain memotong memakai past continuous (was cooking)."
+        }
+      ],
+      "links": [
+        "l2u12"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Lila ___ a podcast when her laptop battery died.",
+          "options": [
+            "listened to",
+            "was listening to",
+            "were listening to"
+          ],
+          "answer": 1,
+          "explain": "Aktivitas latar yang sedang berjalan saat baterai mati memakai past continuous, dan subjek Lila memakai was."
+        },
+        {
+          "type": "choice",
+          "q": "While we ___ through the park, we found a lost wallet.",
+          "options": [
+            "walked",
+            "are walking",
+            "were walking"
+          ],
+          "answer": 2,
+          "explain": "While diikuti aktivitas yang sedang berlangsung di masa lalu: were walking."
+        },
+        {
+          "type": "fill",
+          "q": "Raka was driving to Bogor when his car ___ down. (break)",
+          "answer": [
+            "broke"
+          ],
+          "explain": "Kejadian tiba-tiba yang memotong aktivitas latar memakai past simple (V2): broke."
+        },
+        {
+          "type": "fix",
+          "q": "What did you doing at nine last night?",
+          "answer": [
+            "What were you doing at nine last night?"
+          ],
+          "explain": "Pertanyaan past continuous memakai were + S + V-ing, bukan did."
+        },
+        {
+          "type": "transform",
+          "q": "Sari was working on her presentation at midnight.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Sari wasn't working on her presentation at midnight.",
+            "Sari was not working on her presentation at midnight."
+          ],
+          "explain": "Tambahkan not setelah was: wasn't working atau was not working."
+        },
+        {
+          "type": "transform",
+          "q": "They were having lunch when the manager came in.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Were they having lunch when the manager came in?"
+          ],
+          "explain": "Pindahkan auxiliary were ke depan subjek: Were they having lunch...?"
+        },
+        {
+          "type": "transform",
+          "q": "Budi was cycling to work. It began to rain.",
+          "task": "Gabungkan menjadi satu kalimat memakai 'when'",
+          "answer": [
+            "Budi was cycling to work when it began to rain.",
+            "When it began to rain, Budi was cycling to work."
+          ],
+          "explain": "Aktivitas latar (was cycling) dipotong oleh kejadian singkat (when it began to rain)."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas was chopping onions. He cut his finger.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan 'While'",
+          "answer": [
+            "While Dimas was chopping onions, he cut his finger."
+          ],
+          "explain": "While diikuti past continuous (was chopping), diikuti koma dan kejadian pemotong dalam past simple (cut)."
+        },
+        {
+          "type": "build",
+          "q": "Aku sedang mandi ketika kamu menelepon.",
+          "hint": [
+            "I",
+            "have a shower",
+            "when",
+            "you",
+            "call"
+          ],
+          "answer": [
+            "I was having a shower when you called.",
+            "When you called, I was having a shower."
+          ],
+          "explain": "Mandi adalah aktivitas latar (was having a shower) yang dipotong oleh telepon (called)."
+        },
+        {
+          "type": "build",
+          "q": "Saat kami sedang menunggu kereta, Raka membeli dua kopi.",
+          "hint": [
+            "while",
+            "we",
+            "wait for",
+            "the train",
+            "Raka",
+            "buy",
+            "two coffees"
+          ],
+          "answer": [
+            "While we were waiting for the train, Raka bought two coffees.",
+            "Raka bought two coffees while we were waiting for the train."
+          ],
+          "explain": "While diikuti past continuous (were waiting for), sedangkan aksi membeli memakai past simple (bought)."
+        },
+        {
+          "type": "build",
+          "q": "Mereka tidak sedang menonton TV saat lampu mati.",
+          "hint": [
+            "they",
+            "not watch",
+            "TV",
+            "when",
+            "the lights",
+            "go out"
+          ],
+          "answer": [
+            "They weren't watching TV when the lights went out.",
+            "They were not watching TV when the lights went out.",
+            "When the lights went out, they weren't watching TV.",
+            "When the lights went out, they were not watching TV."
+          ],
+          "explain": "Negatif past continuous untuk they adalah weren't watching, dipotong past simple went out."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat cerita pendek tentang kejadian nyata di hidupmu memakai pola latar (was/were + V-ing) + pemotong (when + V2) atau dua aksi bersamaan (while).",
+          "count": 3,
+          "pattern": "S + was/were + V-ing + when + S + V2 / While + S + was/were + V-ing, ...",
+          "checklist": [
+            "Aktivitas latar memakai was/were + V-ing sesuai subjek.",
+            "Kejadian pemotong memakai past simple (V2).",
+            "Pemakaian when dan while sudah sesuai alur cerita."
+          ],
+          "samples": [
+            {
+              "en": "I was walking back from the station when it suddenly started to pour.",
+              "arti": "Aku sedang berjalan pulang dari stasiun ketika tiba-tiba hujan turun deras."
+            },
+            {
+              "en": "While my partner was cooking dinner, I was unpacking our groceries.",
+              "arti": "Saat pasanganku sedang memasak makan malam, aku sedang merapikan belanjaan kami."
+            },
+            {
+              "en": "We were talking about our holiday plans when my friend texted us.",
+              "arti": "Kami sedang membicarakan rencana liburan ketika temanku mengirim pesan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "title": "Present perfect: penghubung masa lalu dan sekarang",
+      "titleEn": "Present perfect: connecting past and present",
+      "goal": "Menggunakan present perfect (have/has + V3) untuk pengalaman, hasil yang masih terasa sekarang, dan membedakannya dari past simple.",
+      "summary": "Present perfect menghubungkan kejadian masa lalu dengan kondisi sekarang. Jika waktu masa lalunya disebut spesifik (yesterday, in 2020), wajib kembali ke past simple.",
+      "explain": [
+        "Inilah tense yang paling sering membuat penutur Indonesia bingung, karena dalam bahasa Indonesia baik past simple maupun present perfect sama-sama bisa diterjemahkan dengan kata **sudah**. Bedanya sangat jelas dalam cara berpikir bahasa Inggris: **past simple** melihat masa lalu yang sudah tertutup, sedangkan **present perfect** (`have/has + V3`) membawa masa lalu itu **terhubung ke sekarang**.",
+        "Ada tiga pemakaian utama present perfect. Pertama, **pengalaman hidup** tanpa menyebut kapan terjadinya (`Have you ever been to Edinburgh?` / `Raka has never tried sushi`). Kedua, **kejadian baru atau masa lalu yang hasilnya terasa sekarang** (`Lila has lost her keys` — artinya sekarang kuncinya masih hilang; bandingkan dengan `Lila lost her keys yesterday` — hanya cerita kemarin, mungkin sekarang sudah ketemu).",
+        "Ketiga, **periode waktu yang belum selesai** seperti `today`, `this week`, `this year`, atau `so far` (`I have drunk three cups of coffee today` — hari ini belum selesai). Kata penanda khas present perfect lainnya adalah **already** (sudah), **just** (baru saja), dan **yet** (belum / sudah di kalimat negatif dan tanya): `I have just finished`, `Have you eaten yet?`, `She hasn't replied yet.`",
+        "Aturan emas yang wajib diingat untuk IELTS: **jangan pernah** menggabungkan present perfect dengan penanda waktu lampau yang sudah selesai (`yesterday`, `last week`, `two days ago`, `in 2019`, `when I was young`). Begitu kamu menyebut kapan terjadinya secara spesifik, kamu **harus** memakai past simple: `I visited Bali in 2022`, BUKAN `I have visited Bali in 2022`.",
+        "Perhatikan juga bedanya **been** dan **gone** untuk perjalanan: `Sari has been to London` berarti dia pernah pergi ke London dan sekarang sudah pulang. `Sari has gone to London` berarti dia pergi ke London dan sekarang masih berada di sana."
+      ],
+      "formula": [
+        {
+          "label": "Positif",
+          "pattern": "S + have/has + V3",
+          "example": "Raka has finished his IELTS essay."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "S + haven't/hasn't + V3 (+ yet)",
+          "example": "I haven't received the email yet."
+        },
+        {
+          "label": "Tanya",
+          "pattern": "Have/Has + S + (ever) + V3?",
+          "example": "Have you ever visited Perth?"
+        }
+      ],
+      "table": {
+        "head": [
+          "Situasi",
+          "Present perfect (terhubung ke sekarang)",
+          "Past simple (selesai di masa lalu)"
+        ],
+        "rows": [
+          [
+            "Pengalaman vs waktu spesifik",
+            "I have been to Melbourne twice.",
+            "I went to Melbourne in 2023."
+          ],
+          [
+            "Hasil sekarang vs cerita lalu",
+            "Dimas has broken his glasses. (masih rusak)",
+            "Dimas broke his glasses last month."
+          ],
+          [
+            "Periode belum vs sudah selesai",
+            "She has written two reports this week.",
+            "She wrote two reports last week."
+          ],
+          [
+            "Kata penanda khas",
+            "ever, never, just, already, yet, so far",
+            "yesterday, ago, last..., in 2020"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Have you ever tried traditional coffee in Yogyakarta?",
+          "arti": "Apakah kamu pernah mencoba kopi tradisional di Yogyakarta?"
+        },
+        {
+          "en": "Lila has just submitted her visa application.",
+          "arti": "Lila baru saja mengirimkan aplikasi visanya."
+        },
+        {
+          "en": "We haven't booked our hotel in Sydney yet.",
+          "arti": "Kami belum memesan hotel di Sydney."
+        },
+        {
+          "en": "Budi has already seen that documentary, so let's pick another one.",
+          "arti": "Budi sudah menonton dokumenter itu, jadi ayo pilih yang lain."
+        },
+        {
+          "en": "Sari has been to Brisbane twice, and she went there again last July.",
+          "arti": "Sari sudah pernah ke Brisbane dua kali, dan dia pergi ke sana lagi Juli lalu."
+        },
+        {
+          "en": "I can't open the door because I have left my keys at the office.",
+          "arti": "Aku tidak bisa membuka pintu karena aku meninggalkan kunciku di kantor."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I have graduated from university in 2021.",
+          "right": "I graduated from university in 2021.",
+          "note": "Ada waktu lampau spesifik (in 2021), jadi wajib memakai past simple, bukan present perfect."
+        },
+        {
+          "wrong": "Did you ever go to London?",
+          "right": "Have you ever been to London?",
+          "note": "Untuk menanyakan pengalaman hidup sampai sekarang dengan ever, bahasa Inggris British memakai present perfect."
+        },
+        {
+          "wrong": "Raka has ate his lunch already.",
+          "right": "Raka has already eaten his lunch.",
+          "note": "Present perfect wajib memakai V3 (eaten), bukan V2 (ate)."
+        },
+        {
+          "wrong": "She didn't finish her report yet.",
+          "right": "She hasn't finished her report yet.",
+          "note": "Yet dalam bahasa Inggris British dipasangkan dengan present perfect negatif atau tanya."
+        }
+      ],
+      "links": [
+        "l2u11",
+        "l3u01"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Lila ___ to Bali three times, and she loves it.",
+          "options": [
+            "has been",
+            "has gone",
+            "went"
+          ],
+          "answer": 0,
+          "explain": "Pengalaman hidup sampai sekarang tanpa waktu spesifik memakai present perfect, dan 'has been' berarti pernah pergi dan sudah pulang."
+        },
+        {
+          "type": "choice",
+          "q": "We ___ our new manager yesterday morning.",
+          "options": [
+            "have met",
+            "met",
+            "have been meeting"
+          ],
+          "answer": 1,
+          "explain": "Yesterday morning adalah waktu lampau yang sudah selesai, jadi wajib memakai past simple: met."
+        },
+        {
+          "type": "fill",
+          "q": "I'm not hungry because I have already ___ lunch. (have)",
+          "answer": [
+            "had"
+          ],
+          "explain": "V3 dari have adalah had: have already had lunch."
+        },
+        {
+          "type": "order",
+          "words": [
+            "Have",
+            "ever",
+            "you",
+            "driven",
+            "a",
+            "car",
+            "in",
+            "Australia?"
+          ],
+          "answer": "Have you ever driven a car in Australia?",
+          "explain": "Pola tanya pengalaman: Have + S + ever + V3 (driven) + objek + keterangan."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas has finished the weekly report.",
+          "task": "Jadikan kalimat negatif dan tambahkan 'yet' di akhir",
+          "answer": [
+            "Dimas hasn't finished the weekly report yet.",
+            "Dimas has not finished the weekly report yet."
+          ],
+          "explain": "Negatif present perfect untuk Dimas memakai hasn't + V3, dengan yet di akhir kalimat."
+        },
+        {
+          "type": "transform",
+          "q": "Sari has sent the invoice to the client.",
+          "task": "Jadikan kalimat tanya dan tambahkan 'yet' di akhir",
+          "answer": [
+            "Has Sari sent the invoice to the client yet?"
+          ],
+          "explain": "Pertanyaan present perfect memindahkan Has ke depan subjek, dengan yet di akhir."
+        },
+        {
+          "type": "transform",
+          "q": "Raka has bought a flat in Bandung.",
+          "task": "Ubah ke past simple dengan menambahkan 'last year'",
+          "answer": [
+            "Raka bought a flat in Bandung last year.",
+            "Last year Raka bought a flat in Bandung."
+          ],
+          "explain": "Begitu ada waktu lampau spesifik (last year), present perfect (has bought) berubah menjadi past simple (bought)."
+        },
+        {
+          "type": "transform",
+          "q": "They have arrived at the airport.",
+          "task": "Tambahkan kata 'just' di posisi yang tepat",
+          "answer": [
+            "They have just arrived at the airport.",
+            "They've just arrived at the airport."
+          ],
+          "explain": "Just diletakkan di antara have/has dan V3: have just arrived."
+        },
+        {
+          "type": "build",
+          "q": "Apakah kamu pernah tinggal di luar negeri?",
+          "hint": [
+            "you",
+            "ever",
+            "live",
+            "abroad"
+          ],
+          "answer": [
+            "Have you ever lived abroad?"
+          ],
+          "explain": "Pertanyaan pengalaman hidup memakai Have + S + ever + V3 (lived)."
+        },
+        {
+          "type": "build",
+          "q": "Aku belum membaca email itu.",
+          "hint": [
+            "I",
+            "not read",
+            "that email",
+            "yet"
+          ],
+          "answer": [
+            "I haven't read that email yet.",
+            "I have not read that email yet.",
+            "I've not read that email yet."
+          ],
+          "explain": "Belum sampai sekarang memakai present perfect negatif (haven't read) + yet."
+        },
+        {
+          "type": "build",
+          "q": "Budi baru saja menyelesaikan tes IELTS-nya.",
+          "hint": [
+            "Budi",
+            "just",
+            "finish",
+            "his IELTS test"
+          ],
+          "answer": [
+            "Budi has just finished his IELTS test.",
+            "Budi's just finished his IELTS test."
+          ],
+          "explain": "Baru saja memakai has just + V3 (finished)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang hidupmu memakai present perfect: 1 pengalaman (ever/never/twice), 1 hal yang sudah kamu lakukan minggu ini (already/just), dan 1 hal yang belum kamu selesaikan (yet).",
+          "count": 3,
+          "pattern": "I have (never/just/already) + V3... / I haven't + V3... yet.",
+          "checklist": [
+            "Semua kalimat memakai have/has + V3 yang benar.",
+            "Tidak ada penanda waktu lampau spesifik (seperti yesterday atau last year).",
+            "Posisi just/already di tengah dan yet di akhir kalimat."
+          ],
+          "samples": [
+            {
+              "en": "I have never travelled to Europe, but I hope to go one day.",
+              "arti": "Aku belum pernah bepergian ke Eropa, tapi aku berharap bisa pergi suatu hari nanti."
+            },
+            {
+              "en": "I have already practised listening three times this week.",
+              "arti": "Aku sudah berlatih listening tiga kali minggu ini."
+            },
+            {
+              "en": "I haven't booked my IELTS test date yet.",
+              "arti": "Aku belum memesan tanggal tes IELTS-ku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "title": "Present perfect continuous, for/since",
+      "titleEn": "Present perfect continuous and for / since",
+      "goal": "Menyatakan durasi aktivitas yang dimulai di masa lalu dan masih berlangsung sampai sekarang dengan for dan since secara akurat.",
+      "summary": "Pakai present perfect continuous (have/has been + V-ing) untuk menekankan lamanya proses yang masih berjalan; pakai for untuk durasi dan since untuk titik awal.",
+      "explain": [
+        "Di bahasa Indonesia, kalimat 'Aku sudah belajar bahasa Inggris selama tiga tahun' sering diterjemahkan mentah menjadi `I am learning English since three years`. Ada dua kesalahan sekaligus di sana! Pertama, aktivitas yang dimulai di masa lalu dan **masih berjalan sampai sekarang** tidak boleh memakai present simple atau present continuous — ia wajib memakai aspek **perfect** (`have/has been + V-ing` atau `have/has + V3`).",
+        "Kedua, bedakan **for** dan **since** dengan tegas. **For** dipakai untuk **lamanya durasi** (panjang waktunya): `for two hours`, `for five days`, `for three years`, `for ages`. **Since** dipakai untuk **titik awal** di masa lalu: `since Monday`, `since 2022`, `since eight o'clock`, `since I moved to Sydney`. Cara mudah mengeceknya: jika kamu bisa bertanya 'berapa lama?', pakai `for`; jika 'mulai kapan?', pakai `since`.",
+        "Kapan memakai **present perfect continuous** (`have/has been + V-ing`) vs **present perfect simple** (`have/has + V3`)? Pakai **continuous** ketika kamu menekankan **proses, durasi, atau aktivitas yang baru saja berhenti dan bekasnya masih terlihat** (`Your clothes are wet. Have you been walking in the rain?` / `Raka has been studying all afternoon`). Pakai **simple** ketika kamu menekankan **hasil akhir atau jumlah yang tercapai** (`Raka has completed four practice tests` — bukan `has been completing four`).",
+        "Satu aturan penting lagi: untuk **stative verbs** (`know, have/own, like, be, believe`), kita tetap memakai **present perfect simple**, bukan continuous. Jadi kita bilang `I have known Lila for six years` dan `Dimas has been in Melbourne since January`, BUKAN `I have been knowing`.",
+        "Untuk beberapa kata kerja seperti **live** dan **work**, kedua bentuk sering sama-sama wajar: `Sari has lived in Jakarta for five years` dan `Sari has been living in Jakarta for five years` keduanya benar; bentuk continuous hanya terasa sedikit lebih menekankan proses atau sifat sementara."
+      ],
+      "formula": [
+        {
+          "label": "Positif",
+          "pattern": "S + have/has been + V-ing + for/since...",
+          "example": "Lila has been preparing for IELTS for six months."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "S + haven't/hasn't been + V-ing",
+          "example": "I haven't been sleeping well lately."
+        },
+        {
+          "label": "Tanya durasi",
+          "pattern": "How long + have/has + S + been + V-ing?",
+          "example": "How long have you been waiting here?"
+        }
+      ],
+      "table": {
+        "head": [
+          "Perbandingan",
+          "For (durasi)",
+          "Since (titik awal)"
+        ],
+        "rows": [
+          [
+            "Waktu singkat",
+            "for twenty minutes, for three hours",
+            "since 9 a.m., since this morning"
+          ],
+          [
+            "Hari / bulan",
+            "for four days, for six months",
+            "since Tuesday, since March"
+          ],
+          [
+            "Tahun / momen",
+            "for five years, for ages",
+            "since 2021, since we graduated"
+          ],
+          [
+            "Continuous vs Simple",
+            "I've been writing all morning. (proses)",
+            "I've written two essays today. (hasil/jumlah)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka has been practising speaking with Lila for forty minutes.",
+          "arti": "Raka sudah berlatih speaking bersama Lila selama empat puluh menit."
+        },
+        {
+          "en": "It has been raining non-stop since early this morning.",
+          "arti": "Hujan sudah turun tanpa henti sejak tadi pagi."
+        },
+        {
+          "en": "How long have you been working at that company?",
+          "arti": "Sudah berapa lama kamu bekerja di perusahaan itu?"
+        },
+        {
+          "en": "Budi looks exhausted because he has been driving all day.",
+          "arti": "Budi kelihatan sangat lelah karena dia sudah menyetir seharian."
+        },
+        {
+          "en": "We have known Sari since we were at university in Bandung.",
+          "arti": "Kami sudah mengenal Sari sejak kami kuliah di Bandung."
+        },
+        {
+          "en": "Dimas has been reading that book for two weeks, and he has read six chapters so far.",
+          "arti": "Dimas sudah membaca buku itu selama dua minggu, dan sejauh ini dia sudah membaca enam bab."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I am learning English since 2023.",
+          "right": "I have been learning English since 2023.",
+          "note": "Aktivitas yang dimulai di masa lalu dan masih berlangsung wajib memakai present perfect continuous, bukan present continuous."
+        },
+        {
+          "wrong": "Lila has been living in Perth since four years.",
+          "right": "Lila has been living in Perth for four years.",
+          "note": "Four years adalah durasi (lamanya waktu), jadi wajib memakai for, bukan since."
+        },
+        {
+          "wrong": "I have been knowing Budi for ten years.",
+          "right": "I have known Budi for ten years.",
+          "note": "Know adalah stative verb, jadi tidak memakai bentuk continuous (-ing)."
+        },
+        {
+          "wrong": "How long are you waiting for the bus?",
+          "right": "How long have you been waiting for the bus?",
+          "note": "Pertanyaan 'sudah berapa lama' memakai How long have/has + S + been + V-ing."
+        }
+      ],
+      "links": [
+        "l3u02"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Sari has been working in Melbourne ___ August.",
+          "options": [
+            "for",
+            "since",
+            "from"
+          ],
+          "answer": 1,
+          "explain": "August adalah titik awal di masa lalu, jadi memakai since."
+        },
+        {
+          "type": "choice",
+          "q": "I ___ Raka for more than five years.",
+          "options": [
+            "know",
+            "have been knowing",
+            "have known"
+          ],
+          "answer": 2,
+          "explain": "Know adalah stative verb, jadi memakai present perfect simple: have known."
+        },
+        {
+          "type": "fill",
+          "q": "Dimas has been ___ for a new flat for two months. (look)",
+          "answer": [
+            "looking"
+          ],
+          "explain": "Pola present perfect continuous: has been + V-ing (looking)."
+        },
+        {
+          "type": "order",
+          "words": [
+            "How",
+            "have",
+            "long",
+            "you",
+            "been",
+            "living",
+            "in",
+            "Jakarta?"
+          ],
+          "answer": "How long have you been living in Jakarta?",
+          "explain": "Pola tanya durasi: How long + have + S + been + V-ing + keterangan."
+        },
+        {
+          "type": "transform",
+          "q": "Lila started studying at seven. She is still studying now.",
+          "task": "Gabungkan menjadi satu kalimat present perfect continuous memakai 'since'",
+          "answer": [
+            "Lila has been studying since seven.",
+            "Lila's been studying since seven.",
+            "Lila has been studying since seven o'clock.",
+            "Lila's been studying since seven o'clock."
+          ],
+          "explain": "Dimulai jam tujuh dan masih berlangsung memakai has been studying + since seven."
+        },
+        {
+          "type": "transform",
+          "q": "Budi has been working out at the gym lately.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Budi hasn't been working out at the gym lately.",
+            "Budi has not been working out at the gym lately."
+          ],
+          "explain": "Negatif present perfect continuous menambahkan not setelah has: hasn't been working out."
+        },
+        {
+          "type": "transform",
+          "q": "They have been waiting for the train for half an hour.",
+          "task": "Ubah menjadi pertanyaan dengan 'How long'",
+          "answer": [
+            "How long have they been waiting for the train?"
+          ],
+          "explain": "Hapus durasinya (for half an hour) lalu pakai pola How long + have + they + been + waiting...?"
+        },
+        {
+          "type": "transform",
+          "q": "Raka has been living in Sydney since 2024.",
+          "task": "Ubah 'since 2024' menjadi durasi 'for two years'",
+          "answer": [
+            "Raka has been living in Sydney for two years.",
+            "Raka's been living in Sydney for two years."
+          ],
+          "explain": "Durasi memakai for + lamanya waktu: for two years."
+        },
+        {
+          "type": "build",
+          "q": "Aku sudah belajar bahasa Inggris selama tiga tahun.",
+          "hint": [
+            "I",
+            "learn",
+            "English",
+            "three years"
+          ],
+          "answer": [
+            "I have been learning English for three years.",
+            "I've been learning English for three years.",
+            "I have learnt English for three years.",
+            "I've learnt English for three years."
+          ],
+          "explain": "Aktivitas yang dimulai dulu dan masih berjalan memakai have been learning + for three years."
+        },
+        {
+          "type": "build",
+          "q": "Sudah berapa lama Sari bekerja di sana?",
+          "hint": [
+            "how long",
+            "Sari",
+            "work",
+            "there"
+          ],
+          "answer": [
+            "How long has Sari been working there?",
+            "How long has Sari worked there?"
+          ],
+          "explain": "Pertanyaan 'sudah berapa lama' untuk work memakai How long has Sari been working (atau has Sari worked) there?"
+        },
+        {
+          "type": "build",
+          "q": "Hujan sudah turun sejak jam lima pagi.",
+          "hint": [
+            "it",
+            "rain",
+            "five in the morning"
+          ],
+          "answer": [
+            "It has been raining since five in the morning.",
+            "It's been raining since five in the morning.",
+            "It has been raining since 5 a.m.",
+            "It's been raining since 5 a.m."
+          ],
+          "explain": "Titik awal memakai since, dan hujan yang terus berlangsung sampai sekarang memakai has been raining."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang aktivitas atau kebiasaan yang sudah kamu jalani sampai sekarang: pakai minimal satu 'for', satu 'since', dan satu stative verb (misalnya know atau have).",
+          "count": 3,
+          "pattern": "I have been + V-ing + for/since... / I have + V3 (stative) + for/since...",
+          "checklist": [
+            "For dipakai untuk durasi, since dipakai untuk titik awal.",
+            "Kata kerja aksi memakai have/has been + V-ing.",
+            "Stative verb seperti know/have memakai have/has + V3 (tanpa -ing)."
+          ],
+          "samples": [
+            {
+              "en": "I have been studying for IELTS for four months.",
+              "arti": "Aku sudah belajar untuk IELTS selama empat bulan."
+            },
+            {
+              "en": "I have been working at my current job since last January.",
+              "arti": "Aku sudah bekerja di pekerjaanku sekarang sejak Januari lalu."
+            },
+            {
+              "en": "I have known my partner for five years.",
+              "arti": "Aku sudah mengenal pasanganku selama lima tahun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "title": "Past perfect: urutan dua kejadian",
+      "titleEn": "Past perfect: ordering two past events",
+      "goal": "Menunjukkan kejadian mana yang terjadi lebih dulu di masa lalu menggunakan had + V3 saat bercerita.",
+      "summary": "Past perfect (had + V3) adalah 'masa lalu dari masa lalu'. Pakai tense ini untuk memperjelas kejadian yang sudah selesai sebelum kejadian lampau lainnya terjadi.",
+      "explain": [
+        "Bayangkan kamu sedang menceritakan dua kejadian di masa lalu: (1) kereta berangkat jam 08.00, lalu (2) Raka tiba di stasiun jam 08.05. Kalau kamu menceritakannya terbalik dari sudut pandang Raka, bahasa Indonesia cukup bilang 'Waktu Raka sampai di stasiun, keretanya **sudah** berangkat.' Di bahasa Inggris, kata *sudah sebelum kejadian lampau lain* itulah **past perfect**: `When Raka arrived at the station, the train had already left.`",
+        "Rumusnya sangat rapi: **had + V3** untuk semua subjek (`I, you, he, she, we, they`). Negatifnya `hadn't + V3`, dan pertanyaannya `Had + S + V3?`. Tidak perlu memikirkan perbedaan `have/has` karena di masa lalu semuanya memakai **had**.",
+        "Past perfect hampir selalu berpasangan dengan **past simple**. Aturan mainnya mudah: kejadian yang **terjadi lebih dulu** memakai **past perfect** (`had + V3`), sedangkan kejadian yang **terjadi sesudahnya** memakai **past simple** (`V2`). Kata penghubung yang sering dipakai adalah `when`, `before`, `after`, `by the time`, dan `because` (`Lila was tired because she hadn't slept well`).",
+        "Kapan kamu **tidak** perlu memakai past perfect? Jika kamu menceritakan kejadian secara **berurutan lurus** dari awal ke akhir, cukup pakai past simple semua: `Dimas woke up, brushed his teeth, and made coffee.` Past perfect baru dibutuhkan saat kamu **melompat mundur** ke kejadian yang lebih awal, atau ingin menekankan bahwa kejadian pertama benar-benar sudah selesai sebelum kejadian kedua.",
+        "Di IELTS Speaking Part 2 (bercerita pengalaman) dan Writing, memakai past perfect pada tempatnya membuat alur ceritamu jauh lebih jelas dan mengangkat nilai tata bahasa karena menunjukkan kendali atas urutan waktu."
+      ],
+      "formula": [
+        {
+          "label": "Positif",
+          "pattern": "S + had + V3",
+          "example": "The film had already started when we arrived."
+        },
+        {
+          "label": "Negatif",
+          "pattern": "S + hadn't + V3",
+          "example": "Sari hadn't met Dimas before that dinner."
+        },
+        {
+          "label": "Tanya",
+          "pattern": "Had + S + V3?",
+          "example": "Had you finished the report before the meeting?"
+        },
+        {
+          "label": "Pasangan urutan",
+          "pattern": "By the time / When + S + V2, S + had + V3",
+          "example": "By the time Budi called, I had gone to bed."
+        }
+      ],
+      "table": {
+        "head": [
+          "Urutan waktu",
+          "Kejadian 1 (lebih dulu)",
+          "Kejadian 2 (sesudahnya)",
+          "Kalimat utuh"
+        ],
+        "rows": [
+          [
+            "Stasiun & kereta",
+            "Kereta berangkat (had left)",
+            "Raka tiba (arrived)",
+            "When Raka arrived, the train had left."
+          ],
+          [
+            "Alasan / sebab",
+            "Lupa bawa dompet (had forgotten)",
+            "Tidak bisa bayar (couldn't pay)",
+            "Lila couldn't pay because she had forgotten her wallet."
+          ],
+          [
+            "Sebelum titik lampau",
+            "Selesai makan (had finished)",
+            "Tamu datang (arrived)",
+            "We had finished dinner before the guests arrived."
+          ],
+          [
+            "Pengalaman sebelum titik lampau",
+            "Belum pernah lihat salju (had never seen)",
+            "Pindah ke London (moved)",
+            "Budi had never seen snow before he moved to London."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "When we reached the cafe, it had already closed.",
+          "arti": "Ketika kami sampai di kafe itu, kafenya sudah tutup."
+        },
+        {
+          "en": "Raka felt nervous because he had never taken an IELTS test before.",
+          "arti": "Raka merasa gugup karena dia belum pernah mengikuti tes IELTS sebelumnya."
+        },
+        {
+          "en": "By the time Lila got to the airport, her flight had been delayed.",
+          "arti": "Pada saat Lila tiba di bandara, penerbangannya sudah tertunda."
+        },
+        {
+          "en": "Dimas realised he had left his passport at home.",
+          "arti": "Dimas menyadari dia telah meninggalkan paspornya di rumah."
+        },
+        {
+          "en": "Had Sari lived in Australia before she moved to the UK?",
+          "arti": "Apakah Sari pernah tinggal di Australia sebelum dia pindah ke Inggris?"
+        },
+        {
+          "en": "They weren't hungry because they had eaten on the plane.",
+          "arti": "Mereka tidak lapar karena mereka sudah makan di pesawat."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "When I arrived at the party, Budi already left.",
+          "right": "When I arrived at the party, Budi had already left.",
+          "note": "Kejadian yang sudah selesai sebelum kejadian lampau lain memakai past perfect (had already left)."
+        },
+        {
+          "wrong": "Lila had went home before I called her.",
+          "right": "Lila had gone home before I called her.",
+          "note": "Setelah had, kata kerja wajib memakai V3 (gone), bukan V2 (went)."
+        },
+        {
+          "wrong": "After I had finished dinner, I had watched a film.",
+          "right": "After I had finished dinner, I watched a film.",
+          "note": "Jangan pakai had + V3 di kedua klausa. Kejadian yang lebih akhir memakai past simple (watched)."
+        },
+        {
+          "wrong": "Yesterday I had bought a new pair of trainers.",
+          "right": "Yesterday I bought a new pair of trainers.",
+          "note": "Untuk satu kejadian lampau tunggal tanpa pembanding kejadian lampau lain, cukup pakai past simple (bought)."
+        }
+      ],
+      "links": [
+        "l4u01"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "By the time Sari reached the cinema, the film ___.",
+          "options": [
+            "started",
+            "had already started",
+            "has already started"
+          ],
+          "answer": 1,
+          "explain": "Film mulai lebih dulu sebelum Sari tiba (reached = V2), jadi memakai past perfect: had already started."
+        },
+        {
+          "type": "choice",
+          "q": "Raka couldn't enter his flat because he ___ his keys inside.",
+          "options": [
+            "left",
+            "has left",
+            "had left"
+          ],
+          "answer": 2,
+          "explain": "Meninggalkan kunci terjadi lebih dulu daripada tidak bisa masuk (couldn't enter), jadi had left."
+        },
+        {
+          "type": "fill",
+          "q": "Lila didn't recognise the street because it ___ so much. (change)",
+          "answer": [
+            "had changed",
+            "'d changed"
+          ],
+          "explain": "Perubahan terjadi sebelum Lila tidak mengenalinya (didn't recognise), jadi past perfect: had changed."
+        },
+        {
+          "type": "order",
+          "words": [
+            "had",
+            "Before",
+            "never",
+            "Budi",
+            "he",
+            "moved",
+            "to",
+            "Edinburgh,",
+            "seen",
+            "snow."
+          ],
+          "answer": "Before he moved to Edinburgh, Budi had never seen snow.",
+          "explain": "Klausa waktu (Before he moved to Edinburgh,) diikuti subjek Budi + had never + V3 (seen) + objek."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas had checked his email before the meeting.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Dimas hadn't checked his email before the meeting.",
+            "Dimas had not checked his email before the meeting."
+          ],
+          "explain": "Negatif past perfect menambahkan not setelah had: hadn't checked / had not checked."
+        },
+        {
+          "type": "transform",
+          "q": "They had booked the tickets before prices went up.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Had they booked the tickets before prices went up?"
+          ],
+          "explain": "Pindahkan Had ke depan subjek: Had they booked...?"
+        },
+        {
+          "type": "transform",
+          "q": "First, the rain stopped. Then, we went out for a walk.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan 'When we went out for a walk,'",
+          "answer": [
+            "When we went out for a walk, the rain had stopped.",
+            "When we went out for a walk, the rain had already stopped."
+          ],
+          "explain": "Hujan berhenti lebih dulu (had stopped) sebelum kami keluar jalan-jalan (went out)."
+        },
+        {
+          "type": "transform",
+          "q": "First, Lila saved enough money. Then, she bought a car.",
+          "task": "Gabungkan menjadi satu kalimat memakai 'after' (letakkan past perfect setelah after)",
+          "answer": [
+            "Lila bought a car after she had saved enough money.",
+            "After Lila had saved enough money, she bought a car.",
+            "After she had saved enough money, Lila bought a car."
+          ],
+          "explain": "Menabung terjadi lebih dulu (had saved), membeli mobil terjadi sesudahnya (bought)."
+        },
+        {
+          "type": "build",
+          "q": "Ketika kami tiba di stasiun, keretanya sudah berangkat.",
+          "hint": [
+            "when",
+            "we",
+            "arrive",
+            "at the station",
+            "the train",
+            "already",
+            "leave"
+          ],
+          "answer": [
+            "When we arrived at the station, the train had already left.",
+            "The train had already left when we arrived at the station."
+          ],
+          "explain": "Tiba di stasiun (arrived = past simple), kereta berangkat lebih dulu (had already left = past perfect)."
+        },
+        {
+          "type": "build",
+          "q": "Sari lelah karena dia belum tidur sejak kemarin malam.",
+          "hint": [
+            "Sari",
+            "tired",
+            "because",
+            "she",
+            "not sleep",
+            "since the night before"
+          ],
+          "answer": [
+            "Sari was tired because she hadn't slept since the night before.",
+            "Sari was tired because she had not slept since the night before."
+          ],
+          "explain": "Sari was tired (past simple), penyebab yang terjadi sebelumnya memakai past perfect negatif (hadn't slept)."
+        },
+        {
+          "type": "build",
+          "q": "Apakah Raka sudah menyelesaikan laporannya sebelum rapat?",
+          "hint": [
+            "Raka",
+            "finish",
+            "his report",
+            "before the meeting"
+          ],
+          "answer": [
+            "Had Raka finished his report before the meeting?"
+          ],
+          "explain": "Pertanyaan tentang apakah sesuatu sudah selesai sebelum titik lampau memakai Had + S + V3."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang kejadian di masa lalumu yang melibatkan dua peristiwa berurutan (kejadian lebih awal memakai had + V3, kejadian sesudahnya memakai V2).",
+          "count": 3,
+          "pattern": "When / By the time + S + V2, S + had + V3 / S + V2 + because + S + had + V3",
+          "checklist": [
+            "Kejadian yang terjadi lebih dulu memakai had + V3 (bukan V2).",
+            "Kejadian yang terjadi sesudahnya memakai past simple (V2).",
+            "Tidak memakai had + V3 di kedua bagian kalimat sekaligus."
+          ],
+          "samples": [
+            {
+              "en": "When I got to the bakery, they had already sold out of croissants.",
+              "arti": "Ketika aku sampai di toko roti, mereka sudah kehabisan croissant."
+            },
+            {
+              "en": "I passed the test easily because I had revised all week.",
+              "arti": "Aku lulus ujian dengan mudah karena aku sudah mengulang materi sepanjang minggu."
+            },
+            {
+              "en": "Before I moved to Jakarta, I had never lived away from my family.",
+              "arti": "Sebelum aku pindah ke Jakarta, aku belum pernah tinggal jauh dari keluargaku."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "title": "Masa depan: will vs going to vs present continuous",
+      "titleEn": "Talking about the future: will, going to, and present continuous",
+      "goal": "Memilih bentuk masa depan yang paling alami sesuai konteks: keputusan spontan, rencana/niat, atau jadwal yang sudah pasti.",
+      "summary": "Bahasa Inggris tidak hanya memakai will untuk masa depan: pakai will untuk keputusan spontan dan janji, be going to untuk niat atau prediksi berbukti, dan present continuous untuk jadwal yang sudah pasti.",
+      "explain": [
+        "Di bahasa Indonesia, semua hal di masa depan cukup memakai kata **akan** atau **mau**. Karena itu, penutur Indonesia cenderung memakai **will** untuk segalanya. Padahal penutur asli membedakan masa depan berdasarkan **seberapa matang rencananya** saat kalimat itu diucapkan.",
+        "Pakai **will + V1** untuk tiga situasi utama: **keputusan spontan** tepat saat berbicara (`It's cold in here. I'll close the window`), **janji atau tawaran** (`Don't worry, I'll help you carry that`), dan **prediksi berdasarkan opini pribadi** (`I think Raka will pass the exam`). Negatifnya adalah **won't** (`will not`).",
+        "Pakai **be going to + V1** untuk dua situasi: **niat atau rencana yang sudah dipikirkan sebelum berbicara** (`Lila is going to study in Melbourne next year` — sudah diniatkan sebelumnya, bukan keputusan mendadak), dan **prediksi berdasarkan bukti fisik sekarang** (`Look at those dark clouds! It's going to rain`).",
+        "Pakai **present continuous** (`am/is/are + V-ing` + keterangan waktu depan) untuk **agenda atau janji yang sudah pasti diatur** — biasanya sudah ada tanggal, jam, tiket, atau kesepakatan dengan orang lain (`We are meeting Sari for dinner at seven tonight` / `Budi is flying to Sydney on Friday`).",
+        "Ringkasnya, rasakan bedanya di tiga kalimat ini: `I'll call a taxi` (baru kepikiran sekarang), `I'm going to buy a new laptop soon` (sudah niat, belum tentu tanggal pastinya), dan `I'm seeing the dentist at three tomorrow` (sudah tercatat di kalender)."
+      ],
+      "formula": [
+        {
+          "label": "Will (spontan / janji)",
+          "pattern": "S + will / won't + V1",
+          "example": "I'll send you the file right away."
+        },
+        {
+          "label": "Be going to (niat / bukti)",
+          "pattern": "S + am/is/are + going to + V1",
+          "example": "Dimas is going to apply for a scholarship."
+        },
+        {
+          "label": "Present continuous (jadwal pasti)",
+          "pattern": "S + am/is/are + V-ing + waktu depan",
+          "example": "We're flying to London next Tuesday."
+        }
+      ],
+      "table": {
+        "head": [
+          "Bentuk",
+          "Dipakai kapan",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "will + V1",
+            "Keputusan spontan, janji, tawaran, opini",
+            "Wait, I'll grab an umbrella for you."
+          ],
+          [
+            "be going to + V1",
+            "Rencana/niat sebelumnya, prediksi berbukti",
+            "Look at the queue! We're going to be late."
+          ],
+          [
+            "am/is/are + V-ing",
+            "Jadwal/janji pasti dengan waktu atau orang lain",
+            "Sari is having lunch with her boss tomorrow."
+          ],
+          [
+            "Present simple (bonus)",
+            "Jadwal resmi (kereta, pesawat, kelas)",
+            "The train leaves at 6.30 tomorrow morning."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The phone is ringing. Don't get up, I'll answer it.",
+          "arti": "Teleponnya berdering. Tidak usah bangun, biar aku yang angkat. (keputusan spontan)"
+        },
+        {
+          "en": "Raka is going to take the IELTS test in October.",
+          "arti": "Raka berencana mengikuti tes IELTS di bulan Oktober. (niat yang sudah direncanakan)"
+        },
+        {
+          "en": "Look at the traffic ahead. We're going to miss the start of the film.",
+          "arti": "Lihat macet di depan. Kita bakal ketinggalan awal filmnya. (prediksi berbukti)"
+        },
+        {
+          "en": "Lila and I are meeting Budi at the station at six tonight.",
+          "arti": "Lila dan aku janjian bertemu Budi di stasiun jam enam malam ini. (jadwal pasti)"
+        },
+        {
+          "en": "I promise I won't tell anyone about your surprise.",
+          "arti": "Aku janji aku tidak akan memberi tahu siapa pun tentang kejutanmu. (janji)"
+        },
+        {
+          "en": "What are you going to do after you finish university?",
+          "arti": "Apa yang akan kamu lakukan setelah kamu lulus kuliah? (rencana umum)"
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Look at those black clouds! It will rain.",
+          "right": "Look at those black clouds! It's going to rain.",
+          "note": "Prediksi dengan bukti fisik yang terlihat sekarang lebih tepat memakai be going to."
+        },
+        {
+          "wrong": "I'm going to answer the door for you right now.",
+          "right": "I'll answer the door for you right now.",
+          "note": "Keputusan spontan atau tawaran mendadak saat itu juga memakai will, bukan going to."
+        },
+        {
+          "wrong": "Dimas will goes to Surabaya tomorrow.",
+          "right": "Dimas is going to Surabaya tomorrow.",
+          "note": "Setelah will tidak boleh pakai -s/-es (harus V1), dan untuk rencana perjalanan yang sudah diatur lebih alami memakai present continuous (is going) atau be going to."
+        },
+        {
+          "wrong": "Sari going to buy a new flat next year.",
+          "right": "Sari is going to buy a new flat next year.",
+          "note": "Jangan lupa to be (am/is/are) sebelum going to."
+        }
+      ],
+      "links": [
+        "l2u04",
+        "l2u05"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "A: 'I forgot my wallet at home!' B: 'No problem, I ___ for your coffee.'",
+          "options": [
+            "am going to pay",
+            "will pay",
+            "am paying"
+          ],
+          "answer": 1,
+          "explain": "Keputusan spontan dan tawaran tepat saat berbicara memakai will: I will pay (I'll pay)."
+        },
+        {
+          "type": "choice",
+          "q": "Watch out! That glass is near the edge — it ___!",
+          "options": [
+            "is going to fall",
+            "will falling",
+            "falls"
+          ],
+          "answer": 0,
+          "explain": "Ada bukti fisik di depan mata bahwa gelasnya akan jatuh, jadi memakai is going to fall."
+        },
+        {
+          "type": "fill",
+          "q": "We have already booked the table. We ___ dinner with Sari at eight tonight. (have)",
+          "answer": [
+            "are having",
+            "'re having"
+          ],
+          "explain": "Meja sudah dipesan (jadwal pasti dengan waktu dan orang lain), jadi memakai present continuous: are having."
+        },
+        {
+          "type": "fix",
+          "q": "Raka won't forgets to bring the documents.",
+          "answer": [
+            "Raka won't forget to bring the documents.",
+            "Raka will not forget to bring the documents."
+          ],
+          "explain": "Setelah will/won't, kata kerja selalu berbentuk dasar (V1) tanpa -s: forget."
+        },
+        {
+          "type": "transform",
+          "q": "Lila is going to move to Brisbane next year.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Lila isn't going to move to Brisbane next year.",
+            "Lila is not going to move to Brisbane next year.",
+            "Lila's not going to move to Brisbane next year."
+          ],
+          "explain": "Tambahkan not setelah is: isn't going to move / is not going to move."
+        },
+        {
+          "type": "transform",
+          "q": "Budi will help us pack the boxes.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Will Budi help us pack the boxes?"
+          ],
+          "explain": "Pindahkan Will ke depan subjek: Will Budi help...?"
+        },
+        {
+          "type": "transform",
+          "q": "Dimas is meeting his supervisor tomorrow afternoon.",
+          "task": "Jadikan kalimat negatif",
+          "answer": [
+            "Dimas isn't meeting his supervisor tomorrow afternoon.",
+            "Dimas is not meeting his supervisor tomorrow afternoon.",
+            "Dimas's not meeting his supervisor tomorrow afternoon."
+          ],
+          "explain": "Tambahkan not setelah is: isn't meeting / is not meeting."
+        },
+        {
+          "type": "transform",
+          "q": "They are going to renovate the kitchen next month.",
+          "task": "Jadikan kalimat tanya (Yes/No question)",
+          "answer": [
+            "Are they going to renovate the kitchen next month?"
+          ],
+          "explain": "Pindahkan Are ke depan subjek: Are they going to renovate...?"
+        },
+        {
+          "type": "build",
+          "q": "Jangan khawatir, aku akan meneleponmu nanti malam.",
+          "hint": [
+            "don't worry",
+            "I",
+            "call",
+            "you",
+            "tonight"
+          ],
+          "answer": [
+            "Don't worry, I'll call you tonight.",
+            "Don't worry, I will call you tonight.",
+            "Do not worry, I'll call you tonight.",
+            "Do not worry, I will call you tonight."
+          ],
+          "explain": "Janji memakai will + V1: I'll call / I will call."
+        },
+        {
+          "type": "build",
+          "q": "Kami berencana mengunjungi orang tua Raka akhir pekan ini.",
+          "hint": [
+            "we",
+            "going to",
+            "visit",
+            "Raka's parents",
+            "this weekend"
+          ],
+          "answer": [
+            "We are going to visit Raka's parents this weekend.",
+            "We're going to visit Raka's parents this weekend."
+          ],
+          "explain": "Rencana yang sudah diniatkan memakai be going to + V1: are going to visit."
+        },
+        {
+          "type": "build",
+          "q": "Sari akan terbang ke Melbourne hari Jumat pagi. (tiket sudah dibeli)",
+          "hint": [
+            "Sari",
+            "fly",
+            "to Melbourne",
+            "on Friday morning"
+          ],
+          "answer": [
+            "Sari is flying to Melbourne on Friday morning.",
+            "Sari's flying to Melbourne on Friday morning."
+          ],
+          "explain": "Jadwal perjalanan yang sudah pasti dengan tiket memakai present continuous: is flying."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang masa depanmu memakai tiga bentuk berbeda: 1 janji/opini (will), 1 niat/rencana (be going to), dan 1 jadwal pasti minggu ini (present continuous).",
+          "count": 3,
+          "pattern": "I will + V1... / I'm going to + V1... / I'm + V-ing + waktu depan",
+          "checklist": [
+            "Kalimat will dipakai untuk janji, tawaran, atau opini pribadi.",
+            "Kalimat be going to memakai am/is/are + going to + V1.",
+            "Kalimat present continuous mencantumkan jadwal pasti dengan keterangan waktu depan."
+          ],
+          "samples": [
+            {
+              "en": "I think I'll need a few more months to reach band 7.",
+              "arti": "Menurutku aku akan butuh beberapa bulan lagi untuk mencapai band 7."
+            },
+            {
+              "en": "I am going to start writing one IELTS essay every weekend.",
+              "arti": "Aku berencana mulai menulis satu esai IELTS setiap akhir pekan."
+            },
+            {
+              "en": "We are having dinner with my sister at seven this Saturday.",
+              "arti": "Kami akan makan malam bersama kakak perempuanku jam tujuh Sabtu ini."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "title": "Rangkuman: memilih tense yang tepat dari konteks",
+      "titleEn": "Choosing the right tense from context",
+      "goal": "Memilih dan menggabungkan tense yang tepat secara alami dalam satu cerita atau paragraf tanpa terjebak hafalan kata penanda.",
+      "summary": "Kata penanda waktu memang membantu, tetapi pilihan tense selalu ditentukan oleh maksud penutur: apakah itu kebiasaan, sedang berjalan, selesai di masa lalu, masih terhubung ke sekarang, atau urutan dua kejadian.",
+      "explain": [
+        "Setelah mempelajari semua tense utama di Tahap B, tantangan sebenarnya bukan lagi mengerjakan soal per bab, melainkan **memilih tense yang tepat saat semuanya bercampur** di percakapan nyata atau esai IELTS. Kuncinya: jangan hanya mencari kata penanda seperti *yesterday* atau *now*, tapi pahami **hubungan antara kejadian dan waktu bicara**.",
+        "Gunakan alur 3 pertanyaan cepat ini setiap kali ragu. **Pertanyaan 1: Kapan titik utamanya — sekarang, masa lalu, atau masa depan?** Jika masa lalu dan selesai (`in 2022`, `last night`), langsung sempitkan ke kelompok Past (past simple, past continuous, atau past perfect). Jika terhubung ke sekarang (`since`, `for`, `yet`, `so far`, hasil terasa sekarang), masuk ke kelompok Present Perfect.",
+        "**Pertanyaan 2: Apakah kejadiannya utuh/fakta, atau sedang berlangsung di tengah proses?** Kebiasaan dan fakta memakai simple (`Raka works`, `he arrived`), sedangkan aksi yang sedang berputar di tengah proses memakai continuous (`he is working`, `he was driving when...`, `he has been waiting for an hour`). Ingat pengecualian stative verbs (`know, want, need, believe`) yang tetap memakai simple.",
+        "**Pertanyaan 3: Apakah ada dua kejadian di masa lalu?** Jika berurutan lurus, pakai past simple + past simple (`I got home and cooked`). Jika satu menjadi latar panjang dan satu memotong, pakai past continuous + past simple (`I was cooking when you called`). Jika satu sudah selesai lebih dulu sebelum kejadian lampau lain, pakai past perfect + past simple (`I had cooked dinner before you arrived`).",
+        "Dalam satu cerita pendek yang bagus, tense memang **berpindah-pindah secara sadar**. Misalnya: `Lila lives in Jakarta` (fakta sekarang), `and she has been preparing for IELTS since March` (durasi sampai sekarang). `Last week she took a mock test` (kejadian lampau selesai). `She felt calm because she had practised a lot` (kejadian lebih awal). `Next month she is taking the real exam` (jadwal pasti)."
+      ],
+      "formula": [
+        {
+          "label": "Sekarang",
+          "pattern": "Simple (rutinitas) / Continuous (sedang) / Perfect (hubung lalu-kini)",
+          "example": "I work here. / I'm working now. / I've worked here for 3 years."
+        },
+        {
+          "label": "Masa lalu",
+          "pattern": "V2 (selesai) / was+V-ing (latar) / had+V3 (lebih dulu)",
+          "example": "I arrived. / It was raining. / The bus had already left."
+        },
+        {
+          "label": "Masa depan",
+          "pattern": "will (spontan) / going to (niat) / am+V-ing (jadwal)",
+          "example": "I'll help. / I'm going to apply. / I'm flying on Monday."
+        }
+      ],
+      "table": {
+        "head": [
+          "Yang ingin kamu sampaikan",
+          "Tense yang tepat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "Kebiasaan / fakta umum",
+            "Present simple",
+            "Budi drinks tea every morning."
+          ],
+          [
+            "Sedang terjadi / sementara",
+            "Present continuous",
+            "Budi is staying in Perth this week."
+          ],
+          [
+            "Selesai di masa lalu",
+            "Past simple",
+            "Budi flew to Perth last Sunday."
+          ],
+          [
+            "Latar lampau terpotong",
+            "Past continuous + Past simple",
+            "He was boarding when I texted him."
+          ],
+          [
+            "Pengalaman / hasil kini / durasi",
+            "Present perfect (simple / cont.)",
+            "He has been working there for a year."
+          ],
+          [
+            "Lebih dulu dari masa lalu",
+            "Past perfect",
+            "He had booked the hotel before he flew."
+          ],
+          [
+            "Spontan / niat / jadwal depan",
+            "will / going to / present cont.",
+            "He's flying back next Friday."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Sari usually works from home, but she is visiting a client in central London today.",
+          "arti": "Sari biasanya bekerja dari rumah, tapi hari ini dia sedang mengunjungi klien di pusat kota London."
+        },
+        {
+          "en": "Raka has lived in Bandung for six years, and he moved there in 2020.",
+          "arti": "Raka sudah tinggal di Bandung selama enam tahun, dan dia pindah ke sana pada 2020."
+        },
+        {
+          "en": "While we were having coffee, Dimas told us that he had accepted a job in Sydney.",
+          "arti": "Saat kami sedang minum kopi, Dimas memberi tahu kami bahwa dia sudah menerima pekerjaan di Sydney."
+        },
+        {
+          "en": "Lila has been writing all morning, and she has already finished two chapters.",
+          "arti": "Lila sudah menulis sepanjang pagi, dan dia sudah menyelesaikan dua bab."
+        },
+        {
+          "en": "Look at the time! If we don't leave now, we're going to miss the train.",
+          "arti": "Lihat jamnya! Kalau kita tidak berangkat sekarang, kita bakal ketinggalan kereta."
+        },
+        {
+          "en": "Don't carry all those bags alone — I'll take the heavy one for you.",
+          "arti": "Jangan bawa semua tas itu sendirian — biar aku bawakan yang berat untukmu."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I have visited Melbourne last December.",
+          "right": "I visited Melbourne last December.",
+          "note": "Last December adalah waktu lampau yang sudah selesai, jadi wajib past simple, bukan present perfect."
+        },
+        {
+          "wrong": "When I was getting home, my flatmate already cooked dinner.",
+          "right": "When I got home, my flatmate had already cooked dinner.",
+          "note": "Tiba di rumah adalah kejadian singkat (got home), dan memasak selesai lebih dulu (had already cooked)."
+        },
+        {
+          "wrong": "Budi works at that bank since 2021.",
+          "right": "Budi has worked at that bank since 2021.",
+          "note": "Since 2021 menghubungkan masa lalu ke sekarang, jadi wajib memakai present perfect (has worked / has been working)."
+        },
+        {
+          "wrong": "Wait a second, I am going to check the schedule for you.",
+          "right": "Wait a second, I'll check the schedule for you.",
+          "note": "Tawaran spontan saat itu juga memakai will, bukan be going to."
+        }
+      ],
+      "links": [
+        "l1u11",
+        "l2u12",
+        "l3u01",
+        "l4u01"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Lila ___ in Jakarta for five years before she moved to Melbourne.",
+          "options": [
+            "has lived",
+            "had lived",
+            "is living"
+          ],
+          "answer": 1,
+          "explain": "Tinggal di Jakarta terjadi sebelum kejadian lampau lain (before she moved), jadi memakai past perfect: had lived."
+        },
+        {
+          "type": "choice",
+          "q": "I'm sorry I'm late! How long ___ here?",
+          "options": [
+            "are you waiting",
+            "did you wait",
+            "have you been waiting"
+          ],
+          "answer": 2,
+          "explain": "Menanyakan durasi yang dimulai sebelumnya dan masih berlangsung sampai sekarang memakai present perfect continuous."
+        },
+        {
+          "type": "fill",
+          "q": "While Raka ___ dinner, Sari set the table. (cook)",
+          "answer": [
+            "was cooking"
+          ],
+          "explain": "Aktivitas latar yang sedang berjalan di masa lalu memakai past continuous: was cooking."
+        },
+        {
+          "type": "fix",
+          "q": "Dimas has graduated from university three years ago.",
+          "answer": [
+            "Dimas graduated from university three years ago."
+          ],
+          "explain": "Three years ago adalah waktu lampau yang sudah selesai, jadi harus past simple: graduated."
+        },
+        {
+          "type": "transform",
+          "q": "Budi works in Surabaya.",
+          "task": "Tambahkan 'since 2022' dan ubah tense-nya agar tepat",
+          "answer": [
+            "Budi has worked in Surabaya since 2022.",
+            "Budi's worked in Surabaya since 2022.",
+            "Budi has been working in Surabaya since 2022.",
+            "Budi's been working in Surabaya since 2022."
+          ],
+          "explain": "Dengan since 2022, present simple berubah menjadi present perfect (has worked) atau present perfect continuous (has been working)."
+        },
+        {
+          "type": "transform",
+          "q": "Sari arrived at the office. The meeting started ten minutes earlier.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan 'When Sari arrived at the office,'",
+          "answer": [
+            "When Sari arrived at the office, the meeting had started ten minutes earlier.",
+            "When Sari arrived at the office, the meeting had already started ten minutes earlier."
+          ],
+          "explain": "Rapat mulai lebih dulu daripada Sari tiba, jadi memakai past perfect: had started."
+        },
+        {
+          "type": "transform",
+          "q": "Raka checks his phone.",
+          "task": "Ubah menjadi latar masa lalu yang terpotong oleh 'when the bus arrived'",
+          "answer": [
+            "Raka was checking his phone when the bus arrived.",
+            "When the bus arrived, Raka was checking his phone."
+          ],
+          "explain": "Aksi latar yang terpotong memakai past continuous: was checking."
+        },
+        {
+          "type": "transform",
+          "q": "We plan to visit Bali next August.",
+          "task": "Tulis ulang memakai 'be going to' tanpa kata 'plan'",
+          "answer": [
+            "We are going to visit Bali next August.",
+            "We're going to visit Bali next August."
+          ],
+          "explain": "Niat atau rencana masa depan memakai be going to + V1: are going to visit."
+        },
+        {
+          "type": "build",
+          "q": "Aku sudah tinggal di sini sejak 2023, tapi tahun depan aku akan pindah ke Sydney.",
+          "hint": [
+            "I",
+            "live",
+            "here",
+            "since 2023",
+            "but",
+            "next year",
+            "move",
+            "to Sydney"
+          ],
+          "answer": [
+            "I have lived here since 2023, but next year I am going to move to Sydney.",
+            "I've lived here since 2023, but next year I'm going to move to Sydney.",
+            "I have been living here since 2023, but next year I am going to move to Sydney.",
+            "I've been living here since 2023, but next year I'm going to move to Sydney.",
+            "I have lived here since 2023, but I am going to move to Sydney next year.",
+            "I've lived here since 2023, but I'm going to move to Sydney next year.",
+            "I have lived here since 2023, but I am moving to Sydney next year.",
+            "I've lived here since 2023, but I'm moving to Sydney next year.",
+            "I have lived here since 2023, but next year I am moving to Sydney.",
+            "I've lived here since 2023, but next year I'm moving to Sydney."
+          ],
+          "explain": "Since 2023 memakai present perfect (have lived / have been living), dan rencana tahun depan memakai am going to move atau am moving."
+        },
+        {
+          "type": "build",
+          "q": "Lila biasanya tidak minum kopi, tapi kemarin dia minum satu cangkir karena dia belum tidur.",
+          "hint": [
+            "Lila",
+            "usually",
+            "not drink",
+            "coffee",
+            "but",
+            "yesterday",
+            "she",
+            "have",
+            "a cup",
+            "because",
+            "not sleep"
+          ],
+          "answer": [
+            "Lila doesn't usually drink coffee, but yesterday she had a cup because she hadn't slept.",
+            "Lila does not usually drink coffee, but yesterday she had a cup because she had not slept.",
+            "Lila usually doesn't drink coffee, but yesterday she had a cup because she hadn't slept.",
+            "Lila usually does not drink coffee, but yesterday she had a cup because she had not slept.",
+            "Lila doesn't usually drink coffee, but she had a cup yesterday because she hadn't slept.",
+            "Lila usually doesn't drink coffee, but she had a cup yesterday because she hadn't slept."
+          ],
+          "explain": "Tiga tense dalam satu kalimat: kebiasaan (doesn't usually drink), kejadian kemarin (had), dan sebab sebelumnya (hadn't slept)."
+        },
+        {
+          "type": "build",
+          "q": "Saat Budi sedang berjalan ke stasiun, dia menyadari dia sudah meninggalkan payungnya di rumah.",
+          "hint": [
+            "while",
+            "Budi",
+            "walk",
+            "to the station",
+            "he",
+            "realise",
+            "leave",
+            "his umbrella",
+            "at home"
+          ],
+          "answer": [
+            "While Budi was walking to the station, he realised he had left his umbrella at home.",
+            "While Budi was walking to the station, he realised that he had left his umbrella at home.",
+            "Budi realised he had left his umbrella at home while he was walking to the station.",
+            "Budi realised that he had left his umbrella at home while he was walking to the station."
+          ],
+          "explain": "Latar sedang jalan (was walking), kejadian pemotong (realised), dan kejadian lebih dulu (had left)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 1 paragraf pendek (4 kalimat) tentang perjalanan belajarmu atau kariermu yang menggabungkan minimal 4 tense berbeda: present simple, present perfect (simple/continuous), past simple, dan satu bentuk masa depan.",
+          "count": 4,
+          "pattern": "Gabungan Present + Perfect + Past + Future",
+          "checklist": [
+            "Ada fakta/kebiasaan sekarang (present simple).",
+            "Ada durasi atau pengalaman sampai sekarang (present perfect / continuous).",
+            "Ada satu kejadian spesifik di masa lalu (past simple).",
+            "Ada rencana atau jadwal masa depan (going to / present continuous / will)."
+          ],
+          "samples": [
+            {
+              "en": "I work as a designer in Jakarta, and I have been studying English for two years.",
+              "arti": "Aku bekerja sebagai desainer di Jakarta, dan aku sudah belajar bahasa Inggris selama dua tahun."
+            },
+            {
+              "en": "Last month I took a practice IELTS test and scored 6.5.",
+              "arti": "Bulan lalu aku mengikuti tes latihan IELTS dan mendapat skor 6,5."
+            },
+            {
+              "en": "Before that test, I had never practised speaking with a timer.",
+              "arti": "Sebelum tes itu, aku belum pernah berlatih speaking dengan pengatur waktu."
+            },
+            {
+              "en": "I am going to focus on writing this month because I am taking the real exam in November.",
+              "arti": "Aku berencana fokus pada writing bulan ini karena aku akan mengikuti ujian aslinya di bulan November."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

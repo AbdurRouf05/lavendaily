@@ -1,0 +1,2295 @@
+{
+  "stage": "D",
+  "title": "Menggabungkan kalimat",
+  "subtitle": "Konjungsi, klausa waktu, relative clause, conditional, reported speech, noun clause, dan konsesi",
+  "cefr": "B1-B2",
+  "lessons": [
+    {
+      "id": "g22",
+      "title": "and / but / so / because: kalimat majemuk",
+      "titleEn": "Compound and reason sentences: and, but, so, because",
+      "goal": "Bisa menggabungkan dua gagasan dengan and, but, so, dan because tanpa jebakan ganda seperti because...so.",
+      "summary": "Pakai and, but, so untuk menyambung dua kalimat setara, dan because untuk menjelaskan sebab. Dalam bahasa Inggris, pilih salah satu antara because atau so, jangan pakai keduanya dalam satu kalimat.",
+      "explain": [
+        "Kalau semua kalimatmu pendek-pendek dan terpisah, tulisanmu terdengar patah-patah. Dengan **and** (menambah), **but** (kontras), **so** (akibat), dan **because** (sebab), kamu bisa menyambung dua gagasan menjadi satu kalimat yang mengalir. Di IELTS, kemampuan menyambung klausa dengan rapi adalah langkah pertama keluar dari kalimat sederhana.",
+        "Tiga kata pertama — **and**, **but**, dan **so** — adalah *coordinating conjunctions* yang menyambung dua kalimat setara (masing-masing bisa berdiri sendiri). Biasanya ada koma sebelum **but** dan **so** jika dua-duanya punya subjek dan kata kerja lengkap: `Raka wanted to go out, but Lila was too tired.` `It was raining heavily, so we stayed indoors.`",
+        "**Because** berbeda karena ia memperkenalkan anak kalimat sebab (*subordinate clause*). Kamu bisa menaruhnya di tengah tanpa koma (`We stayed indoors because it was raining`), atau di awal kalimat dengan koma di tengah (`Because it was raining, we stayed indoors`).",
+        "Perbedaan besar dengan bahasa Indonesia adalah larangan **konjungsi ganda**. Dalam bahasa Indonesia kita sering berkata *'Karena macet, jadi saya telat'*. Dalam bahasa Inggris, **because** dan **so** tidak boleh muncul bersamaan dalam satu kalimat. Pilih salah satu saja: `Because the traffic was bad, I was late.` atau `The traffic was bad, so I was late.`",
+        "Bedakan juga **because** dan **because of**. **Because** selalu diikuti kalimat lengkap (subjek + kata kerja): `because it was raining`. **Because of** diikuti kata benda atau frasa benda: `because of the rain`. Jangan tulis `because the rain` tanpa kata kerja."
+      ],
+      "formula": [
+        {
+          "label": "Setara (and / but / so)",
+          "pattern": "Klausa 1, + and/but/so + Klausa 2",
+          "example": "The flat is small, but it's very comfortable."
+        },
+        {
+          "label": "Sebab di belakang",
+          "pattern": "Klausa hasil + because + Klausa sebab",
+          "example": "Lila took a taxi because she was running late."
+        },
+        {
+          "label": "Sebab di depan",
+          "pattern": "Because + Klausa sebab, + Klausa hasil",
+          "example": "Because the café was full, we went somewhere else."
+        },
+        {
+          "label": "Sebab + benda",
+          "pattern": "Klausa hasil + because of + Noun / V-ing",
+          "example": "The flight was delayed because of the heavy fog."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kata",
+          "Fungsi",
+          "Diikuti oleh",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "and",
+            "menambah gagasan",
+            "klausa / frasa",
+            "Dimas cooked dinner and Sari washed up."
+          ],
+          [
+            "but",
+            "kontras langsung",
+            "klausa / frasa",
+            "I studied hard, but the test was still tricky."
+          ],
+          [
+            "so",
+            "akibat / hasil",
+            "klausa lengkap",
+            "It was freezing, so Budi wore two jumpers."
+          ],
+          [
+            "because",
+            "alasan / sebab",
+            "klausa lengkap (S + V)",
+            "We stayed home because it was pouring."
+          ],
+          [
+            "because of",
+            "alasan (benda)",
+            "kata benda / V-ing",
+            "We stayed home because of the rain."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Raka finished his shift early, so he met Lila at the station.",
+          "arti": "Raka selesai kerja lebih awal, jadi dia menemui Lila di stasiun."
+        },
+        {
+          "en": "The restaurant looked quiet, but the food was brilliant.",
+          "arti": "Restorannya terlihat sepi, tapi makanannya enak sekali."
+        },
+        {
+          "en": "Sari moved to Melbourne because she got a scholarship there.",
+          "arti": "Sari pindah ke Melbourne karena dia mendapat beasiswa di sana."
+        },
+        {
+          "en": "Because the train was cancelled, Dimas had to take the bus.",
+          "arti": "Karena keretanya dibatalkan, Dimas terpaksa naik bus."
+        },
+        {
+          "en": "We couldn't hear the announcement because of the noise.",
+          "arti": "Kami tidak bisa mendengar pengumumannya karena suara bising itu."
+        },
+        {
+          "en": "Budi packed his laptop and checked his passport before leaving.",
+          "arti": "Budi mengemas laptopnya dan mengecek paspornya sebelum berangkat."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Because I was exhausted, so I went to bed early.",
+          "right": "Because I was exhausted, I went to bed early.",
+          "note": "Jangan gabungkan because dan so dalam satu kalimat. Pilih salah satu: pakai because di depan, atau hapus because dan pakai so di tengah."
+        },
+        {
+          "wrong": "We stayed indoors because the heavy rain.",
+          "right": "We stayed indoors because of the heavy rain.",
+          "note": "The heavy rain adalah frasa benda tanpa kata kerja, jadi wajib memakai because of. Kalau mau memakai because, lengkapi dengan subjek dan kata kerja: because it was raining heavily."
+        },
+        {
+          "wrong": "Lila loves London, she hates the winter weather.",
+          "right": "Lila loves London, but she hates the winter weather.",
+          "note": "Dua kalimat lengkap tidak boleh disambung hanya dengan koma (comma splice). Tambahkan kata penghubung seperti but, atau pisahkan dengan titik."
+        },
+        {
+          "wrong": "I was hungry because I made some noodles.",
+          "right": "I was hungry, so I made some noodles.",
+          "note": "Perhatikan arah sebab-akibat. Lapar adalah sebab dan masak mi adalah akibat, jadi pakai so. Because selalu berdiri tepat di depan sebabnya."
+        }
+      ],
+      "links": [
+        "l3u12"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "The flat in Perth is quite small, ___ it is close to the train station.",
+          "options": [
+            "so",
+            "but",
+            "because",
+            "because of"
+          ],
+          "answer": 1,
+          "explain": "Ada kontras antara ukuran apartemen yang kecil dan lokasinya yang dekat stasiun, jadi pakai but."
+        },
+        {
+          "type": "choice",
+          "q": "The picnic was cancelled ___ the sudden storm.",
+          "options": [
+            "because",
+            "so",
+            "because of",
+            "but"
+          ],
+          "answer": 2,
+          "explain": "The sudden storm adalah frasa benda tanpa kata kerja, sehingga memakai because of."
+        },
+        {
+          "type": "fill",
+          "q": "Raka forgot his umbrella, ___ he got completely soaked on the way home.",
+          "answer": [
+            "so"
+          ],
+          "explain": "Basah kuyup adalah akibat dari lupa membawa payung, jadi gunakan so."
+        },
+        {
+          "type": "fix",
+          "q": "Because Budi missed the last bus, so he walked home.",
+          "answer": [
+            "Because Budi missed the last bus, he walked home.",
+            "Budi missed the last bus, so he walked home."
+          ],
+          "explain": "Because dan so tidak boleh dipakai bersamaan dalam satu kalimat. Pilih salah satu."
+        },
+        {
+          "type": "transform",
+          "q": "Lila was feeling unwell. She stayed at home.",
+          "task": "Gabungkan menjadi satu kalimat dengan so",
+          "answer": [
+            "Lila was feeling unwell, so she stayed at home.",
+            "Lila was feeling unwell, so she stayed home."
+          ],
+          "explain": "So diletakkan sebelum akibat (she stayed at home), didahului koma."
+        },
+        {
+          "type": "transform",
+          "q": "The café was noisy, so we moved to the library.",
+          "task": "Tulis ulang memakai because di tengah kalimat",
+          "answer": [
+            "We moved to the library because the café was noisy.",
+            "We moved to the library because the cafe was noisy."
+          ],
+          "explain": "Because selalu diikuti klausa sebab (the café was noisy), jadi hasil diletakkan di depan."
+        },
+        {
+          "type": "transform",
+          "q": "We arrived late because the traffic was terrible.",
+          "task": "Ubah bagian sebab memakai because of + frasa benda",
+          "answer": [
+            "We arrived late because of the terrible traffic."
+          ],
+          "explain": "Ubah klausa 'the traffic was terrible' menjadi frasa benda 'the terrible traffic' setelah because of."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas wanted to buy the jacket. It was far too expensive.",
+          "task": "Gabungkan menjadi satu kalimat dengan but",
+          "answer": [
+            "Dimas wanted to buy the jacket, but it was far too expensive."
+          ],
+          "explain": "Dua gagasan yang berlawanan disambung dengan koma + but."
+        },
+        {
+          "type": "build",
+          "q": "Sari sangat lelah, jadi dia tidak ikut makan malam.",
+          "hint": [
+            "Sari",
+            "very tired",
+            "so",
+            "join",
+            "dinner"
+          ],
+          "answer": [
+            "Sari was very tired, so she didn't join dinner.",
+            "Sari was very tired, so she did not join dinner.",
+            "Sari was very tired, so she didn't join us for dinner.",
+            "Sari was very tired, so she did not join us for dinner."
+          ],
+          "explain": "Gunakan past simple (was, didn't join) dan sambungkan sebab ke akibat dengan koma + so."
+        },
+        {
+          "type": "build",
+          "q": "Karena cuacanya dingin, Raka memakai jaket tebal.",
+          "hint": [
+            "because",
+            "the weather",
+            "cold",
+            "Raka",
+            "wear",
+            "thick jacket"
+          ],
+          "answer": [
+            "Because the weather was cold, Raka wore a thick jacket.",
+            "Because it was cold, Raka wore a thick jacket.",
+            "Raka wore a thick jacket because the weather was cold.",
+            "Raka wore a thick jacket because it was cold."
+          ],
+          "explain": "Jika because di awal kalimat, beri koma sebelum klausa utama; jangan tambahkan so."
+        },
+        {
+          "type": "build",
+          "q": "Penerbangan itu ditunda karena cuaca buruk.",
+          "hint": [
+            "the flight",
+            "delayed",
+            "because of",
+            "bad weather"
+          ],
+          "answer": [
+            "The flight was delayed because of the bad weather.",
+            "The flight was delayed because of bad weather."
+          ],
+          "explain": "Bad weather adalah frasa benda, jadi gunakan because of."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang hari atau minggu terakhirmu, masing-masing memakai but, so, dan because (atau because of).",
+          "count": 3,
+          "pattern": "Klausa 1, but/so Klausa 2  |  Klausa 1 because Klausa 2",
+          "checklist": [
+            "Tidak ada kalimat yang memakai because dan so sekaligus.",
+            "Because diikuti subjek + kata kerja, sedangkan because of diikuti kata benda.",
+            "Ada koma sebelum but atau so saat menyambung dua kalimat lengkap."
+          ],
+          "samples": [
+            {
+              "en": "I planned to jog this morning, but it started raining at six.",
+              "arti": "Saya berencana lari pagi ini, tapi hujan mulai turun jam enam."
+            },
+            {
+              "en": "The supermarket was crowded, so we bought groceries online instead.",
+              "arti": "Supermarketnya ramai, jadi kami belanja kebutuhan dapur secara online saja."
+            },
+            {
+              "en": "I felt much calmer because I finished my report before lunch.",
+              "arti": "Saya merasa jauh lebih tenang karena saya menyelesaikan laporan sebelum makan siang."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g23",
+      "title": "Klausa waktu: when / while / before / after / as soon as",
+      "titleEn": "Time clauses: when, while, before, after, as soon as",
+      "goal": "Bisa merangkai dua kejadian berdasarkan urutan atau kesamaan waktu, termasuk untuk rencana masa depan tanpa salah menaruh will.",
+      "summary": "Klausa waktu (when, while, before, after, as soon as, until) menunjukkan kapan sesuatu terjadi. Aturan emasnya: untuk masa depan, klausa waktu tetap memakai present simple, bukan will.",
+      "explain": [
+        "Klausa waktu membantu kamu menjelaskan hubungan waktu antara dua kejadian: mana yang terjadi duluan (**before**, **after**), mana yang langsung menyusul (**as soon as**), mana yang berlangsung bersamaan (**while**), atau batas akhirnya (**until**).",
+        "Aturan terpenting yang sering menjebak penutur Indonesia adalah **masa depan tanpa will**. Saat membicarakan masa depan, klausa utama memakai `will` (atau imperative/going to), tetapi bagian setelah **when, before, after, as soon as, until** wajib memakai **present simple**: `I'll text you as soon as I land.` Bukan `as soon as I will land`. Dalam bahasa Indonesia kita berpikir *'nanti begitu saya akan mendarat'*, tapi bahasa Inggris tidak mengulang `will` di dalam klausa waktu.",
+        "Untuk cerita masa lalu, perhatikan beda **when** dan **while**. **While** biasanya diikuti **past continuous** untuk kegiatan yang sedang berlangsung agak lama (`while I was cooking`), sedangkan **when** sering diikuti **past simple** untuk kejadian singkat yang memotongnya (`when the lights went out`).",
+        "Jika subjek kedua klausa sama, **before** dan **after** bisa langsung diikuti **V-ing** supaya kalimat lebih ringkas dan natural: `Before leaving the house, Raka checked the windows.` Ini sama artinya dengan `Before he left the house, Raka checked the windows.`",
+        "Soal tanda baca: kalau klausa waktu ditaruh di **depan**, beri koma di tengah (`After we finished dinner, we went for a walk.`). Kalau klausa waktu di **belakang**, tidak perlu koma (`We went for a walk after we finished dinner.`)."
+      ],
+      "formula": [
+        {
+          "label": "Masa depan",
+          "pattern": "will / going to + V1 + when/as soon as/before/after + Present Simple",
+          "example": "I'll call you as soon as I arrive at the airport."
+        },
+        {
+          "label": "Masa lalu (interupsi)",
+          "pattern": "Past Continuous + when + Past Simple  |  While + Past Continuous, + Past Simple",
+          "example": "While Lila was revising, her phone rang."
+        },
+        {
+          "label": "Ringkas (subjek sama)",
+          "pattern": "Before / After + V-ing, + S + V",
+          "example": "Before submitting the form, check every detail."
+        }
+      ],
+      "table": {
+        "head": [
+          "Penghubung",
+          "Arti / Nuansa",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "when",
+            "ketika / saat",
+            "Call me when you get home."
+          ],
+          [
+            "while",
+            "selama / sembari (durasi)",
+            "Dimas listened to a podcast while he was jogging."
+          ],
+          [
+            "before",
+            "sebelum",
+            "Finish your coffee before it gets cold."
+          ],
+          [
+            "after",
+            "setelah",
+            "After we moved to Sydney, we bought a second-hand bike."
+          ],
+          [
+            "as soon as",
+            "segera setelah / begitu",
+            "I'll send the files as soon as I reach the office."
+          ],
+          [
+            "until",
+            "sampai / hingga",
+            "Wait here until the rain stops."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "I'll message you as soon as the train reaches Edinburgh.",
+          "arti": "Saya akan mengabarimu begitu keretanya sampai di Edinburgh."
+        },
+        {
+          "en": "While Raka was making tea, Lila unpacked the groceries.",
+          "arti": "Sembari Raka membuat teh, Lila membereskan belanjaan."
+        },
+        {
+          "en": "Before moving to Perth, Sari worked in Bandung for four years.",
+          "arti": "Sebelum pindah ke Perth, Sari bekerja di Bandung selama empat tahun."
+        },
+        {
+          "en": "Please wait here until the receptionist calls your name.",
+          "arti": "Tolong tunggu di sini sampai resepsionis memanggil namamu."
+        },
+        {
+          "en": "When we arrived at the café, Budi was already sitting by the window.",
+          "arti": "Ketika kami tiba di kafe, Budi sudah duduk di dekat jendela."
+        },
+        {
+          "en": "After I finish this essay, I'm going to take a long nap.",
+          "arti": "Setelah saya menyelesaikan esai ini, saya mau tidur siang yang lama."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "I'll let you know when I will arrive in Jakarta.",
+          "right": "I'll let you know when I arrive in Jakarta.",
+          "note": "Setelah kata penghubung waktu (when, as soon as, before, after, until), jangan pernah memakai will. Pakai present simple walaupun waktunya masa depan."
+        },
+        {
+          "wrong": "As soon as she will finish work, she'll join us.",
+          "right": "As soon as she finishes work, she'll join us.",
+          "note": "Sama seperti when: setelah as soon as pakai present simple (finishes), bukan will finish."
+        },
+        {
+          "wrong": "Before leave the office, Dimas turned off the lights.",
+          "right": "Before leaving the office, Dimas turned off the lights.",
+          "note": "Jika tanpa subjek setelah before/after, kata kerjanya harus berbentuk V-ing (leaving), bukan kata kerja dasar."
+        },
+        {
+          "wrong": "Wait here until the bus will come.",
+          "right": "Wait here until the bus comes.",
+          "note": "Until adalah penghubung waktu, jadi diikuti present simple (comes), bukan will come."
+        }
+      ],
+      "links": [
+        "l2u12",
+        "l3u03"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Lila will email the client as soon as she ___ the final figures.",
+          "options": [
+            "will get",
+            "gets",
+            "got",
+            "is getting"
+          ],
+          "answer": 1,
+          "explain": "Di dalam klausa waktu dengan as soon as untuk masa depan, gunakan present simple (gets), bukan will get."
+        },
+        {
+          "type": "choice",
+          "q": "___ I was waiting for the tram, I bumped into an old friend from university.",
+          "options": [
+            "Until",
+            "After",
+            "While",
+            "As soon as"
+          ],
+          "answer": 2,
+          "explain": "While dipakai untuk kegiatan yang sedang berlangsung (past continuous: was waiting) saat kejadian lain terjadi."
+        },
+        {
+          "type": "fill",
+          "q": "Don't leave the room until the examiner ___ you to. (tell)",
+          "answer": [
+            "tells"
+          ],
+          "explain": "Setelah until untuk masa depan, pakai present simple. Subjek the examiner (tunggal) memakai tells."
+        },
+        {
+          "type": "order",
+          "words": [
+            "you",
+            "as",
+            "call",
+            "arrive.",
+            "I'll",
+            "soon",
+            "as",
+            "I"
+          ],
+          "answer": "I'll call you as soon as I arrive.",
+          "explain": "Klausa utama dengan will (I'll call you) diikuti klausa waktu present simple (as soon as I arrive)."
+        },
+        {
+          "type": "transform",
+          "q": "Raka finished his breakfast. Then he walked to the station.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan After",
+          "answer": [
+            "After Raka finished his breakfast, he walked to the station.",
+            "After finishing his breakfast, Raka walked to the station.",
+            "After Raka had finished his breakfast, he walked to the station."
+          ],
+          "explain": "Setelah After bisa memakai klausa lengkap (After Raka finished...) atau V-ing (After finishing...) karena subjeknya sama."
+        },
+        {
+          "type": "transform",
+          "q": "Before she leaves the flat, Sari always checks the gas stove.",
+          "task": "Ringkas klausa waktu memakai Before + V-ing",
+          "answer": [
+            "Before leaving the flat, Sari always checks the gas stove."
+          ],
+          "explain": "Karena subjek kedua klausa sama (Sari), 'Before she leaves' bisa diringkas menjadi 'Before leaving'."
+        },
+        {
+          "type": "transform",
+          "q": "The rain will stop. Then we will head to the park.",
+          "task": "Gabungkan memakai as soon as di tengah kalimat",
+          "answer": [
+            "We will head to the park as soon as the rain stops.",
+            "We'll head to the park as soon as the rain stops."
+          ],
+          "explain": "Klausa utama memakai will, sedangkan klausa setelah as soon as berubah menjadi present simple (stops)."
+        },
+        {
+          "type": "transform",
+          "q": "Budi was cooking dinner. The doorbell rang.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan While",
+          "answer": [
+            "While Budi was cooking dinner, the doorbell rang."
+          ],
+          "explain": "While mendahului kegiatan yang sedang berlangsung (was cooking), diikuti koma lalu kejadian singkat (the doorbell rang)."
+        },
+        {
+          "type": "build",
+          "q": "Saya akan meneleponmu begitu saya sampai di bandara.",
+          "hint": [
+            "call",
+            "as soon as",
+            "arrive",
+            "at the airport"
+          ],
+          "answer": [
+            "I'll call you as soon as I arrive at the airport.",
+            "I will call you as soon as I arrive at the airport.",
+            "I'll phone you as soon as I arrive at the airport.",
+            "I will phone you as soon as I arrive at the airport.",
+            "I'll call you as soon as I get to the airport.",
+            "I will call you as soon as I get to the airport."
+          ],
+          "explain": "Pakai will di klausa utama, lalu present simple (arrive / get) setelah as soon as."
+        },
+        {
+          "type": "build",
+          "q": "Sebelum tidur, Lila biasanya membaca selama dua puluh menit.",
+          "hint": [
+            "before",
+            "go to bed",
+            "Lila",
+            "usually",
+            "read",
+            "for twenty minutes"
+          ],
+          "answer": [
+            "Before going to bed, Lila usually reads for twenty minutes.",
+            "Before she goes to bed, Lila usually reads for twenty minutes.",
+            "Lila usually reads for twenty minutes before going to bed.",
+            "Lila usually reads for twenty minutes before she goes to bed."
+          ],
+          "explain": "Gunakan Before + V-ing (Before going to bed) atau Before + subjek + present simple (Before she goes to bed)."
+        },
+        {
+          "type": "build",
+          "q": "Tunggu di sini sampai hujan berhenti.",
+          "hint": [
+            "wait here",
+            "until",
+            "the rain",
+            "stop"
+          ],
+          "answer": [
+            "Wait here until the rain stops."
+          ],
+          "explain": "Kalimat perintah (Wait here) diikuti until + present simple (the rain stops)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang rutinitas atau rencanamu besok memakai when, before/after, dan as soon as.",
+          "count": 3,
+          "pattern": "When / As soon as + Present Simple, + S + will + V1",
+          "checklist": [
+            "Tidak ada kata will di dalam klausa waktu (setelah when, before, after, as soon as, until).",
+            "Jika klausa waktu di depan, ada koma di tengah kalimat.",
+            "Jika memakai before/after + V-ing, subjek di klausa utama adalah pelaku yang sama."
+          ],
+          "samples": [
+            {
+              "en": "As soon as I wake up tomorrow, I'll make a pot of coffee.",
+              "arti": "Begitu bangun besok, saya akan menyeduh kopi."
+            },
+            {
+              "en": "Before starting work, I'll review my vocabulary notes for fifteen minutes.",
+              "arti": "Sebelum mulai bekerja, saya akan mengulang catatan kosakata selama lima belas menit."
+            },
+            {
+              "en": "I'll go for a walk after I finish my afternoon meetings.",
+              "arti": "Saya akan jalan santai setelah rapat sore saya selesai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g24",
+      "title": "Relative clause: who / which / that / where",
+      "titleEn": "Relative clauses: who, which, that, where",
+      "goal": "Bisa menjelaskan orang, benda, atau tempat dengan relative clause secara rapi tanpa mengulang kata ganti.",
+      "summary": "Bahasa Indonesia memakai satu kata 'yang', sedangkan bahasa Inggris memisahkannya menjadi who (orang), which (benda), that (orang/benda), where (tempat), dan whose (milik). Jangan ulang kata ganti seperti him atau it di belakangnya.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata **yang** serba bisa: *teman yang tinggal di London*, *buku yang saya beli*, *kafe yang sering kita kunjungi*. Bahasa Inggris membagi fungsi itu: **who** untuk orang, **which** untuk benda dan hewan, **that** untuk orang atau benda dalam klausa penentu, **where** untuk tempat, dan **whose** untuk kepemilikan (*yang ...-nya*).",
+        "Kesalahan paling khas penutur Indonesia adalah **mengulang kata ganti objek**. Karena di Indonesia kita kadang bilang *'orang yang kemarin saya temui dia'* atau *'film yang kita tonton itu'*, banyak pelajar menulis `The book which I bought it was expensive.` Padahal **which** sudah mewakili *the book*. Jadi cukup: `The book which I bought was expensive.`",
+        "Kapan **who / which / that** boleh dihilangkan? Kalau kata itu menjadi **objek** (diikuti subjek baru), boleh dihilangkan: `The colleague (who/that) I met yesterday is from Surabaya.` Tapi kalau menjadi **subjek** (langsung diikuti kata kerja), wajib tetap ada: `The colleague who sits next to me is from Surabaya.`",
+        "Hati-hati membedakan **where** dan **which** untuk tempat. Pakai **where** jika sesuatu terjadi **di** tempat itu (= *in which*): `the café where we had lunch`. Pakai **which/that** jika tempat itu menjadi subjek atau objek langsung dari kata kerja: `the café which serves great scones` atau `the café which we visited` (bukan *where we visited*, karena *visit* tidak pakai *in*).",
+        "Ada juga **non-defining relative clause** yang diapit koma untuk memberi info tambahan pada sesuatu yang sudah jelas (seperti nama kota atau orang): `Yogyakarta, which is famous for its arts scene, is Lila's hometown.` Di jenis berkoma ini, **that** tidak boleh dipakai — wajib **who** atau **which**."
+      ],
+      "formula": [
+        {
+          "label": "Defining (subjek)",
+          "pattern": "Noun + who / which / that + V ...",
+          "example": "The nurse who looked after Budi was very kind."
+        },
+        {
+          "label": "Defining (objek)",
+          "pattern": "Noun + (who / which / that) + S + V ...",
+          "example": "The flat (that) Raka rented is near the river."
+        },
+        {
+          "label": "Tempat (where)",
+          "pattern": "Place + where + S + V ...",
+          "example": "That's the bakery where we bought the sourdough."
+        },
+        {
+          "label": "Non-defining (info ekstra)",
+          "pattern": "Noun, + who / which + ..., + V ...",
+          "example": "Dimas, who works in Sydney, is visiting us next week."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kata",
+          "Untuk",
+          "Boleh diganti that?",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "who",
+            "orang",
+            "Ya (tanpa koma)",
+            "The teacher who marked my essay gave clear feedback."
+          ],
+          [
+            "which",
+            "benda / hewan",
+            "Ya (tanpa koma)",
+            "The laptop which I use for work is five years old."
+          ],
+          [
+            "where",
+            "tempat (di mana)",
+            "Tidak",
+            "The park where we usually jog is closed today."
+          ],
+          [
+            "whose",
+            "kepemilikan",
+            "Tidak",
+            "I have a neighbour whose dog barks every morning."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "The woman who runs the corner shop knows everyone's name.",
+          "arti": "Perempuan yang mengelola toko sudut itu tahu nama semua orang."
+        },
+        {
+          "en": "This is the grammar book that helped me reach band 7.",
+          "arti": "Ini buku grammar yang membantuku mencapai band 7."
+        },
+        {
+          "en": "The café where Raka and Lila first met is still open.",
+          "arti": "Kafe tempat Raka dan Lila pertama kali bertemu masih buka."
+        },
+        {
+          "en": "The shoes I bought in Manchester are already worn out.",
+          "arti": "Sepatu yang saya beli di Manchester sudah mulai rusak."
+        },
+        {
+          "en": "Budi has a cousin whose husband works as an architect in Brisbane.",
+          "arti": "Budi punya sepupu yang suaminya bekerja sebagai arsitek di Brisbane."
+        },
+        {
+          "en": "Melbourne, which is known for its coffee culture, gets very chilly in July.",
+          "arti": "Melbourne, yang terkenal dengan budaya kopinya, terasa sangat dingin di bulan Juli."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "The person who I met him at the conference is from Bali.",
+          "right": "The person who I met at the conference is from Bali.",
+          "note": "Jangan ulang kata ganti objek (him). Kata who sudah mewakili the person."
+        },
+        {
+          "wrong": "The city where I visited last summer was Edinburgh.",
+          "right": "The city which I visited last summer was Edinburgh.",
+          "note": "Kita bilang 'visit a city' (objek langsung, tanpa in/at), jadi pakai which atau that, bukan where."
+        },
+        {
+          "wrong": "My sister, that lives in London, is coming home for Eid.",
+          "right": "My sister, who lives in London, is coming home for Eid.",
+          "note": "Setelah koma (non-defining relative clause), that tidak boleh dipakai. Gunakan who untuk orang dan which untuk benda."
+        },
+        {
+          "wrong": "I know a student which speaks four languages.",
+          "right": "I know a student who speaks four languages.",
+          "note": "Which tidak dipakai untuk orang. Pakai who (atau that dalam klausa penentu tanpa koma)."
+        }
+      ],
+      "links": [
+        "l3u06",
+        "l4u06"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Is that the café ___ you wrote your thesis?",
+          "options": [
+            "which",
+            "who",
+            "where",
+            "whose"
+          ],
+          "answer": 2,
+          "explain": "Kamu menulis tesis 'di' kafe itu (in the café), jadi pakai where."
+        },
+        {
+          "type": "choice",
+          "q": "Bandung, ___ sits in the mountains of West Java, has much cooler air than Jakarta.",
+          "options": [
+            "that",
+            "which",
+            "where",
+            "who"
+          ],
+          "answer": 1,
+          "explain": "Setelah koma (non-defining relative clause) untuk benda/tempat sebagai subjek kata kerja sits, wajib memakai which (bukan that)."
+        },
+        {
+          "type": "fill",
+          "q": "Sari works with a designer ___ brother lives in Adelaide.",
+          "answer": [
+            "whose"
+          ],
+          "explain": "Menunjukkan kepemilikan/hubungan keluarga ('yang saudara laki-lakinya'), jadi pakai whose."
+        },
+        {
+          "type": "fix",
+          "q": "The jacket which Raka ordered it online didn't fit.",
+          "answer": [
+            "The jacket which Raka ordered online didn't fit.",
+            "The jacket that Raka ordered online didn't fit.",
+            "The jacket Raka ordered online didn't fit.",
+            "The jacket which Raka ordered online did not fit.",
+            "The jacket that Raka ordered online did not fit.",
+            "The jacket Raka ordered online did not fit."
+          ],
+          "explain": "Hapus kata ganti it karena which sudah mewakili the jacket."
+        },
+        {
+          "type": "transform",
+          "q": "I spoke to a receptionist. She was very helpful.",
+          "task": "Gabungkan menjadi satu kalimat dengan relative clause (who/that)",
+          "answer": [
+            "The receptionist who I spoke to was very helpful.",
+            "The receptionist that I spoke to was very helpful.",
+            "The receptionist I spoke to was very helpful.",
+            "I spoke to a receptionist who was very helpful.",
+            "I spoke to a receptionist that was very helpful."
+          ],
+          "explain": "Gabungkan kedua kalimat dengan who atau that untuk merujuk pada a/the receptionist."
+        },
+        {
+          "type": "transform",
+          "q": "This is the park. We used to play badminton here.",
+          "task": "Gabungkan menjadi satu kalimat dengan where",
+          "answer": [
+            "This is the park where we used to play badminton."
+          ],
+          "explain": "Hapus kata here karena where sudah menggantikan 'di sini'."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas recommended a podcast. It was really interesting.",
+          "task": "Gabungkan menjadi satu kalimat dimulai dengan The podcast...",
+          "answer": [
+            "The podcast which Dimas recommended was really interesting.",
+            "The podcast that Dimas recommended was really interesting.",
+            "The podcast Dimas recommended was really interesting."
+          ],
+          "explain": "Pakai relative clause (which/that atau tanpa keduanya) untuk menjelaskan the podcast, tanpa mengulang it."
+        },
+        {
+          "type": "transform",
+          "q": "Lila has a colleague. Her accent is from Scotland.",
+          "task": "Gabungkan menjadi satu kalimat dengan whose",
+          "answer": [
+            "Lila has a colleague whose accent is from Scotland."
+          ],
+          "explain": "Ganti kata ganti milik Her dengan whose."
+        },
+        {
+          "type": "build",
+          "q": "Teman yang tinggal di Sydney akan mengunjungi kami bulan depan.",
+          "hint": [
+            "the friend",
+            "who",
+            "live",
+            "in Sydney",
+            "visit",
+            "next month"
+          ],
+          "answer": [
+            "The friend who lives in Sydney is going to visit us next month.",
+            "The friend who lives in Sydney will visit us next month.",
+            "The friend who lives in Sydney is visiting us next month.",
+            "The friend that lives in Sydney is going to visit us next month.",
+            "The friend that lives in Sydney will visit us next month.",
+            "The friend that lives in Sydney is visiting us next month."
+          ],
+          "explain": "Who lives in Sydney menjadi klausa penentu subjek (tidak boleh menghilangkan who)."
+        },
+        {
+          "type": "build",
+          "q": "Ini restoran tempat kami merayakan ulang tahun Budi.",
+          "hint": [
+            "this",
+            "the restaurant",
+            "where",
+            "celebrate",
+            "Budi's birthday"
+          ],
+          "answer": [
+            "This is the restaurant where we celebrated Budi's birthday."
+          ],
+          "explain": "Pakai where karena perayaan terjadi di restoran tersebut, dan gunakan past simple (celebrated)."
+        },
+        {
+          "type": "build",
+          "q": "Kursus yang saya ikuti tahun lalu sangat membantu.",
+          "hint": [
+            "the course",
+            "which / that",
+            "take",
+            "last year",
+            "very helpful"
+          ],
+          "answer": [
+            "The course which I took last year was very helpful.",
+            "The course that I took last year was very helpful.",
+            "The course I took last year was very helpful."
+          ],
+          "explain": "Karena the course adalah objek dari took, which/that boleh dipakai atau dihilangkan, dan jangan tambah it."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat untuk menjelaskan satu orang, satu benda, dan satu tempat penting dalam hidupmu memakai who, which/that, dan where.",
+          "count": 3,
+          "pattern": "Noun + who / which / that / where + ...",
+          "checklist": [
+            "Who dipakai untuk orang, which untuk benda, dan where untuk tempat.",
+            "Tidak ada kata ganti ganda (seperti him, it, atau there) di dalam relative clause.",
+            "Jika memakai koma (non-defining), gunakan who atau which, bukan that."
+          ],
+          "samples": [
+            {
+              "en": "My mentor, who used to work in London, gives me honest career advice.",
+              "arti": "Mentor saya, yang dulu bekerja di London, memberi nasihat karier yang jujur."
+            },
+            {
+              "en": "The notebook that I carry everywhere is full of IELTS phrases.",
+              "arti": "Buku catatan yang saya bawa ke mana-mana penuh dengan frasa IELTS."
+            },
+            {
+              "en": "There is a quiet library near my flat where I always go to study.",
+              "arti": "Ada perpustakaan tenang dekat apartemen saya tempat saya selalu belajar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g25",
+      "title": "Conditional 0 dan 1",
+      "titleEn": "Zero and first conditionals",
+      "goal": "Bisa membedakan fakta umum (Conditional 0) dengan kemungkinan nyata di masa depan (Conditional 1), serta memakai unless dengan tepat.",
+      "summary": "Conditional 0 memakai present simple di kedua sisi untuk fakta dan kebiasaan yang selalu benar. Conditional 1 memakai If + present simple, will + V1 untuk kemungkinan nyata di masa depan.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata **kalau** dipakai untuk semua situasi: fakta ilmiah (*kalau air dipanaskan, air mendidih*) maupun rencana masa depan (*kalau besok hujan, kita naik kereta*). Bahasa Inggris membedakan keduanya lewat bentuk kata kerja, yaitu **Zero Conditional** dan **First Conditional**.",
+        "**Zero Conditional** (`If + present simple, present simple`) dipakai untuk hal yang **selalu benar**: fakta umum, hukum alam, atau kebiasaan rutin. Contoh: `If you heat ice, it melts.` `If Raka drinks coffee after five, he can't sleep.` Di sini **if** hampir sama artinya dengan **when / whenever**.",
+        "**First Conditional** (`If + present simple, will + V1`) dipakai untuk situasi yang **nyata dan mungkin terjadi di masa depan**. Contoh: `If I score band 7, I'll apply to the university in Melbourne.` Selain `will`, klausa hasil juga bisa memakai modal lain seperti `can`, `might`, `should`, atau kalimat perintah (`If you see Dimas, tell him to call me`).",
+        "Aturan paling penting: **jangan pernah menaruh will di dalam klausa if** untuk Conditional 1. Tulis `If it rains tomorrow, we'll stay in`, bukan `If it will rain tomorrow`. Sama seperti klausa waktu di pelajaran sebelumnya, masa depan di klausa syarat tetap memakai present simple.",
+        "Kamu juga sering akan bertemu **unless**, yang artinya **if ... not** (kecuali jika / kalau tidak). Karena *unless* sudah bermakna negatif, jangan tambahkan *not* lagi di klausa itu: `Unless you hurry, we'll miss the train` (= `If you don't hurry, we'll miss the train`). Jangan tulis `Unless you don't hurry`."
+      ],
+      "formula": [
+        {
+          "label": "Conditional 0 (fakta)",
+          "pattern": "If + Present Simple, + Present Simple",
+          "example": "If you mix blue and yellow, you get green."
+        },
+        {
+          "label": "Conditional 1 (masa depan)",
+          "pattern": "If + Present Simple, + will / can / might + V1",
+          "example": "If Lila finishes early, she'll meet us for dinner."
+        },
+        {
+          "label": "Dengan unless",
+          "pattern": "Unless + Present Simple (positif), + will / won't + V1",
+          "example": "Unless we book today, the tickets will sell out."
+        }
+      ],
+      "table": {
+        "head": [
+          "Jenis",
+          "Klausa syarat (If)",
+          "Klausa hasil",
+          "Kapan dipakai"
+        ],
+        "rows": [
+          [
+            "Conditional 0",
+            "Present simple",
+            "Present simple",
+            "Fakta umum, kebiasaan rutin, hukum alam"
+          ],
+          [
+            "Conditional 1",
+            "Present simple",
+            "will / can / might / imperative",
+            "Kemungkinan nyata di masa depan"
+          ],
+          [
+            "Unless (= if not)",
+            "Present simple (positif)",
+            "will / won't / can't",
+            "Syarat negatif ('kalau tidak...')"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "If you leave milk out of the fridge, it goes off quickly.",
+          "arti": "Kalau kamu membiarkan susu di luar kulkas, susu cepat basi."
+        },
+        {
+          "en": "If Raka gets the job in Perth, they will move in September.",
+          "arti": "Kalau Raka mendapat pekerjaan di Perth, mereka akan pindah bulan September."
+        },
+        {
+          "en": "We might take the ferry if the weather clears up this afternoon.",
+          "arti": "Kami mungkin naik feri kalau cuacanya cerah sore ini."
+        },
+        {
+          "en": "Unless Sari submits the form by Friday, her application won't be processed.",
+          "arti": "Kalau Sari tidak mengirim formulir sebelum Jumat, lamarannya tidak akan diproses."
+        },
+        {
+          "en": "If I don't set two alarms, I always oversleep.",
+          "arti": "Kalau saya tidak menyetel dua alarm, saya selalu kesiangan."
+        },
+        {
+          "en": "If you need any help with the slides, let me know.",
+          "arti": "Kalau kamu butuh bantuan dengan salindianya, beri tahu saya."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "If it will rain tomorrow, we will cancel the barbecue.",
+          "right": "If it rains tomorrow, we will cancel the barbecue.",
+          "note": "Klausa if dalam Conditional 1 selalu memakai present simple (rains), bukan will rain."
+        },
+        {
+          "wrong": "Unless you don't practise speaking, your fluency won't improve.",
+          "right": "Unless you practise speaking, your fluency won't improve.",
+          "note": "Unless sudah berarti 'if ... not'. Menambahkan don't membuat maknanya terbalik (negatif ganda)."
+        },
+        {
+          "wrong": "If you will press this button, the machine starts.",
+          "right": "If you press this button, the machine starts.",
+          "note": "Fakta atau cara kerja alat memakai Conditional 0: present simple di kedua klausa."
+        },
+        {
+          "wrong": "If Dimas pass the interview, he'll celebrate with us.",
+          "right": "If Dimas passes the interview, he'll celebrate with us.",
+          "note": "Jangan lupa akhiran -s/-es pada present simple untuk subjek tunggal he/she/it (Dimas passes)."
+        }
+      ],
+      "links": [
+        "l3u03"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "If you ___ water to 100 degrees Celsius, it boils.",
+          "options": [
+            "will heat",
+            "heat",
+            "heated",
+            "are heating"
+          ],
+          "answer": 1,
+          "explain": "Ini fakta ilmiah (Conditional 0), jadi kedua klausa memakai present simple (heat ... boils)."
+        },
+        {
+          "type": "choice",
+          "q": "We won't catch the 8.15 train ___ we leave right now.",
+          "options": [
+            "if",
+            "unless",
+            "when",
+            "because"
+          ],
+          "answer": 1,
+          "explain": "Maknanya 'kalau kita tidak berangkat sekarang', jadi pakai unless (= if ... not)."
+        },
+        {
+          "type": "fill",
+          "q": "If Budi ___ enough money this year, he will visit Edinburgh. (save)",
+          "answer": [
+            "saves"
+          ],
+          "explain": "Conditional 1 memakai present simple di klausa if. Subjek Budi (he) memakai saves."
+        },
+        {
+          "type": "fix",
+          "q": "If Lila will study hard, she will pass the IELTS test.",
+          "answer": [
+            "If Lila studies hard, she will pass the IELTS test.",
+            "If Lila studies hard, she'll pass the IELTS test."
+          ],
+          "explain": "Hapus will di klausa if dan ubah menjadi present simple (studies)."
+        },
+        {
+          "type": "transform",
+          "q": "If you don't book a table, we won't get a seat.",
+          "task": "Tulis ulang memakai unless",
+          "answer": [
+            "Unless you book a table, we won't get a seat.",
+            "Unless you book a table, we will not get a seat."
+          ],
+          "explain": "Ganti 'If you don't book' menjadi 'Unless you book' (kata kerja positif setelah unless)."
+        },
+        {
+          "type": "transform",
+          "q": "If it rains this evening, we'll order takeaway.",
+          "task": "Balik urutan klausa (mulai dengan We'll...)",
+          "answer": [
+            "We'll order takeaway if it rains this evening.",
+            "We will order takeaway if it rains this evening."
+          ],
+          "explain": "Saat klausa utama di depan, tidak perlu koma sebelum if."
+        },
+        {
+          "type": "transform",
+          "q": "Unless Raka leaves now, he will be late for the meeting.",
+          "task": "Tulis ulang memakai If ... not",
+          "answer": [
+            "If Raka doesn't leave now, he will be late for the meeting.",
+            "If Raka does not leave now, he will be late for the meeting.",
+            "If Raka doesn't leave now, he'll be late for the meeting.",
+            "If Raka does not leave now, he'll be late for the meeting."
+          ],
+          "explain": "Unless Raka leaves = If Raka doesn't leave."
+        },
+        {
+          "type": "transform",
+          "q": "You don't water plants. They die.",
+          "task": "Gabungkan menjadi kalimat Conditional 0 dengan If",
+          "answer": [
+            "If you don't water plants, they die.",
+            "If you do not water plants, they die."
+          ],
+          "explain": "Fakta umum memakai present simple di kedua sisi: If + present simple, present simple."
+        },
+        {
+          "type": "build",
+          "q": "Kalau besok cuacanya cerah, kami akan pergi ke pantai.",
+          "hint": [
+            "if",
+            "the weather",
+            "sunny",
+            "tomorrow",
+            "go to the beach"
+          ],
+          "answer": [
+            "If the weather is sunny tomorrow, we'll go to the beach.",
+            "If the weather is sunny tomorrow, we will go to the beach.",
+            "If it's sunny tomorrow, we'll go to the beach.",
+            "If it is sunny tomorrow, we will go to the beach.",
+            "If it's sunny tomorrow, we will go to the beach.",
+            "If it is sunny tomorrow, we'll go to the beach.",
+            "We'll go to the beach if the weather is sunny tomorrow.",
+            "We will go to the beach if the weather is sunny tomorrow."
+          ],
+          "explain": "Klausa if memakai present simple (is sunny), klausa hasil memakai will go."
+        },
+        {
+          "type": "build",
+          "q": "Kalau saya minum kopi terlalu malam, saya tidak bisa tidur.",
+          "hint": [
+            "if",
+            "drink coffee",
+            "too late",
+            "can't sleep"
+          ],
+          "answer": [
+            "If I drink coffee too late, I can't sleep.",
+            "If I drink coffee too late, I cannot sleep.",
+            "I can't sleep if I drink coffee too late.",
+            "I cannot sleep if I drink coffee too late."
+          ],
+          "explain": "Kebiasaan yang selalu terjadi memakai Conditional 0 (present simple + can't sleep)."
+        },
+        {
+          "type": "build",
+          "q": "Kalau kamu tidak membawa paspormu, kamu tidak akan bisa naik pesawat.",
+          "hint": [
+            "unless",
+            "bring",
+            "your passport",
+            "won't be able to",
+            "board the plane"
+          ],
+          "answer": [
+            "Unless you bring your passport, you won't be able to board the plane.",
+            "Unless you bring your passport, you will not be able to board the plane.",
+            "If you don't bring your passport, you won't be able to board the plane.",
+            "If you do not bring your passport, you will not be able to board the plane."
+          ],
+          "explain": "Gunakan unless + kata kerja positif (bring) atau if + negatif (don't bring), lalu won't be able to."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat: satu fakta/kebiasaan tentang dirimu (Conditional 0), satu rencana akhir pekan (Conditional 1), dan satu kalimat dengan unless.",
+          "count": 3,
+          "pattern": "If + Present Simple, Present Simple / will + V1  |  Unless + Present Simple, ...",
+          "checklist": [
+            "Tidak ada will di dalam klausa if atau unless.",
+            "Setelah unless, kata kerjanya berbentuk positif (tidak ada don't/doesn't).",
+            "Ada koma saat klausa if/unless ditaruh di awal kalimat."
+          ],
+          "samples": [
+            {
+              "en": "If I skip breakfast, I lose focus before midday.",
+              "arti": "Kalau saya melewatkan sarapan, saya kehilangan fokus sebelum siang."
+            },
+            {
+              "en": "If I finish my work early on Saturday, I'll bake banana bread.",
+              "arti": "Kalau pekerjaan saya selesai cepat hari Sabtu, saya akan memanggang roti pisang."
+            },
+            {
+              "en": "Unless I review new words every week, I quickly forget them.",
+              "arti": "Kalau saya tidak mengulang kata-kata baru tiap minggu, saya cepat melupakannya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g26",
+      "title": "Conditional 2 dan 3",
+      "titleEn": "Second and third conditionals",
+      "goal": "Bisa membedakan pengandaian masa sekarang/depan yang tidak nyata (Conditional 2) dengan penyesalan masa lalu (Conditional 3).",
+      "summary": "Conditional 2 (If + past simple, would + V1) dipakai untuk pengandaian masa sekarang atau masa depan yang kecil kemungkinannya. Conditional 3 (If + had V3, would have V3) dipakai untuk membayangkan masa lalu yang berbeda.",
+      "explain": [
+        "Dalam bahasa Indonesia, kata **kalau** dan **seandainya** tidak mengubah bentuk kata kerja. Dalam bahasa Inggris, **memundurkan tense** adalah cara memberi tahu pendengar bahwa situasinya **tidak nyata** (pengandaian). Semakin mundur tense-nya, semakin jauh dari kenyataan.",
+        "**Second Conditional** (`If + past simple, would/could/might + V1`) dipakai untuk membayangkan masa sekarang atau masa depan yang **tidak nyata atau kecil kemungkinannya**: `If I lived near the beach, I would swim every morning.` Walaupun memakai *past simple* (`lived`), maknanya bukan masa lalu, melainkan sekarang (kenyataannya saya tidak tinggal dekat pantai). Untuk *to be*, bentuk formal dan standar IELTS adalah **were** untuk semua subjek: `If I were you, I'd accept the offer.`",
+        "**Third Conditional** (`If + had + V3, would/could/might have + V3`) dipakai untuk **masa lalu yang sudah lewat** dan tidak bisa diubah lagi — sering untuk penyesalan atau kelegaan: `If Raka had left ten minutes earlier, he would have caught the coach.` Kenyataannya dia berangkat telat dan ketinggalan bus.",
+        "Kesalahan paling umum penutur Indonesia adalah menaruh **would** di dalam klausa **if**: `If I would have more time...` atau `If I would have known...`. Ingat: **would** (dan *would have*) hanya hidup di klausa hasil, bukan di klausa **if**.",
+        "Hati-hati juga membaca singkatan **'d**: di klausa **if** sebelum V3, `'d` berarti **had** (`If I'd known` = `If I had known`). Di klausa hasil sebelum V1 atau `have V3`, `'d` berarti **would** (`I'd have told you` = `I would have told you`)."
+      ],
+      "formula": [
+        {
+          "label": "Conditional 2 (sekarang/depan tidak nyata)",
+          "pattern": "If + Past Simple (V2 / were), + would / could / might + V1",
+          "example": "If Lila had a car, she would drive to the mountains."
+        },
+        {
+          "label": "Saran (If I were you)",
+          "pattern": "If I were you, + I would / I'd + V1",
+          "example": "If I were you, I'd check the visa rules first."
+        },
+        {
+          "label": "Conditional 3 (masa lalu tidak nyata)",
+          "pattern": "If + had + V3, + would / could / might + have + V3",
+          "example": "If Budi had booked earlier, he would have saved fifty pounds."
+        }
+      ],
+      "table": {
+        "head": [
+          "Jenis",
+          "Waktu",
+          "Klausa If",
+          "Klausa hasil",
+          "Kenyataan"
+        ],
+        "rows": [
+          [
+            "Conditional 2",
+            "Sekarang / masa depan",
+            "Past simple (V2 / were)",
+            "would / could / might + V1",
+            "Tidak terjadi sekarang / kecil kemungkinannya"
+          ],
+          [
+            "Conditional 3",
+            "Masa lalu",
+            "Past perfect (had + V3)",
+            "would / could / might + have + V3",
+            "Sudah terjadi sebaliknya di masa lalu"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "If Raka spoke fluent Japanese, he would apply for the Tokyo office.",
+          "arti": "Seandainya Raka fasih berbahasa Jepang, dia akan melamar ke kantor Tokyo."
+        },
+        {
+          "en": "If I were you, I wouldn't spend all my savings on a new phone.",
+          "arti": "Kalau saya jadi kamu, saya tidak akan menghabiskan seluruh tabungan untuk ponsel baru."
+        },
+        {
+          "en": "We could travel more often if flights weren't so expensive.",
+          "arti": "Kami bisa bepergian lebih sering seandainya tiket pesawat tidak semahal itu."
+        },
+        {
+          "en": "If Sari had checked the weather forecast, she would have brought a raincoat.",
+          "arti": "Seandainya Sari mengecek prakiraan cuaca, dia pasti membawa jas hujan."
+        },
+        {
+          "en": "Dimas wouldn't have missed the deadline if his laptop hadn't crashed.",
+          "arti": "Dimas tidak akan melewatkan tenggat waktu seandainya laptopnya tidak rusak."
+        },
+        {
+          "en": "If they had known about the rail strike, they might have stayed in Manchester.",
+          "arti": "Seandainya mereka tahu soal mogok kereta itu, mereka mungkin tinggal di Manchester."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "If I would have more free time, I would learn pottery.",
+          "right": "If I had more free time, I would learn pottery.",
+          "note": "Jangan pernah memakai would di dalam klausa if. Conditional 2 memakai past simple (had) di klausa if, dan would hanya di klausa hasil."
+        },
+        {
+          "wrong": "If I would have known you were in London, I would have met you.",
+          "right": "If I had known you were in London, I would have met you.",
+          "note": "Di Conditional 3, klausa if memakai had + V3 (had known), bukan would have known."
+        },
+        {
+          "wrong": "If Budi studied harder last year, he would pass the exam.",
+          "right": "If Budi had studied harder last year, he would have passed the exam.",
+          "note": "Karena kejadiannya sudah lewat (last year), pakai Conditional 3 (had studied ... would have passed), bukan Conditional 2."
+        },
+        {
+          "wrong": "If I was you, I will take the scholarship.",
+          "right": "If I were you, I would take the scholarship.",
+          "note": "Jangan campur klausa if lampau dengan will. Untuk pengandaian, pasangkan dengan would, dan pakai If I were you dalam gaya standar."
+        }
+      ],
+      "links": [
+        "l3u04",
+        "l4u03"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "If Lila ___ closer to the city centre, she wouldn't need to commute for an hour.",
+          "options": [
+            "lives",
+            "lived",
+            "would live",
+            "had lived"
+          ],
+          "answer": 1,
+          "explain": "Ini pengandaian keadaan sekarang (Conditional 2): klausa if memakai past simple (lived)."
+        },
+        {
+          "type": "choice",
+          "q": "If we had left the house at seven, we ___ the traffic jam.",
+          "options": [
+            "would avoid",
+            "avoided",
+            "would have avoided",
+            "will avoid"
+          ],
+          "answer": 2,
+          "explain": "Klausa if memakai had left (Conditional 3), jadi klausa hasil memakai would have + V3 (would have avoided)."
+        },
+        {
+          "type": "fill",
+          "q": "If Raka ___ harder for the speaking test last month, he would have got band 7.5. (practise)",
+          "answer": [
+            "had practised",
+            "'d practised",
+            "had practiced",
+            "'d practiced"
+          ],
+          "explain": "Pengandaian masa lalu (last month) memakai Conditional 3: had + V3 (had practised)."
+        },
+        {
+          "type": "fix",
+          "q": "If Sari would have known about the discount, she would have bought two tickets.",
+          "answer": [
+            "If Sari had known about the discount, she would have bought two tickets.",
+            "If Sari'd known about the discount, she would have bought two tickets."
+          ],
+          "explain": "Ganti would have known di klausa if menjadi had known."
+        },
+        {
+          "type": "transform",
+          "q": "I don't have a garden, so I can't grow tomatoes.",
+          "task": "Ubah menjadi kalimat Conditional 2 dimulai dengan If I...",
+          "answer": [
+            "If I had a garden, I could grow tomatoes.",
+            "If I had a garden, I would grow tomatoes.",
+            "If I had a garden, I'd grow tomatoes."
+          ],
+          "explain": "Kenyataan sekarang negatif (don't have, can't) dibalik menjadi pengandaian positif dengan past simple (had) + could/would."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas forgot his charger, so his phone died during the trip.",
+          "task": "Ubah menjadi kalimat Conditional 3 dimulai dengan If Dimas...",
+          "answer": [
+            "If Dimas hadn't forgotten his charger, his phone wouldn't have died during the trip.",
+            "If Dimas had not forgotten his charger, his phone would not have died during the trip.",
+            "If Dimas hadn't forgotten his charger, his phone would not have died during the trip.",
+            "If Dimas had not forgotten his charger, his phone wouldn't have died during the trip."
+          ],
+          "explain": "Kenyataan masa lalu positif dibalik menjadi Conditional 3 negatif: had not forgotten ... would not have died."
+        },
+        {
+          "type": "transform",
+          "q": "I think you should check the contract carefully.",
+          "task": "Tulis ulang sebagai saran memakai If I were you...",
+          "answer": [
+            "If I were you, I would check the contract carefully.",
+            "If I were you, I'd check the contract carefully."
+          ],
+          "explain": "Pola memberi saran dengan Conditional 2: If I were you, I'd + V1."
+        },
+        {
+          "type": "transform",
+          "q": "We didn't book in advance, so we couldn't get a table.",
+          "task": "Ubah menjadi kalimat Conditional 3 dimulai dengan If we...",
+          "answer": [
+            "If we had booked in advance, we could have got a table.",
+            "If we'd booked in advance, we could have got a table.",
+            "If we had booked in advance, we would have got a table.",
+            "If we'd booked in advance, we would have got a table.",
+            "If we had booked in advance, we could have gotten a table.",
+            "If we'd booked in advance, we could have gotten a table.",
+            "If we had booked in advance, we would have gotten a table.",
+            "If we'd booked in advance, we would have gotten a table."
+          ],
+          "explain": "Conditional 3: If + had booked, we could/would have got a table."
+        },
+        {
+          "type": "build",
+          "q": "Kalau saya jadi kamu, saya akan menerima tawaran kerja di Brisbane itu.",
+          "hint": [
+            "if I were you",
+            "accept",
+            "the job offer",
+            "in Brisbane"
+          ],
+          "answer": [
+            "If I were you, I would accept the job offer in Brisbane.",
+            "If I were you, I'd accept the job offer in Brisbane."
+          ],
+          "explain": "Gunakan If I were you, I would / I'd + V1 (accept)."
+        },
+        {
+          "type": "build",
+          "q": "Seandainya Budi bangun lebih pagi, dia tidak akan ketinggalan kereta.",
+          "hint": [
+            "if",
+            "Budi",
+            "wake up",
+            "earlier",
+            "miss",
+            "the train"
+          ],
+          "answer": [
+            "If Budi had woken up earlier, he wouldn't have missed the train.",
+            "If Budi had woken up earlier, he would not have missed the train.",
+            "If Budi'd woken up earlier, he wouldn't have missed the train.",
+            "If Budi'd woken up earlier, he would not have missed the train."
+          ],
+          "explain": "Penyesalan masa lalu memakai Conditional 3: had woken up ... wouldn't have missed."
+        },
+        {
+          "type": "build",
+          "q": "Seandainya kami punya lebih banyak waktu, kami akan mengunjungi Yogyakarta.",
+          "hint": [
+            "if",
+            "we",
+            "have",
+            "more time",
+            "visit",
+            "Yogyakarta"
+          ],
+          "answer": [
+            "If we had more time, we would visit Yogyakarta.",
+            "If we had more time, we'd visit Yogyakarta.",
+            "We would visit Yogyakarta if we had more time.",
+            "We'd visit Yogyakarta if we had more time."
+          ],
+          "explain": "Pengandaian masa sekarang/depan memakai Conditional 2: If + had, would visit."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 2 kalimat pengandaian tentang hidupmu sekarang (Conditional 2) dan 2 kalimat tentang hal yang berbeda di masa lalu (Conditional 3).",
+          "count": 4,
+          "pattern": "If + V2/were, would + V1  |  If + had + V3, would have + V3",
+          "checklist": [
+            "Tidak ada kata would di dalam klausa if.",
+            "Conditional 2 memakai V2 (atau were) + would V1.",
+            "Conditional 3 memakai had V3 + would/could/might have V3."
+          ],
+          "samples": [
+            {
+              "en": "If I had a four-day working week, I would spend Fridays volunteering.",
+              "arti": "Seandainya saya bekerja empat hari seminggu, saya akan menghabiskan hari Jumat untuk kegiatan relawan."
+            },
+            {
+              "en": "If my flat had a balcony, I'd grow herbs and chillies.",
+              "arti": "Seandainya apartemen saya punya balkon, saya akan menanam rempah dan cabai."
+            },
+            {
+              "en": "If I had started reading English novels in high school, my vocabulary would have grown much faster.",
+              "arti": "Seandainya saya mulai membaca novel Inggris sejak SMA, kosakata saya pasti berkembang jauh lebih cepat."
+            },
+            {
+              "en": "We wouldn't have got lost if we had downloaded the offline map.",
+              "arti": "Kami tidak akan tersesat seandainya kami mengunduh peta luring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g27",
+      "title": "Reported speech",
+      "titleEn": "Reported speech: statements, questions, and requests",
+      "goal": "Bisa melaporkan pernyataan, pertanyaan, dan permintaan orang lain dengan perubahan tense, kata ganti, dan urutan kata yang tepat.",
+      "summary": "Saat melaporkan ucapan orang lain di masa lalu, mundurkan tense satu langkah, bedakan say dan tell, kembalikan pertanyaan ke urutan kalimat biasa (S + V), dan pakai told/asked + orang + (not) to V1 untuk perintah.",
+      "explain": [
+        "Dalam bahasa Indonesia, melaporkan ucapan orang lain terasa mudah karena kata kerjanya tidak berubah: *'Saya sibuk'* menjadi *Dia bilang dia sibuk*. Dalam bahasa Inggris, ketika kata pengantarnya lampau (`said`, `told`, `asked`), tense di dalam ucapan biasanya **mundur satu langkah** (*backshift*): `am/is` menjadi `was`, `work` menjadi `worked`, `will` menjadi `would`, `can` menjadi `could`, dan `past simple / present perfect` menjadi `had + V3`.",
+        "Perbedaan **say** dan **tell** sangat penting. **Tell** wajib diikuti **orang** yang diajak bicara: `Lila told me (that) she was tired.` **Say** tidak langsung diikuti orang: `Lila said (that) she was tired.` (atau `Lila said to me that...`). Jangan pernah menulis `Lila said me` atau `Lila told that...`.",
+        "Untuk **reported questions** (melaporkan pertanyaan), ada dua aturan kunci: (1) urutan kata kembali seperti **kalimat pernyataan biasa** (`subjek + kata kerja`), tanpa `do/does/did` dan tanpa tanda tanya; (2) untuk pertanyaan *yes/no*, tambahkan **if** atau **whether**. Jadi *'Where do you live?'* menjadi `He asked me where I lived.` dan *'Are you free?'* menjadi `She asked if I was free.`",
+        "Untuk **perintah dan permintaan**, polanya jauh lebih ringkas: **told / asked + orang + (not) to + V1**. Contoh: *'Please wait outside'* menjadi `She asked us to wait outside.` *'Don't touch the cable'* menjadi `He told me not to touch the cable.`",
+        "Jangan lupa menyesuaikan **kata ganti** (*I* menjadi *he/she*, *my* menjadi *his/her*) serta **penanda waktu dan tempat** jika konteksnya sudah berpindah: `today` menjadi `that day`, `tomorrow` menjadi `the next day`, `yesterday` menjadi `the day before`, dan `here` menjadi `there`."
+      ],
+      "formula": [
+        {
+          "label": "Pernyataan",
+          "pattern": "S + said (that) / told + Orang + (that) + Klausa (tense mundur)",
+          "example": "Raka told me he had finished the draft."
+        },
+        {
+          "label": "Pertanyaan Wh-",
+          "pattern": "S + asked (+ Orang) + Wh- + S + V (urutan biasa)",
+          "example": "She asked me where the nearest chemist was."
+        },
+        {
+          "label": "Pertanyaan Yes/No",
+          "pattern": "S + asked (+ Orang) + if / whether + S + V",
+          "example": "Dimas asked whether the flight was on time."
+        },
+        {
+          "label": "Perintah / Permintaan",
+          "pattern": "S + told / asked + Orang + (not) to + V1",
+          "example": "The tutor told us not to memorise essays."
+        }
+      ],
+      "table": {
+        "head": [
+          "Ucapan langsung",
+          "Reported speech",
+          "Contoh perubahan"
+        ],
+        "rows": [
+          [
+            "Present simple",
+            "Past simple",
+            "'I work here.' -> He said he worked there."
+          ],
+          [
+            "Present continuous",
+            "Past continuous",
+            "'I'm cooking.' -> She said she was cooking."
+          ],
+          [
+            "Past simple / Present perfect",
+            "Past perfect (had V3)",
+            "'I've sent it.' -> He said he had sent it."
+          ],
+          [
+            "will / can",
+            "would / could",
+            "'I'll call you.' -> She said she would call me."
+          ],
+          [
+            "Imperative",
+            "(not) to + V1",
+            "'Don't be late.' -> He told me not to be late."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Lila said that she was revising for her speaking exam.",
+          "arti": "Lila bilang bahwa dia sedang belajar untuk ujian speaking-nya."
+        },
+        {
+          "en": "Budi told me he had never been to Scotland before.",
+          "arti": "Budi memberitahuku bahwa dia belum pernah ke Skotlandia sebelumnya."
+        },
+        {
+          "en": "The interviewer asked Raka why he wanted to work in Melbourne.",
+          "arti": "Pewawancara menanyakan kepada Raka mengapa dia ingin bekerja di Melbourne."
+        },
+        {
+          "en": "Sari asked if we could meet at the café the next day.",
+          "arti": "Sari bertanya apakah kami bisa bertemu di kafe keesokan harinya."
+        },
+        {
+          "en": "The receptionist asked us to fill in the form at the desk.",
+          "arti": "Resepsionis meminta kami mengisi formulir di meja depan."
+        },
+        {
+          "en": "Dimas told his flatmate not to leave the front door unlocked.",
+          "arti": "Dimas menyuruh teman serumahnya untuk tidak membiarkan pintu depan tidak terkunci."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Raka said me that he would arrive late.",
+          "right": "Raka told me that he would arrive late.",
+          "note": "Say tidak boleh langsung diikuti objek orang (me). Pakai told me, atau hapus me menjadi Raka said that..."
+        },
+        {
+          "wrong": "She asked me where did I buy my coat.",
+          "right": "She asked me where I had bought my coat.",
+          "note": "Dalam reported question, hapus did dan pakai urutan kalimat biasa (subjek + kata kerja): where I had bought / where I bought."
+        },
+        {
+          "wrong": "He asked me am I ready for the interview.",
+          "right": "He asked me if I was ready for the interview.",
+          "note": "Pertanyaan yes/no wajib memakai if atau whether, lalu urutan biasa (I was), bukan urutan tanya (was I / am I)."
+        },
+        {
+          "wrong": "The doctor told me to not drink cold water.",
+          "right": "The doctor told me not to drink cold water.",
+          "note": "Dalam kalimat perintah negatif, not diletakkan SEBELUM to: not to drink, bukan to not drink."
+        }
+      ],
+      "links": [
+        "l3u10",
+        "l4u07"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Sari ___ us that the meeting had been moved to Thursday.",
+          "options": [
+            "said",
+            "told",
+            "spoke",
+            "talked"
+          ],
+          "answer": 1,
+          "explain": "Ada objek orang (us) tepat setelah kata kerja, jadi wajib memakai told."
+        },
+        {
+          "type": "choice",
+          "q": "The officer asked Dimas ___.",
+          "options": [
+            "how long was he staying",
+            "how long he was staying",
+            "how long did he stay",
+            "was he staying how long"
+          ],
+          "answer": 1,
+          "explain": "Reported question memakai urutan kalimat pernyataan biasa (S + V): how long he was staying."
+        },
+        {
+          "type": "fill",
+          "q": "Lila asked me ___ I had received her email. (if / whether)",
+          "answer": [
+            "if",
+            "whether"
+          ],
+          "explain": "Untuk melaporkan pertanyaan yes/no, gunakan if atau whether."
+        },
+        {
+          "type": "fix",
+          "q": "Budi said me he can't attend the workshop.",
+          "answer": [
+            "Budi told me he couldn't attend the workshop.",
+            "Budi told me that he couldn't attend the workshop.",
+            "Budi told me he could not attend the workshop.",
+            "Budi told me that he could not attend the workshop.",
+            "Budi said he couldn't attend the workshop.",
+            "Budi said that he couldn't attend the workshop."
+          ],
+          "explain": "Ganti said me menjadi told me (atau hapus me), dan mundurkan can't menjadi couldn't."
+        },
+        {
+          "type": "transform",
+          "q": "'I will send the invoice tomorrow,' Raka said.",
+          "task": "Ubah menjadi reported speech (mulai dengan Raka said...)",
+          "answer": [
+            "Raka said he would send the invoice the next day.",
+            "Raka said that he would send the invoice the next day.",
+            "Raka said he'd send the invoice the next day.",
+            "Raka said that he'd send the invoice the next day.",
+            "Raka said he would send the invoice the following day.",
+            "Raka said that he would send the invoice the following day."
+          ],
+          "explain": "I -> he, will -> would, tomorrow -> the next day / the following day."
+        },
+        {
+          "type": "transform",
+          "q": "'Where does Lila work?' Budi asked me.",
+          "task": "Ubah menjadi reported question (mulai dengan Budi asked me...)",
+          "answer": [
+            "Budi asked me where Lila worked."
+          ],
+          "explain": "Hapus does, kembalikan ke urutan biasa (Lila + verb), dan mundurkan present simple menjadi past simple (worked)."
+        },
+        {
+          "type": "transform",
+          "q": "'Did you enjoy the exhibition?' Sari asked Dimas.",
+          "task": "Ubah menjadi reported question (mulai dengan Sari asked Dimas...)",
+          "answer": [
+            "Sari asked Dimas if he had enjoyed the exhibition.",
+            "Sari asked Dimas whether he had enjoyed the exhibition.",
+            "Sari asked Dimas if he'd enjoyed the exhibition.",
+            "Sari asked Dimas whether he'd enjoyed the exhibition.",
+            "Sari asked Dimas if he enjoyed the exhibition.",
+            "Sari asked Dimas whether he enjoyed the exhibition."
+          ],
+          "explain": "Pertanyaan yes/no memakai if/whether, hapus did, ubah you -> he, dan mundurkan past simple menjadi had enjoyed."
+        },
+        {
+          "type": "transform",
+          "q": "'Don't forget to lock the back door,' Lila told Raka.",
+          "task": "Ubah menjadi reported command (mulai dengan Lila told Raka...)",
+          "answer": [
+            "Lila told Raka not to forget to lock the back door."
+          ],
+          "explain": "Perintah negatif memakai told + orang + not to + V1."
+        },
+        {
+          "type": "build",
+          "q": "Dimas memberitahuku bahwa dia sedang belajar untuk ujian IELTS.",
+          "hint": [
+            "Dimas",
+            "tell",
+            "me",
+            "study",
+            "for the IELTS exam"
+          ],
+          "answer": [
+            "Dimas told me that he was studying for the IELTS exam.",
+            "Dimas told me he was studying for the IELTS exam."
+          ],
+          "explain": "Pakai told me (bukan said me) dan mundurkan present continuous menjadi past continuous (was studying)."
+        },
+        {
+          "type": "build",
+          "q": "Sari bertanya kepada saya apakah saya suka tinggal di Melbourne.",
+          "hint": [
+            "Sari",
+            "ask",
+            "me",
+            "if / whether",
+            "like",
+            "living in Melbourne"
+          ],
+          "answer": [
+            "Sari asked me if I liked living in Melbourne.",
+            "Sari asked me whether I liked living in Melbourne."
+          ],
+          "explain": "Gunakan asked me + if/whether + urutan biasa (I liked)."
+        },
+        {
+          "type": "build",
+          "q": "Manajer meminta kami untuk datang sepuluh menit lebih awal.",
+          "hint": [
+            "the manager",
+            "ask",
+            "us",
+            "arrive",
+            "ten minutes early"
+          ],
+          "answer": [
+            "The manager asked us to arrive ten minutes early.",
+            "The manager asked us to come ten minutes early.",
+            "The manager asked us to arrive ten minutes earlier."
+          ],
+          "explain": "Permintaan dilaporkan dengan pola asked + orang + to + V1."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat yang melaporkan percakapanmu baru-baru ini: satu pernyataan (said/told), satu pertanyaan (asked), dan satu permintaan/saran (asked/told ... to).",
+          "count": 3,
+          "pattern": "S + told + orang + (that) ...  |  S + asked + orang + wh-/if + S + V  |  S + asked + orang + (not) to + V1",
+          "checklist": [
+            "Tell selalu diikuti objek orang, sedangkan say tidak langsung diikuti objek orang.",
+            "Reported question memakai urutan subjek + kata kerja, tanpa do/does/did dan tanpa tanda tanya.",
+            "Tense sudah dimundurkan satu langkah karena melaporkan ucapan lampau."
+          ],
+          "samples": [
+            {
+              "en": "My colleague told me that she was moving to Brisbane next month.",
+              "arti": "Rekan kerja saya memberitahu saya bahwa dia akan pindah ke Brisbane bulan depan."
+            },
+            {
+              "en": "My mum asked me whether I had eaten properly that day.",
+              "arti": "Ibu saya bertanya apakah saya sudah makan dengan baik hari itu."
+            },
+            {
+              "en": "The barista asked us to wait by the counter for our flat whites.",
+              "arti": "Barista itu meminta kami menunggu di dekat konter untuk kopi flat white kami."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g28",
+      "title": "Noun clause: what / that / whether",
+      "titleEn": "Noun clauses: what, that, whether, and wh-clauses",
+      "goal": "Bisa memakai klausa utuh sebagai objek atau subjek kalimat dengan urutan kata pernyataan yang benar.",
+      "summary": "Noun clause adalah satu klausa lengkap yang berperan seperti kata benda (objek atau subjek), dimulai dengan that, whether/if, atau kata wh- (what, where, why, how). Di dalamnya, urutan kata selalu S + V, bukan urutan pertanyaan.",
+      "explain": [
+        "Bayangkan kalimat `I don't know his name.` Frasa *his name* adalah kata benda yang menjadi objek. Sekarang ganti *his name* dengan satu klausa: `I don't know what he wants.` Bagian `what he wants` itulah **noun clause** — satu anak kalimat utuh yang menempati posisi kata benda (bisa jadi objek, subjek, atau setelah kata sifat seperti `I'm sure that...`).",
+        "Ada tiga pembuka utama noun clause. Pertama, **that** untuk fakta atau pendapat: `Raka believes (that) daily practice makes a difference.` (Sebagai objek, *that* boleh dihilangkan). Kedua, **kata wh-** (*what, where, when, why, how, who*): `Can you tell me where the platform is?` Ketiga, **whether / if** untuk pilihan ya/tidak: `I'm not sure whether the shop is open today.`",
+        "Jebakan terbesar penutur Indonesia adalah **urutan kata tanya di dalam noun clause**. Karena kita terbiasa dengan pertanyaan langsung seperti *'Where is the station?'* atau *'What does he want?'*, kita sering salah menulis `Do you know where is the station?` atau `I don't know what does he want.` Padahal di dalam noun clause, urutannya **wajib kembali ke urutan kalimat biasa (S + V)** dan tanpa `do/does/did`: `Do you know where the station is?` `I don't know what he wants.`",
+        "Bedakan juga **what** dan **that**. **What** berarti *'apa yang / hal yang'* dan sudah mengandung kata benda di dalamnya: `What Lila said surprised everyone.` (= *The thing that Lila said*). Jangan tulis `That Lila said surprised everyone`. Sebaliknya, jika sudah ada kata benda di depannya (seperti *everything*, *all*, *the news*), pakai **that**, bukan *what*: `everything that happened`, bukan `everything what happened`.",
+        "Terakhir, kapan memilih **whether** dibanding **if**? Keduanya bisa dipakai sebagai objek kata kerja (`I don't know if/whether he's coming`), tetapi **whether** lebih formal, lebih rapi untuk IELTS, dan wajib dipakai jika ada **or not** tepat di belakangnya (`whether or not it rains`), setelah preposisi (`It depends on whether we get the visa`), atau di awal kalimat sebagai subjek (`Whether he accepts the job is up to him`)."
+      ],
+      "formula": [
+        {
+          "label": "That-clause (objek)",
+          "pattern": "S + V (think / know / believe / hope) + (that) + S + V",
+          "example": "I believe (that) clear structure improves your score."
+        },
+        {
+          "label": "Wh- clause (urutan biasa)",
+          "pattern": "S + V + what / where / why / how + S + V (tanpa do/does/did)",
+          "example": "Could you tell me what time the library closes?"
+        },
+        {
+          "label": "Whether / if clause",
+          "pattern": "S + V / adj + whether / if + S + V",
+          "example": "Sari isn't sure whether she should rent or buy."
+        },
+        {
+          "label": "Sebagai subjek",
+          "pattern": "What + S + V + V tunggal ...  |  Whether + S + V + V tunggal ...",
+          "example": "What matters most is consistent practice."
+        }
+      ],
+      "table": {
+        "head": [
+          "Pembuka",
+          "Makna",
+          "Urutan kata",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "that",
+            "bahwa (fakta/pendapat)",
+            "that + S + V",
+            "Everyone knows (that) rent in Sydney is high."
+          ],
+          [
+            "what",
+            "apa yang / hal yang",
+            "what + S + V",
+            "I didn't understand what the lecturer meant."
+          ],
+          [
+            "where / why / how",
+            "di mana / mengapa / bagaimana",
+            "wh- + S + V",
+            "Do you know how much this ticket costs?"
+          ],
+          [
+            "whether / if",
+            "apakah",
+            "whether/if + S + V",
+            "It depends on whether Dimas gets time off."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Could you tell me where the nearest post office is?",
+          "arti": "Bisakah kamu beri tahu saya di mana kantor pos terdekat?"
+        },
+        {
+          "en": "I don't know why Budi decided to leave his job.",
+          "arti": "Saya tidak tahu mengapa Budi memutuskan keluar dari pekerjaannya."
+        },
+        {
+          "en": "What Raka enjoys most about Perth is the quiet beaches.",
+          "arti": "Hal yang paling Raka sukai dari Perth adalah pantainya yang tenang."
+        },
+        {
+          "en": "Lila isn't sure whether she will take the test in May or June.",
+          "arti": "Lila belum yakin apakah dia akan ikut ujian di bulan Mei atau Juni."
+        },
+        {
+          "en": "We are glad that your parents arrived safely in Melbourne.",
+          "arti": "Kami senang bahwa orang tuamu tiba dengan selamat di Melbourne."
+        },
+        {
+          "en": "Whether we go hiking tomorrow depends on the weather.",
+          "arti": "Apakah kita jadi mendaki besok tergantung pada cuacanya."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Do you know where is the train station?",
+          "right": "Do you know where the train station is?",
+          "note": "Di dalam noun clause, kata kerja to be (is) tidak boleh mendahului subjek. Pakai urutan biasa: where the train station is."
+        },
+        {
+          "wrong": "I have no idea what does this word mean.",
+          "right": "I have no idea what this word means.",
+          "note": "Hapus does dan tambahkan -s pada mean karena subjeknya tunggal (this word). Noun clause memakai urutan kalimat pernyataan."
+        },
+        {
+          "wrong": "It depends on if we can save enough money.",
+          "right": "It depends on whether we can save enough money.",
+          "note": "Setelah preposisi seperti on, about, atau of, gunakan whether, bukan if."
+        },
+        {
+          "wrong": "Everything what she explained was very clear.",
+          "right": "Everything that she explained was very clear.",
+          "note": "Setelah kata benda atau kata ganti seperti everything/all, pakai that (atau kosong), bukan what. What hanya dipakai tanpa kata benda sebelumnya."
+        }
+      ],
+      "links": [
+        "l4u07"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "Can you tell me what time ___?",
+          "options": [
+            "does the museum open",
+            "opens the museum",
+            "the museum opens",
+            "is the museum open"
+          ],
+          "answer": 2,
+          "explain": "Noun clause setelah Can you tell me memakai urutan kalimat pernyataan (S + V) tanpa does: the museum opens."
+        },
+        {
+          "type": "choice",
+          "q": "Our holiday plans depend on ___ Raka gets his leave approved.",
+          "options": [
+            "if",
+            "that",
+            "whether",
+            "what"
+          ],
+          "answer": 2,
+          "explain": "Setelah preposisi on, wajib memakai whether (bukan if)."
+        },
+        {
+          "type": "fill",
+          "q": "___ surprises me most about London is how green the parks are.",
+          "answer": [
+            "What"
+          ],
+          "explain": "Artinya 'Hal yang paling mengejutkan saya' (= the thing that), jadi pakai What sebagai pembuka noun clause subjek."
+        },
+        {
+          "type": "fix",
+          "q": "I don't remember where did I put my keys.",
+          "answer": [
+            "I don't remember where I put my keys.",
+            "I do not remember where I put my keys."
+          ],
+          "explain": "Hapus did di dalam noun clause dan pakai urutan biasa: where I put my keys."
+        },
+        {
+          "type": "transform",
+          "q": "Where does Sari live?",
+          "task": "Masukkan ke dalam kalimat dimulai dengan Do you know...",
+          "answer": [
+            "Do you know where Sari lives?"
+          ],
+          "explain": "Hapus does, ubah live menjadi lives (subjek tunggal Sari), dan pakai urutan S + V."
+        },
+        {
+          "type": "transform",
+          "q": "Is the pharmacy still open?",
+          "task": "Masukkan ke dalam kalimat dimulai dengan Could you check...",
+          "answer": [
+            "Could you check if the pharmacy is still open?",
+            "Could you check whether the pharmacy is still open?",
+            "Could you check whether the pharmacy is still open or not?",
+            "Could you check whether or not the pharmacy is still open?"
+          ],
+          "explain": "Pertanyaan yes/no masuk ke noun clause dengan if/whether dan urutan S + V (the pharmacy is)."
+        },
+        {
+          "type": "transform",
+          "q": "Why did Dimas cancel the booking?",
+          "task": "Masukkan ke dalam kalimat dimulai dengan I wonder...",
+          "answer": [
+            "I wonder why Dimas cancelled the booking.",
+            "I wonder why Dimas canceled the booking."
+          ],
+          "explain": "Hapus did, ubah cancel menjadi past simple (cancelled), dan hilangkan tanda tanya karena kalimat utamanya pernyataan."
+        },
+        {
+          "type": "transform",
+          "q": "The thing that Lila needs most is a proper rest.",
+          "task": "Ringkas bagian 'The thing that...' memakai What",
+          "answer": [
+            "What Lila needs most is a proper rest."
+          ],
+          "explain": "What menggantikan 'The thing that' sebagai subjek noun clause."
+        },
+        {
+          "type": "build",
+          "q": "Saya tidak tahu berapa harga tiket kereta itu.",
+          "hint": [
+            "not know",
+            "how much",
+            "the train ticket",
+            "cost"
+          ],
+          "answer": [
+            "I don't know how much the train ticket costs.",
+            "I do not know how much the train ticket costs."
+          ],
+          "explain": "Gunakan urutan S + V tanpa does: how much the train ticket costs."
+        },
+        {
+          "type": "build",
+          "q": "Bisakah kamu beri tahu saya di mana ruang rapatnya?",
+          "hint": [
+            "could you tell me",
+            "where",
+            "the meeting room",
+            "be"
+          ],
+          "answer": [
+            "Could you tell me where the meeting room is?",
+            "Can you tell me where the meeting room is?"
+          ],
+          "explain": "Setelah Could you tell me, taruh subjek sebelum is: where the meeting room is?"
+        },
+        {
+          "type": "build",
+          "q": "Budi belum yakin apakah dia akan pindah ke Sydney tahun depan.",
+          "hint": [
+            "Budi",
+            "not sure",
+            "whether / if",
+            "move to Sydney",
+            "next year"
+          ],
+          "answer": [
+            "Budi isn't sure whether he will move to Sydney next year.",
+            "Budi is not sure whether he will move to Sydney next year.",
+            "Budi isn't sure if he will move to Sydney next year.",
+            "Budi is not sure if he will move to Sydney next year.",
+            "Budi isn't sure whether he'll move to Sydney next year.",
+            "Budi isn't sure if he'll move to Sydney next year.",
+            "Budi isn't sure whether he is going to move to Sydney next year.",
+            "Budi isn't sure whether he's going to move to Sydney next year.",
+            "Budi isn't sure if he is going to move to Sydney next year.",
+            "Budi isn't sure if he's going to move to Sydney next year."
+          ],
+          "explain": "Pakai isn't sure + whether/if + subjek + kata kerja masa depan (will move / is going to move)."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat memakai noun clause: satu dengan Could you tell me + wh-, satu dengan I'm not sure whether..., dan satu dengan What ... is...",
+          "count": 3,
+          "pattern": "Could you tell me + wh- + S + V?  |  I'm not sure whether + S + V  |  What + S + V + is ...",
+          "checklist": [
+            "Urutan kata di dalam noun clause adalah subjek + kata kerja (tidak ada do/does/did dan to be tidak mendahului subjek).",
+            "Tanda tanya hanya dipakai jika kalimat utamanya memang pertanyaan (seperti Could you tell me...?).",
+            "What tidak dipakai setelah kata benda seperti everything atau the thing."
+          ],
+          "samples": [
+            {
+              "en": "Could you tell me how long the bus takes to reach the airport?",
+              "arti": "Bisakah kamu beri tahu saya berapa lama busnya sampai ke bandara?"
+            },
+            {
+              "en": "I'm not sure whether I should take the academic or general IELTS test.",
+              "arti": "Saya belum yakin apakah saya harus mengambil tes IELTS academic atau general."
+            },
+            {
+              "en": "What keeps me motivated is seeing small improvements every week.",
+              "arti": "Hal yang membuat saya tetap termotivasi adalah melihat kemajuan kecil setiap minggu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g29",
+      "title": "Kontras dan konsesi: although / despite / however",
+      "titleEn": "Contrast and concession: although, despite, however, whereas",
+      "goal": "Bisa menyatakan kontras dan konsesi dengan pola gramatikal dan tanda baca yang tepat tanpa kesalahan ganda although...but atau despite of.",
+      "summary": "Although dan even though diikuti klausa lengkap (S + V); despite dan in spite of diikuti kata benda atau V-ing; however menghubungkan dua kalimat terpisah; whereas mengontraskan dua hal secara langsung.",
+      "explain": [
+        "Di IELTS Writing dan Speaking, kamu hampir selalu perlu mengakui sisi lain dari suatu argumen (*konsesi*) atau membandingkan dua hal yang berlawanan (*kontras*). Dalam bahasa Indonesia, kata **meskipun** dan **walaupun** sangat luwes — bisa diikuti kata benda maupun kalimat, bahkan sering dipasangkan dengan **tetapi** (*'Walaupun mahal, tapi kualitasnya bagus'*).",
+        "Dalam bahasa Inggris, **although / even though** tidak boleh pernah dipasangkan dengan **but** dalam satu kalimat. Pilih salah satu saja: `Although it is expensive, the quality is excellent.` atau `It is expensive, but the quality is excellent.` **Even though** sama polanya dengan *although*, hanya nadanya lebih kuat (*walaupun benar-benar...*).",
+        "Perbedaan paling sering diuji adalah **although vs despite / in spite of**. **Although** wajib diikuti **klausa lengkap (S + V)**: `Although it was raining...`. **Despite** dan **in spite of** adalah preposisi, jadi wajib diikuti **kata benda, kata ganti, atau V-ing**: `Despite the rain...`, `In spite of feeling tired...`. Jika ingin memasukkan klausa lengkap setelah *despite*, tambahkan **the fact that**: `Despite the fact that it was raining...`. Dan ingat: jangan pernah menulis `despite of` — yang benar hanya `despite` (tanpa *of*) atau `in spite of` (tiga kata).",
+        "**However** berbeda jenis lagi: ia adalah *sentence adverb* yang menyambung **dua kalimat terpisah**, bukan menggabungkan dua klausa dengan koma biasa. Letakkan setelah titik (atau titik koma) dan beri koma sesudahnya: `The flat is pricey. However, it saves us an hour of commuting.` Menulis `The flat is pricey, however it saves...` adalah kesalahan *comma splice* yang menurunkan nilai tata bahasa IELTS.",
+        "Untuk membandingkan dua fakta yang berlawanan secara sejajar (tanpa nuansa 'mengejutkan'), pakai **whereas** atau **while**: `Raka prefers working early in the morning, whereas Lila is more productive at night.` Ini sangat berguna untuk IELTS Writing Task 1 (membandingkan data) dan Task 2."
+      ],
+      "formula": [
+        {
+          "label": "Although / Even though",
+          "pattern": "Although / Even though + S + V, + S + V (tanpa but)",
+          "example": "Although the exam was tough, Sari passed with band 7."
+        },
+        {
+          "label": "Despite / In spite of",
+          "pattern": "Despite / In spite of + Noun / V-ing / the fact that S + V, + S + V",
+          "example": "Despite the heavy traffic, we arrived on time."
+        },
+        {
+          "label": "However (antar kalimat)",
+          "pattern": "Kalimat 1. However, + Kalimat 2.  (atau ; however,)",
+          "example": "Public transport is reliable. However, tickets can be costly."
+        },
+        {
+          "label": "Whereas (kontras sejajar)",
+          "pattern": "Klausa 1, + whereas / while + Klausa 2",
+          "example": "Jakarta is humid all year, whereas Melbourne has four distinct seasons."
+        }
+      ],
+      "table": {
+        "head": [
+          "Kata",
+          "Diikuti oleh",
+          "Posisi & Tanda baca",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "although / even though",
+            "klausa (S + V)",
+            "awal (+ koma) atau tengah",
+            "Even though Budi was tired, he finished the shift."
+          ],
+          [
+            "despite / in spite of",
+            "noun / V-ing / the fact that + S + V",
+            "awal (+ koma) atau tengah",
+            "Despite working full-time, Lila studies every evening."
+          ],
+          [
+            "however",
+            "kalimat baru (S + V)",
+            "setelah titik / ; lalu koma",
+            "The hotel was basic. However, the staff were welcoming."
+          ],
+          [
+            "whereas / while",
+            "klausa (S + V)",
+            "di tengah (+ koma) atau awal",
+            "Dimas loves spicy food, whereas his brother avoids it."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "en": "Although the rent in London is high, many graduates still move there for work.",
+          "arti": "Meskipun sewa di London mahal, banyak lulusan baru tetap pindah ke sana untuk bekerja."
+        },
+        {
+          "en": "Despite the chilly wind, Raka and Lila walked along the river.",
+          "arti": "Meskipun anginnya dingin, Raka dan Lila berjalan kaki di sepanjang sungai."
+        },
+        {
+          "en": "In spite of practising for months, Dimas still felt nervous before the interview.",
+          "arti": "Meskipun sudah berlatih berbulan-bulan, Dimas tetap merasa gugup sebelum wawancara."
+        },
+        {
+          "en": "The new metro line is very fast. However, it doesn't reach the outer suburbs yet.",
+          "arti": "Jalur metro baru itu sangat cepat. Namun, jalur itu belum menjangkau pinggiran kota."
+        },
+        {
+          "en": "Sari prefers studying in a quiet library, whereas Budi likes the buzz of a café.",
+          "arti": "Sari lebih suka belajar di perpustakaan yang tenang, sedangkan Budi suka suasana ramai kafe."
+        },
+        {
+          "en": "Even though we left early, we still got stuck near the bridge.",
+          "arti": "Walaupun kami berangkat lebih awal, kami tetap terjebak macet dekat jembatan."
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Although the course was expensive, but it was worth every penny.",
+          "right": "Although the course was expensive, it was worth every penny.",
+          "note": "Jangan pakai although dan but bersamaan dalam satu kalimat. Pilih salah satu."
+        },
+        {
+          "wrong": "Despite of the bad weather, the outdoor market stayed open.",
+          "right": "Despite the bad weather, the outdoor market stayed open.",
+          "note": "Despite tidak pernah diikuti of. Pilih despite (tanpa of) atau in spite of."
+        },
+        {
+          "wrong": "Despite she had little experience, she got the role.",
+          "right": "Despite having little experience, she got the role.",
+          "note": "Despite tidak bisa langsung diikuti klausa S + V. Ubah menjadi V-ing (Despite having...), frasa benda (Despite her lack of experience...), atau ganti despite menjadi although."
+        },
+        {
+          "wrong": "The café is small, however the coffee is brilliant.",
+          "right": "The café is small. However, the coffee is brilliant.",
+          "note": "However tidak boleh menyambung dua kalimat hanya dengan koma. Pakai titik (atau titik koma) sebelum however, dan koma setelahnya."
+        }
+      ],
+      "links": [
+        "l3u12",
+        "l4u11"
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "q": "___ the delay at Heathrow, Raka still made his connecting flight.",
+          "options": [
+            "Although",
+            "Despite",
+            "However",
+            "Whereas"
+          ],
+          "answer": 1,
+          "explain": "The delay at Heathrow adalah frasa benda tanpa kata kerja, jadi pakai Despite."
+        },
+        {
+          "type": "choice",
+          "q": "Online courses offer great flexibility. ___, they require strong self-discipline.",
+          "options": [
+            "Although",
+            "Despite",
+            "However",
+            "Whereas"
+          ],
+          "answer": 2,
+          "explain": "Di awal kalimat baru diikuti koma, kata penghubung yang tepat adalah However."
+        },
+        {
+          "type": "fill",
+          "q": "___ having a busy schedule, Lila still reads for half an hour every night.",
+          "answer": [
+            "Despite",
+            "In spite of"
+          ],
+          "explain": "Diikuti V-ing (having), jadi gunakan Despite atau In spite of."
+        },
+        {
+          "type": "fix",
+          "q": "Although Budi was exhausted, but he kept working until midnight.",
+          "answer": [
+            "Although Budi was exhausted, he kept working until midnight.",
+            "Budi was exhausted, but he kept working until midnight."
+          ],
+          "explain": "Hapus salah satu (but atau Although) karena keduanya tidak boleh muncul bersamaan."
+        },
+        {
+          "type": "transform",
+          "q": "Although it was raining heavily, we walked to the station.",
+          "task": "Tulis ulang memakai Despite + frasa benda",
+          "answer": [
+            "Despite the heavy rain, we walked to the station."
+          ],
+          "explain": "Ubah klausa 'it was raining heavily' menjadi frasa benda 'the heavy rain' setelah Despite."
+        },
+        {
+          "type": "transform",
+          "q": "Despite feeling nervous, Sari delivered a clear presentation.",
+          "task": "Tulis ulang memakai Although",
+          "answer": [
+            "Although Sari felt nervous, she delivered a clear presentation.",
+            "Although she felt nervous, Sari delivered a clear presentation.",
+            "Although Sari was feeling nervous, she delivered a clear presentation.",
+            "Although she was feeling nervous, Sari delivered a clear presentation.",
+            "Although Sari was nervous, she delivered a clear presentation.",
+            "Although she was nervous, Sari delivered a clear presentation."
+          ],
+          "explain": "Setelah Although, ubah V-ing menjadi klausa lengkap (subjek + past simple/continuous)."
+        },
+        {
+          "type": "transform",
+          "q": "The apartment is quite old, but the neighbourhood is very safe.",
+          "task": "Ubah menjadi dua kalimat memakai However",
+          "answer": [
+            "The apartment is quite old. However, the neighbourhood is very safe.",
+            "The apartment is quite old; however, the neighbourhood is very safe."
+          ],
+          "explain": "Pisahkan dengan titik (atau titik koma) sebelum However, dan beri koma sesudahnya."
+        },
+        {
+          "type": "transform",
+          "q": "Dimas enjoys living in a big city. His sister prefers a quiet village.",
+          "task": "Gabungkan menjadi satu kalimat memakai whereas",
+          "answer": [
+            "Dimas enjoys living in a big city, whereas his sister prefers a quiet village."
+          ],
+          "explain": "Whereas menyambung dua klausa yang kontras secara langsung, didahului koma."
+        },
+        {
+          "type": "build",
+          "q": "Meskipun biayanya mahal, program itu sangat bermanfaat.",
+          "hint": [
+            "although",
+            "the cost",
+            "high",
+            "the programme",
+            "very useful"
+          ],
+          "answer": [
+            "Although the cost is high, the programme is very useful.",
+            "Although the cost was high, the programme was very useful.",
+            "Although it is expensive, the programme is very useful.",
+            "Although it was expensive, the programme was very useful.",
+            "Although the cost is high, the program is very useful.",
+            "Although the cost was high, the program was very useful."
+          ],
+          "explain": "Gunakan Although + klausa lengkap, diikuti koma dan klausa utama (tanpa but)."
+        },
+        {
+          "type": "build",
+          "q": "Meskipun hujan deras, pertandingan itu tetap dilanjutkan.",
+          "hint": [
+            "despite",
+            "the heavy rain",
+            "the match",
+            "continue"
+          ],
+          "answer": [
+            "Despite the heavy rain, the match continued.",
+            "In spite of the heavy rain, the match continued.",
+            "Despite the heavy rain, the match went on.",
+            "In spite of the heavy rain, the match went on."
+          ],
+          "explain": "The heavy rain adalah frasa benda, jadi gunakan Despite (tanpa of) atau In spite of."
+        },
+        {
+          "type": "build",
+          "q": "Raka suka bangun pagi, sedangkan Lila lebih suka bekerja larut malam.",
+          "hint": [
+            "Raka",
+            "like",
+            "waking up early",
+            "whereas",
+            "Lila",
+            "prefer",
+            "working late at night"
+          ],
+          "answer": [
+            "Raka likes waking up early, whereas Lila prefers working late at night.",
+            "Raka likes to wake up early, whereas Lila prefers to work late at night.",
+            "Raka likes waking up early, whereas Lila prefers to work late at night.",
+            "Raka likes to wake up early, whereas Lila prefers working late at night."
+          ],
+          "explain": "Kontras dua kebiasaan sejajar memakai koma + whereas."
+        },
+        {
+          "type": "write",
+          "q": "Tulis 3 kalimat tentang kota tinggalmu atau cara belajarmu, masing-masing memakai although, despite, dan however.",
+          "count": 3,
+          "pattern": "Although + S + V, S + V  |  Despite + Noun/V-ing, S + V  |  Kalimat 1. However, Kalimat 2.",
+          "checklist": [
+            "Tidak ada although ... but dalam satu kalimat.",
+            "Despite tidak diikuti of dan tidak langsung diikuti S + V (pakai noun, V-ing, atau the fact that).",
+            "However diawali titik (atau titik koma) dan diikuti koma."
+          ],
+          "samples": [
+            {
+              "en": "Although public transport in my city can be crowded at rush hour, it is still the quickest way to travel.",
+              "arti": "Meskipun transportasi umum di kota saya bisa padat saat jam sibuk, itu tetap cara tercepat untuk bepergian."
+            },
+            {
+              "en": "Despite having a tight work schedule, I try to listen to English podcasts during my commute.",
+              "arti": "Meskipun jadwal kerja saya padat, saya berusaha mendengarkan podcast bahasa Inggris saat di perjalanan."
+            },
+            {
+              "en": "Studying alone gives me flexibility. However, practising with a partner keeps me accountable.",
+              "arti": "Belajar sendiri memberi saya fleksibilitas. Namun, berlatih bersama pasangan membuat saya tetap konsisten."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

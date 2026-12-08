@@ -1,4 +1,4 @@
-# Lavendaily
+# Sakuradaily
 
 Jurnal konsisten berdua: belajar bahasa Inggris (target IELTS band 7), gambar, dan kalistenik.
 Setoran hafalan harian dicek pacar, progres tersinkron di semua HP, tetap jalan tanpa internet.
@@ -20,7 +20,7 @@ Setoran hafalan harian dicek pacar, progres tersinkron di semua HP, tetap jalan 
 | `learn.js`, `learn.css` | tab Belajar |
 | `gallery.js`, `gallery.css` | galeri gambar |
 | `xlsx.js`, `backup.js` | baca/tulis Excel untuk backup |
-| `icons.js`, `deco.js`, `style.css` | ikon, hiasan lavender, tema |
+| `icons.js`, `deco.js`, `style.css` | ikon, hiasan sakura, tema pink |
 | `api/` | fungsi Vercel untuk sinkron (Postgres/Neon) |
 | `sw.js` | service worker (offline) |
 

@@ -1,4 +1,4 @@
-/* Lavendaily: galeri progres gambar.
+/* Sakuradaily: galeri progres gambar.
    Dinding polaroid, linimasa, "Awal vs Sekarang", putar progres, lightbox.
    API: Gallery.section(), hydrate(root), act(op, el, ev), change(op, el), open(drawId). */
 (() => {
@@ -52,18 +52,24 @@
   };
   const G = (n, c = '') => `<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${GLYPHS[n]}</svg>`;
 
-  // setangkai lavender: batang, dua daun, kuncup mengecil ke ujung
-  function sprig(cls = '') {
-    let buds = '';
-    for (let k = 0; k < 7; k++) {
-      const y = 45 - k * 5.4, r = 1 - k * 0.085, dx = 3.2 * r, rx = (2.5 * r).toFixed(2), ry = (3.9 * r).toFixed(2);
-      const lx = (20 - dx).toFixed(1), rxp = (20 + dx).toFixed(1), y2 = (y - 2.3).toFixed(1);
-      buds += `<ellipse class="b${k % 2 ? ' b2' : ''}" cx="${lx}" cy="${y.toFixed(1)}" rx="${rx}" ry="${ry}" transform="rotate(-24 ${lx} ${y.toFixed(1)})"/>`;
-      buds += `<ellipse class="b${k % 2 ? '' : ' b2'}" cx="${rxp}" cy="${y2}" rx="${rx}" ry="${ry}" transform="rotate(24 ${rxp} ${y2})"/>`;
-    }
-    return `<svg class="gal-sprig ${cls}" viewBox="0 0 40 100" aria-hidden="true"><path class="s" d="M20 98c.5-16-.6-32 0-52"/><path class="l" d="M19.8 84c-6.4-1.2-10.4-6-11.2-12.6 6.2 1 10.6 5.4 11.2 12.6z"/><path class="l" d="M20.2 74c6-1.4 9.6-5.6 10.2-11.6-5.8 1.2-9.6 5.2-10.2 11.6z"/>${buds}<ellipse class="b" cx="20" cy="5.4" rx="1.9" ry="3.1"/></svg>`;
+  // setangkai sakura: ranting, dua daun, dan bunga sakura 5 kelopak
+  function sakuraFlower(cx, cy, r, cls = 'b') {
+    const p = `M0 0C-${(r * 0.54).toFixed(1)} ${(-r * 0.34).toFixed(1)} -${(r * 0.54).toFixed(1)} ${(-r * 0.88).toFixed(1)} -${(r * 0.16).toFixed(1)} ${(-r).toFixed(1)}L0 ${(-r * 0.8).toFixed(1)}L${(r * 0.16).toFixed(1)} ${(-r).toFixed(1)}C${(r * 0.54).toFixed(1)} ${(-r * 0.88).toFixed(1)} ${(r * 0.54).toFixed(1)} ${(-r * 0.34).toFixed(1)} 0 0Z`;
+    let petals = '';
+    for (let i = 0; i < 5; i++) petals += `<path class="${cls}" d="${p}" transform="rotate(${i * 72})"/>`;
+    return `<g transform="translate(${cx} ${cy})">${petals}<circle class="c" r="${(r * 0.24).toFixed(1)}"/></g>`;
   }
-  const BUD = '<svg class="gal-budsvg" viewBox="0 0 32 32" aria-hidden="true"><path class="s" d="M16 31V17"/><path class="l" d="M16 27c-3.6-.4-6-2.6-6.6-6 3.4.4 6 2.6 6.6 6z"/><ellipse class="b" cx="16" cy="6.4" rx="3" ry="4.4"/><ellipse class="b b2" cx="11.7" cy="10.8" rx="2.9" ry="4.2" transform="rotate(-32 11.7 10.8)"/><ellipse class="b b2" cx="20.3" cy="10.8" rx="2.9" ry="4.2" transform="rotate(32 20.3 10.8)"/><ellipse class="b" cx="12.7" cy="16.2" rx="2.6" ry="3.8" transform="rotate(-34 12.7 16.2)"/><ellipse class="b" cx="19.3" cy="16.2" rx="2.6" ry="3.8" transform="rotate(34 19.3 16.2)"/></svg>';
+  function sprig(cls = '') {
+    return `<svg class="gal-sprig ${cls}" viewBox="0 0 40 100" aria-hidden="true">` +
+      `<path class="s" d="M20 98c2-22-4-46 1-82"/>` +
+      `<path class="l" d="M19.8 78c-6.4-1.2-10.4-6-11.2-12.6 6.2 1 10.6 5.4 11.2 12.6z"/>` +
+      `<path class="l" d="M20.2 58c6-1.4 9.6-5.6 10.2-11.6-5.8 1.2-9.6 5.2-10.2 11.6z"/>` +
+      sakuraFlower(14, 44, 7.2, 'b2') +
+      sakuraFlower(25, 29, 8.2, 'b') +
+      sakuraFlower(19, 13, 6.4, 'b2') +
+      `</svg>`;
+  }
+  const BUD = `<svg class="gal-budsvg" viewBox="0 0 32 32" aria-hidden="true">${sakuraFlower(16, 16, 11, 'b')}</svg>`;
 
   /* ---------- data ---------- */
   function model() {

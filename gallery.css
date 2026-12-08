@@ -321,12 +321,13 @@
 .gal-ghost:nth-child(2) { transform: rotate(3deg) translateY(-5px); opacity: .8; }
 .gal-ghost:nth-child(3) { transform: rotate(-1.5deg); opacity: .55; }
 
-/* ---------- lavender (svg) ---------- */
+/* ---------- sakura (svg) ---------- */
 .gal-sprig { display: block; overflow: visible; }
-.gal-sprig .s, .gal-budsvg .s { fill: none; stroke: var(--mint2); stroke-width: 1.6; stroke-linecap: round; }
+.gal-sprig .s, .gal-budsvg .s { fill: none; stroke: var(--branch, #9c6d63); stroke-width: 1.6; stroke-linecap: round; }
 .gal-sprig .l, .gal-budsvg .l { fill: var(--mint); stroke: var(--mint2); stroke-width: 1.1; stroke-linejoin: round; }
-.gal-sprig .b, .gal-budsvg .b { fill: var(--l4); stroke: var(--l6); stroke-width: .9; }
-.gal-sprig .b2, .gal-budsvg .b2 { fill: var(--l3); }
+.gal-sprig .b, .gal-budsvg .b { fill: var(--l4); stroke: var(--l5); stroke-width: .85; stroke-linejoin: round; }
+.gal-sprig .b2, .gal-budsvg .b2 { fill: var(--l3); stroke: var(--l4); stroke-width: .85; stroke-linejoin: round; }
+.gal-sprig .c, .gal-budsvg .c { fill: var(--butter); }
 
 /* =========================================================
    overlay layar penuh (lightbox, bandingkan, putar progres)

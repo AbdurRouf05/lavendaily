@@ -1,6 +1,6 @@
 /* =========================================================
-   Lavendaily: "lavender study journal"
-   paper + plum ink + sticker shadows + washi tape + lavender sprigs
+   Sakuradaily: "sakura study journal"
+   paper + berry-cocoa ink + sticker shadows + washi tape + sakura sprigs
    1 tokens  2 base  3 layout & nav  4 hiasan  5 controls  6 cards
    7 home  8 kartu/gambar/latihan  9 pengaturan  10 overlay  11 quiz
    12 toast & confetti  13 motion  14 desktop  15 small & reduced
@@ -9,41 +9,42 @@
 /* ---------- 1. tokens ---------- */
 :root {
   /* paper & ink */
-  --bg: #f7f3fb;
-  --paper: #fffdf9;
-  --ink: #3b2a5a;
-  --muted: #7c6e96;
-  --line: #3b2a5a2e;          /* thin ink border (~18%) */
-  --rule: #c9cdef;            /* notebook ruled line */
-  /* lavender scale */
-  --l1: #f2ecfa;
-  --l2: #e5daf6;
-  --l3: #cfbdef;
-  --l4: #ac94e2;
-  --l5: #8c6fd2;
-  --l6: #6a4fb5;
+  --bg: #fff5f8;
+  --paper: #fffdfb;
+  --ink: #4a2538;
+  --muted: #8d687b;
+  --line: #4a25382e;          /* thin ink border (~18%) */
+  --rule: #f3cbd9;            /* notebook ruled line */
+  /* sakura pink scale */
+  --l1: #fdeef3;
+  --l2: #fadce7;
+  --l3: #f4bdd1;
+  --l4: #eb93b4;
+  --l5: #dd6b96;
+  --l6: #be4b78;
   /* accents */
-  --pink: #fbdbe7;
-  --pink2: #e07aa6;
-  --berry: #a23e78;
-  --butter: #fdeb9a;
-  --butter2: #8a6a12;
-  --mint: #d6ebdb;            /* sage */
-  --mint2: #3f8a5e;
-  --red: #fbd9d1;             /* coral */
-  --red2: #d4604d;
-  --peach: #fdeccf;
-  /* bunga lavender & maskot (dipakai deco.js) */
-  --sage: #86b392;
-  --sage-l: #b3d4ba;
-  --fur: #ddd1fb;
-  --fur2: #cbb9f5;
-  --blush: #f5b3cf;
-  --heart: #e0679d;
+  --pink: #ffe2ec;
+  --pink2: #e66a98;
+  --berry: #9e3361;
+  --butter: #fdeca6;
+  --butter2: #8a6510;
+  --mint: #d9efe0;            /* sage */
+  --mint2: #3b8259;
+  --red: #fddbd6;             /* coral */
+  --red2: #cf5648;
+  --peach: #ffe9d2;
+  /* bunga sakura & maskot (dipakai deco.js) */
+  --branch: #9c6d63;
+  --sage: #7ea884;
+  --sage-l: #b2d3b7;
+  --fur: #ffe4ed;
+  --fur2: #fad0df;
+  --blush: #ff9ec2;
+  --heart: #e8568a;
   /* pastel blocks */
-  --tint-sage: #f3f9f4;
-  --tint-pink: #fff4f8;
-  --tint-butter: #fff8dc;
+  --tint-sage: #f3faf5;
+  --tint-pink: #fff2f6;
+  --tint-butter: #fff9df;
   --card: var(--paper);
   /* shape */
   --r: 20px;
@@ -61,9 +62,9 @@
   /* motion */
   --ease-out: cubic-bezier(.22, .9, .3, 1);
   --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
-  /* garis tangan (mask, warnanya dari background) & tangkai lavender */
+  /* garis tangan (mask, warnanya dari background) & ranting sakura */
   --squiggle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 8'%3E%3Cpath d='M2 5.2C7 1.8 11 2 15.5 4.4S24.5 7.6 29.5 4.6 38 1.6 42 4' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");
-  --sprig-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 100'%3E%3Cg transform='translate(15 97) rotate(3)'%3E%3Cpath d='M0 0C5.5 -32.2 -3.3 -64.4 1.4 -92' style='stroke:%2386b392' stroke-width='2.1' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cg style='fill:%23b3d4ba'%3E%3Cpath d='M0 0Q3.8 -8.3 0 -16.6Q-3.8 -8.3 0 0Z' transform='translate(1.3 -9.7) rotate(-28.8)'/%3E%3Cpath d='M0 0Q3.8 -8.3 0 -16.6Q-3.8 -8.3 0 0Z' transform='translate(1.8 -19.3) rotate(35.6)'/%3E%3C/g%3E%3Cg style='fill:%238c6fd2'%3E%3Cellipse cx='-1.7' cy='-38.9' rx='2.4' ry='4.1' transform='rotate(-37.3 -1.7 -38.9)'/%3E%3Cellipse cx='4.6' cy='-39.2' rx='2.4' ry='4.1' transform='rotate(42.7 4.6 -39.2)'/%3E%3Cellipse cx='-2.2' cy='-47.7' rx='2.4' ry='4' transform='rotate(-39 -2.2 -47.7)'/%3E%3Cellipse cx='4.1' cy='-48.1' rx='2.4' ry='4' transform='rotate(41 4.1 -48.1)'/%3E%3Cellipse cx='-2.5' cy='-56.1' rx='2.3' ry='3.9' transform='rotate(-44.9 -2.5 -56.1)'/%3E%3Cellipse cx='3.5' cy='-56.4' rx='2.3' ry='3.9' transform='rotate(35.1 3.5 -56.4)'/%3E%3Cellipse cx='-2.4' cy='-63.8' rx='1.9' ry='3.3' transform='rotate(-47.1 -2.4 -63.8)'/%3E%3Cellipse cx='2.7' cy='-64' rx='1.9' ry='3.3' transform='rotate(32.9 2.7 -64)'/%3E%3Cellipse cx='-2.9' cy='-71.2' rx='2.2' ry='3.7' transform='rotate(-41.4 -2.9 -71.2)'/%3E%3Cellipse cx='2.8' cy='-71.3' rx='2.2' ry='3.7' transform='rotate(38.6 2.8 -71.3)'/%3E%3Cellipse cx='-2.2' cy='-77.7' rx='1.7' ry='2.8' transform='rotate(-34.9 -2.2 -77.7)'/%3E%3Cellipse cx='2.2' cy='-77.6' rx='1.7' ry='2.8' transform='rotate(45.1 2.2 -77.6)'/%3E%3Cellipse cx='-1.8' cy='-83.6' rx='1.6' ry='2.8' transform='rotate(-30.8 -1.8 -83.6)'/%3E%3Cellipse cx='2.5' cy='-83.3' rx='1.6' ry='2.8' transform='rotate(49.2 2.5 -83.3)'/%3E%3Cellipse cx='-0.9' cy='-88.5' rx='1.3' ry='2.2' transform='rotate(-31.3 -0.9 -88.5)'/%3E%3Cellipse cx='2.5' cy='-88.1' rx='1.3' ry='2.2' transform='rotate(48.7 2.5 -88.1)'/%3E%3C/g%3E%3Cg style='fill:%23ac94e2'%3E%3Cellipse cx='1.4' cy='-40' rx='2.2' ry='3.6' transform='rotate(-0.6 1.4 -40)'/%3E%3Cellipse cx='0.9' cy='-48.8' rx='2.2' ry='3.6' transform='rotate(-1.7 0.9 -48.8)'/%3E%3Cellipse cx='0.4' cy='-57.1' rx='2.1' ry='3.5' transform='rotate(-3.9 0.4 -57.1)'/%3E%3Cellipse cx='0.1' cy='-64.6' rx='1.7' ry='2.9' transform='rotate(-4.2 0.1 -64.6)'/%3E%3Cellipse cx='-0.1' cy='-72' rx='2' ry='3.3' transform='rotate(-0.9 -0.1 -72)'/%3E%3Cellipse cx='0' cy='-78.3' rx='1.5' ry='2.5' transform='rotate(3 0 -78.3)'/%3E%3Cellipse cx='0.4' cy='-84.1' rx='1.5' ry='2.5' transform='rotate(6.2 0.4 -84.1)'/%3E%3Cellipse cx='0.9' cy='-88.8' rx='1.2' ry='2' transform='rotate(7.7 0.9 -88.8)'/%3E%3Cellipse cx='1.4' cy='-92.1' rx='1.2' ry='1.9' transform='rotate(8.8 1.4 -92.1)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --sprig-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 100'%3E%3Cg transform='translate(17 97) rotate(2)'%3E%3Cpath d='M0 0C7 -30.8 -4.9 -61.6 2.1 -88' stroke='%239c6d63' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cg transform='translate(2.4 -19.4) rotate(-42)'%3E%3Cpath d='M0 0Q4.8 -6.7 0 -13.4Q-4.8 -6.7 0 0Z' fill='%23b2d3b7' stroke='%237ea884' stroke-width='0.7'/%3E%3C/g%3E%3Cg transform='translate(0.1 -49.3) rotate(48)'%3E%3Cpath d='M0 0Q4.1 -5.8 0 -11.5Q-4.1 -5.8 0 0Z' fill='%23b2d3b7' stroke='%237ea884' stroke-width='0.7'/%3E%3C/g%3E%3Cg transform='translate(-2.4 -39.6) rotate(-15)'%3E%3Cg fill='%23f4bdd1' stroke='%23eb93b4' stroke-width='0.7'%3E%3Cpath d='M0 0C-3.8 -2.4 -3.8 -6.2 -1.1 -7.1L0 -5.7L1.1 -7.1C3.8 -6.2 3.8 -2.4 0 0Z'/%3E%3Cpath d='M0 0C-3.8 -2.4 -3.8 -6.2 -1.1 -7.1L0 -5.7L1.1 -7.1C3.8 -6.2 3.8 -2.4 0 0Z' transform='rotate(72)'/%3E%3Cpath d='M0 0C-3.8 -2.4 -3.8 -6.2 -1.1 -7.1L0 -5.7L1.1 -7.1C3.8 -6.2 3.8 -2.4 0 0Z' transform='rotate(144)'/%3E%3Cpath d='M0 0C-3.8 -2.4 -3.8 -6.2 -1.1 -7.1L0 -5.7L1.1 -7.1C3.8 -6.2 3.8 -2.4 0 0Z' transform='rotate(216)'/%3E%3Cpath d='M0 0C-3.8 -2.4 -3.8 -6.2 -1.1 -7.1L0 -5.7L1.1 -7.1C3.8 -6.2 3.8 -2.4 0 0Z' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='1.7' fill='%23fdeca6'/%3E%3C/g%3E%3Cg transform='translate(4.1 -61.6) rotate(22)'%3E%3Cg fill='%23eb93b4' stroke='%23dd6b96' stroke-width='0.7'%3E%3Cpath d='M0 0C-4.3 -2.7 -4.3 -6.9 -1.3 -7.9L0 -6.3L1.3 -7.9C4.3 -6.9 4.3 -2.7 0 0Z'/%3E%3Cpath d='M0 0C-4.3 -2.7 -4.3 -6.9 -1.3 -7.9L0 -6.3L1.3 -7.9C4.3 -6.9 4.3 -2.7 0 0Z' transform='rotate(72)'/%3E%3Cpath d='M0 0C-4.3 -2.7 -4.3 -6.9 -1.3 -7.9L0 -6.3L1.3 -7.9C4.3 -6.9 4.3 -2.7 0 0Z' transform='rotate(144)'/%3E%3Cpath d='M0 0C-4.3 -2.7 -4.3 -6.9 -1.3 -7.9L0 -6.3L1.3 -7.9C4.3 -6.9 4.3 -2.7 0 0Z' transform='rotate(216)'/%3E%3Cpath d='M0 0C-4.3 -2.7 -4.3 -6.9 -1.3 -7.9L0 -6.3L1.3 -7.9C4.3 -6.9 4.3 -2.7 0 0Z' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='1.9' fill='%23fdeca6'/%3E%3C/g%3E%3Cg transform='translate(0.4 -81) rotate(8)'%3E%3Cg fill='%23f4bdd1' stroke='%23eb93b4' stroke-width='0.6'%3E%3Cpath d='M0 0C-3.3 -2.1 -3.3 -5.4 -1 -6.1L0 -4.9L1 -6.1C3.3 -5.4 3.3 -2.1 0 0Z'/%3E%3Cpath d='M0 0C-3.3 -2.1 -3.3 -5.4 -1 -6.1L0 -4.9L1 -6.1C3.3 -5.4 3.3 -2.1 0 0Z' transform='rotate(72)'/%3E%3Cpath d='M0 0C-3.3 -2.1 -3.3 -5.4 -1 -6.1L0 -4.9L1 -6.1C3.3 -5.4 3.3 -2.1 0 0Z' transform='rotate(144)'/%3E%3Cpath d='M0 0C-3.3 -2.1 -3.3 -5.4 -1 -6.1L0 -4.9L1 -6.1C3.3 -5.4 3.3 -2.1 0 0Z' transform='rotate(216)'/%3E%3Cpath d='M0 0C-3.3 -2.1 -3.3 -5.4 -1 -6.1L0 -4.9L1 -6.1C3.3 -5.4 3.3 -2.1 0 0Z' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle r='1.5' fill='%23fdeca6'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* ---------- 2. base ---------- */
@@ -76,8 +77,8 @@ body {
   line-height: 1.45;
   color: var(--ink);
   background:
-    radial-gradient(#3b2a5a17 1px, transparent 1.3px) 0 0 / 20px 20px,
-    linear-gradient(170deg, #fbf6f4 0%, transparent 40%),
+    radial-gradient(#4a253817 1px, transparent 1.3px) 0 0 / 20px 20px,
+    linear-gradient(170deg, #fff0f5 0%, transparent 40%),
     var(--bg);
   background-attachment: fixed;
   min-height: 100dvh;
@@ -172,7 +173,7 @@ h2 .deco-sprig, .tiny .deco-sprig { display: inline-block; height: 1.4em; vertic
 .streak-card::before, .note-card::before, .join-card::before {
   content: ''; position: absolute; top: -11px; left: 50%; width: 92px; height: 22px;
   transform: translateX(-50%) rotate(-3deg);
-  background: repeating-linear-gradient(-45deg, #c9b4f0b0 0 6px, #d8c7f6b0 6px 12px);
+  background: repeating-linear-gradient(-45deg, #f6b8ceb0 0 6px, #fbd4e2b0 6px 12px);
   clip-path: polygon(2% 0, 98% 4%, 100% 30%, 97% 55%, 100% 100%, 3% 96%, 0 70%, 3% 45%);
 }
 .note-card::before, .join-card::before {
@@ -248,7 +249,7 @@ h2 .deco-sprig, .tiny .deco-sprig { display: inline-block; height: 1.4em; vertic
 .chip.sel { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .badge {
   font-size: .64rem; font-weight: 700; padding: .05rem .45rem; border-radius: 6px; vertical-align: middle;
-  background: var(--l1); color: var(--l6); border: 1px solid #6a4fb530; text-transform: lowercase;
+  background: var(--l1); color: var(--l6); border: 1px solid #be4b7830; text-transform: lowercase;
 }
 .badge.frasa { background: #fff3c4; color: var(--butter2); border-color: #8a6a1230; }
 .badge.kalimat { background: var(--pink); color: var(--berry); border-color: #a23e7830; }
@@ -374,7 +375,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
   font: 700 .72rem var(--font-body); white-space: nowrap; transition: transform .25s var(--ease-pop);
 }
 .sync-pill:active { transform: scale(.94); }
-.sync-pill.is-syncing { background: var(--l2); color: var(--l6); border-color: #6a4fb540; }
+.sync-pill.is-syncing { background: var(--l2); color: var(--l6); border-color: #be4b7840; }
 .sync-pill.is-offline { background: #ecebf0; color: #6e6a78; border-color: #6e6a7833; }
 .sync-pill.is-error { background: var(--red); color: var(--red2); border-color: #d4604d40; }
 .sync-pill.is-off { background: transparent; color: var(--muted); border: 1.5px dashed var(--l3); }
@@ -446,7 +447,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 .habit b { font-weight: 700; }
 .habit small { color: var(--muted); font-size: .75rem; }
 .habit em { font-style: normal; font-size: .75rem; font-weight: 700; color: var(--l5); display: inline-flex; align-items: center; gap: 2px; }
-.habit.ok { background: var(--l1); border-color: #6a4fb555; }
+.habit.ok { background: var(--l1); border-color: #be4b7855; }
 .habit.ok:nth-child(2) { background: var(--tint-pink); border-color: #a23e7840; box-shadow: 3px 3px 0 #f3c4d7; }
 .habit.ok:nth-child(3) { background: var(--tint-sage); border-color: #3f8a5e40; box-shadow: 3px 3px 0 #c9e2cf; }
 .habit.ok .h-emo { color: var(--l6); opacity: 1; }
@@ -510,7 +511,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 .upload {
   display: grid !important; place-items: center; gap: .3rem; min-height: 140px; padding: 12px;
   border: 1.5px dashed var(--l5); border-radius: 18px; cursor: pointer; overflow: hidden; text-align: center;
-  background: radial-gradient(#6a4fb522 1px, transparent 1.3px) 0 0 / 14px 14px, var(--l1);
+  background: radial-gradient(#be4b7822 1px, transparent 1.3px) 0 0 / 14px 14px, var(--l1);
   color: var(--l6) !important; font-weight: 700; transition: background-color .2s;
 }
 .upload input { display: none; }
@@ -535,7 +536,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 .sync-key {
   margin: 12px 0 8px; padding: 14px 10px; text-align: center; overflow-wrap: anywhere; user-select: all;
   font: 700 clamp(1.05rem, 4.6vw, 1.45rem)/1.2 var(--font-mono); letter-spacing: .14em; color: var(--l6);
-  background: radial-gradient(#6a4fb51c 1px, transparent 1.3px) 0 0 / 12px 12px, var(--l1);
+  background: radial-gradient(#be4b781c 1px, transparent 1.3px) 0 0 / 12px 12px, var(--l1);
   border: 1.5px dashed var(--l5); border-radius: 16px;
 }
 .sync-status { display: flex; align-items: baseline; gap: 7px; font-size: .85rem; font-weight: 600; color: var(--muted); margin: .4rem 0 .6rem; }
@@ -569,13 +570,13 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 
 /* ---------- 10. overlay (sheet) ---------- */
 #overlay {
-  position: fixed; inset: 0; z-index: 20; background: #3b2a5a73;
+  position: fixed; inset: 0; z-index: 20; background: #4a253873;
   display: flex; align-items: flex-end; justify-content: center;
 }
 #overlay[hidden] { display: none; }
 #overlay .sheet {
   position: relative; width: min(560px, 100%); max-height: 92dvh; overflow: auto; overscroll-behavior: contain;
-  background: radial-gradient(#3b2a5a12 1px, transparent 1.3px) 0 0 / 20px 20px, var(--bg);
+  background: radial-gradient(#4a253812 1px, transparent 1.3px) 0 0 / 20px 20px, var(--bg);
   border: 1.5px solid var(--ink); border-bottom: 0; border-radius: 26px 26px 0 0;
   padding: 28px 16px calc(20px + env(safe-area-inset-bottom));
 }
@@ -598,7 +599,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 .flash {
   flex: 1; display: flex; flex-direction: column; gap: 12px; text-align: center;
   padding: 14px 18px 20px; border: 1.5px solid var(--line); border-radius: 10px;
-  background: repeating-linear-gradient(transparent 0 29px, #c9cdef99 29px 30px) 0 10px, #fffefb;
+  background: repeating-linear-gradient(transparent 0 29px, #f3cbd999 29px 30px) 0 10px, #fffefb;
   box-shadow: 4px 4px 0 var(--l3);
 }
 .say {
@@ -677,7 +678,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
 .study-list .en { font: 700 1.25rem var(--font-display); font-variation-settings: var(--soft); color: var(--l6); overflow-wrap: anywhere; }
 .study-list .id { font-weight: 600; }
 
-/* ---------- 12. toast & confetti (kelopak lavender) ---------- */
+/* ---------- 12. toast & confetti (kelopak sakura) ---------- */
 #toast {
   position: fixed; left: 50%; bottom: calc(100px + env(safe-area-inset-bottom)); z-index: 40;
   transform: translate(-50%, 18px) scale(.94); opacity: 0; pointer-events: none;
@@ -755,7 +756,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
   55% { transform: rotate(11deg) scale(.96, 1.06); }
   80% { transform: rotate(6deg) scale(1.03); }
 }
-@keyframes pulse { from { box-shadow: 0 0 0 0 #8c6fd255; } to { box-shadow: 0 0 0 7px #8c6fd200; } }
+@keyframes pulse { from { box-shadow: 0 0 0 0 #dd6b9655; } to { box-shadow: 0 0 0 7px #dd6b9600; } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes petal {
   0% { transform: translate(0, 0) rotate(0); }
@@ -832,7 +833,7 @@ input.search { padding: .7rem 1rem; outline: none; color: var(--ink); }
     border: 1.5px solid var(--ink); border-radius: 28px 24px 28px 26px; box-shadow: 6px 6px 0 var(--l4);
   }
   #overlay .sheet::before { display: none; }
-  #overlay.full { align-items: center; background: radial-gradient(#fffdf926 1px, transparent 1.4px) 0 0 / 20px 20px, #3b2a5a8f; }
+  #overlay.full { align-items: center; background: radial-gradient(#fffdf926 1px, transparent 1.4px) 0 0 / 20px 20px, #4a25388f; }
   #overlay.full .sheet { width: min(640px, 100%); height: min(92vh, 900px); padding: 22px 28px; border: 1.5px solid var(--ink); border-radius: 28px; }
 }
 @media (min-width: 960px) and (prefers-reduced-motion: no-preference) {
